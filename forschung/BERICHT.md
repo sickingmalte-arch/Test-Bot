@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 28.11.2026 18:36 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 28.11.2026 19:59 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 27.11.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0972 $
 
@@ -39,7 +39,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 AAPL: The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long (24/7 Wall St., 28.11. 16:55)  
 AAPL: Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points (Investor's Business Daily, 28.11. 14:00)  
 TSLA \[Übernahme/Fusion\]: Tesla Files to Buy German Machine Maker EMAG’s Assets to Build Optimus Robots (24/7 Wall St., 28.11. 14:53)  
-TSLA: Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn (24/7 Wall St., 28.11. 17:01)  
+TSLA: Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027? (24/7 Wall St., 28.11. 18:33)  
 LLY \[Übernahme/Fusion\]: Biotech Dealmaker: Sanofi’s $41B Insmed Buyout Anchors Holiday Week As Lilly Continues Buying Spree (Stocktwits, 28.11. 01:10)  
 LLY: Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027? (Motley Fool, 28.11. 18:02)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
