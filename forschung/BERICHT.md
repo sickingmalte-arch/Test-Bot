@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 28.11.2026 16:51 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 28.11.2026 18:36 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 27.11.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0972 $
 
@@ -36,12 +36,12 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 145,99 | – | – | – | – | – | – | – | Fr 29.01. |  |
 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+AAPL: The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long (24/7 Wall St., 28.11. 16:55)  
 AAPL: Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points (Investor's Business Daily, 28.11. 14:00)  
-AAPL: OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers (24/7 Wall St., 28.11. 13:57)  
 TSLA \[Übernahme/Fusion\]: Tesla Files to Buy German Machine Maker EMAG’s Assets to Build Optimus Robots (24/7 Wall St., 28.11. 14:53)  
-TSLA: Stellantis vs. Tesla: Which Automaker Giant Stock Is a Better Buy for 2027? (Motley Fool, 28.11. 16:02)  
+TSLA: Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn (24/7 Wall St., 28.11. 17:01)  
 LLY \[Übernahme/Fusion\]: Biotech Dealmaker: Sanofi’s $41B Insmed Buyout Anchors Holiday Week As Lilly Continues Buying Spree (Stocktwits, 28.11. 01:10)  
-LLY: Eli Lilly and Company Stock: Is LLY Outperforming the Healthcare Sector? (Barchart, 28.11. 09:18)  
+LLY: Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027? (Motley Fool, 28.11. 18:02)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 ⚠️ ÜBERHITZT = RSI über 70 oder Kurs am oberen Bollinger-Band (mit Shorts auch das Gegenstück: überverkauft). Nur Info – das Übungsdepot verkauft nicht danach: Im Test über 16 Jahre brachte Verkaufen bei überhitzt bis zu 5,6 Prozentpunkte weniger Rendite pro Jahr, weil die Gewinner früh verkauft werden und die Verlierer trotzdem bis zum Stop laufen. Auch den Stop nachziehen oder am Ziel nur die Hälfte verkaufen war schlechter. Der Bot verkauft am Stop, am Ziel, vor Quartalszahlen oder nach 20 Handelstagen.  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
@@ -88,7 +88,7 @@ Lernregel: Ab 20 Trades wird eine Strategie pausiert, wenn sie im Schnitt mehr a
 
 Depotwert am 27.11.2026: 9.866,82 € (-1,3 %) · davon frei: 6.441,79 € · 3/7 Positionen, offenes Risiko 2,4 %  
 Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 9.718,98 € (-2,8 %)  
-Neu am 27.11.: keine Käufe oder Verkäufe.  
+Seit dem letzten Lauf gibt es keinen neuen fertigen Kurstag – nichts zu tun (Stand 27.11.2026).  
 Abgeschlossene Trades: 7 · Gewinner: 2 (29 %) · Summe -298,32 € · größter Rückgang 2,8 % · Kosten: Gebühren 0,00 € + Spread ca. 18,15 €  
 Zinsen aufs freie Geld bisher: 1,41 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
 Keine Aufträge für den nächsten Handelstag.  
