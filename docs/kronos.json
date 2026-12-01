@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-12-01",
  "pfade": 50,
  "tage": 20,
  "min_auswertung": 30,
@@ -728,10 +728,10 @@
   "atr": 2.0,
   "min_tage": 15,
   "zaehler": {
-   "gerechnet": 360,
+   "gerechnet": 384,
    "ausgewertet": 0,
-   "offen": 360,
-   "tage": 15,
+   "offen": 384,
+   "tage": 16,
    "tage_ausgewertet": 0
   },
   "naechste_auswertung": "2026-12-08",

@@ -10438,5 +10438,701 @@
    "tagesspanne_prozent": 2.294,
    "vola_prozent": 1.944
   }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "AAPL",
+  "kurs_usd": 354.0,
+  "atr_prozent": 2.14,
+  "stop_abstand": -4.29,
+  "ziel_abstand": 4.29,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.0,
+    "p_stop": 0.76,
+    "tagesspanne_prozent": 2.147,
+    "vola_prozent": 1.093,
+    "mitte_20": -2.83
+   },
+   "small-64-T15": {
+    "p_ziel": 0.08,
+    "p_stop": 0.92,
+    "tagesspanne_prozent": 3.277,
+    "vola_prozent": 1.932,
+    "mitte_20": -3.82
+   }
+  },
+  "p_ziel_zufall": 0.478,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.304,
+   "vola_prozent": 1.734
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "AMZN",
+  "kurs_usd": 258.74,
+  "atr_prozent": 3.94,
+  "stop_abstand": -7.88,
+  "ziel_abstand": 7.88,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.02,
+    "p_stop": 0.2,
+    "tagesspanne_prozent": 2.66,
+    "vola_prozent": 1.461,
+    "mitte_20": -0.78
+   },
+   "small-64-T15": {
+    "p_ziel": 0.1,
+    "p_stop": 0.48,
+    "tagesspanne_prozent": 3.794,
+    "vola_prozent": 2.189,
+    "mitte_20": -1.64
+   }
+  },
+  "p_ziel_zufall": 0.4,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.522,
+   "vola_prozent": 2.834
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "LLY",
+  "kurs_usd": 1394.3199,
+  "atr_prozent": 2.6,
+  "stop_abstand": -5.2,
+  "ziel_abstand": 5.2,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.6,
+    "p_stop": 0.3,
+    "tagesspanne_prozent": 3.309,
+    "vola_prozent": 1.968,
+    "mitte_20": -4.26
+   },
+   "small-64-T15": {
+    "p_ziel": 0.5,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 5.284,
+    "vola_prozent": 3.829,
+    "mitte_20": -10.16
+   }
+  },
+  "p_ziel_zufall": 0.499,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.926,
+   "vola_prozent": 1.774
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "SE",
+  "kurs_usd": 70.34,
+  "atr_prozent": 5.3,
+  "stop_abstand": -10.6,
+  "ziel_abstand": 10.6,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.66,
+    "p_stop": 0.34,
+    "tagesspanne_prozent": 5.188,
+    "vola_prozent": 2.741,
+    "mitte_20": 12.78
+   },
+   "small-64-T15": {
+    "p_ziel": 0.22,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 11.254,
+    "vola_prozent": 7.577,
+    "mitte_20": 15.44
+   }
+  },
+  "p_ziel_zufall": 0.441,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.889,
+   "vola_prozent": 3.212
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "HIMS",
+  "kurs_usd": 15.42,
+  "atr_prozent": 9.41,
+  "stop_abstand": -18.82,
+  "ziel_abstand": 18.82,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 1.0,
+    "p_stop": 0.0,
+    "tagesspanne_prozent": 10.057,
+    "vola_prozent": 6.792,
+    "mitte_20": 67.48
+   },
+   "small-64-T15": {
+    "p_ziel": 0.8,
+    "p_stop": 0.2,
+    "tagesspanne_prozent": 17.794,
+    "vola_prozent": 11.994,
+    "mitte_20": 67.97
+   }
+  },
+  "p_ziel_zufall": 0.46,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 8.472,
+   "vola_prozent": 6.752
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "NOW",
+  "kurs_usd": 90.68,
+  "atr_prozent": 4.99,
+  "stop_abstand": -9.97,
+  "ziel_abstand": 9.97,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.92,
+    "p_stop": 0.08,
+    "tagesspanne_prozent": 5.652,
+    "vola_prozent": 3.507,
+    "mitte_20": 31.69
+   },
+   "small-64-T15": {
+    "p_ziel": 0.72,
+    "p_stop": 0.28,
+    "tagesspanne_prozent": 11.444,
+    "vola_prozent": 9.058,
+    "mitte_20": 32.69
+   }
+  },
+  "p_ziel_zufall": 0.522,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.404,
+   "vola_prozent": 2.786
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "INTU",
+  "kurs_usd": 270.54,
+  "atr_prozent": 5.04,
+  "stop_abstand": -10.09,
+  "ziel_abstand": 10.09,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.86,
+    "p_stop": 0.14,
+    "tagesspanne_prozent": 4.473,
+    "vola_prozent": 2.398,
+    "mitte_20": 14.05
+   },
+   "small-64-T15": {
+    "p_ziel": 0.86,
+    "p_stop": 0.14,
+    "tagesspanne_prozent": 6.806,
+    "vola_prozent": 4.774,
+    "mitte_20": 15.92
+   }
+  },
+  "p_ziel_zufall": 0.476,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.131,
+   "vola_prozent": 3.742
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "CRWV",
+  "kurs_usd": 47.96,
+  "atr_prozent": 14.49,
+  "stop_abstand": -28.97,
+  "ziel_abstand": 28.97,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.34,
+    "p_stop": 0.34,
+    "tagesspanne_prozent": 13.564,
+    "vola_prozent": 6.17,
+    "mitte_20": 20.96
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 21.505,
+    "vola_prozent": 15.304,
+    "mitte_20": 47.53
+   }
+  },
+  "p_ziel_zufall": 0.352,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 11.276,
+   "vola_prozent": 9.717
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "NBIS",
+  "kurs_usd": 95.33,
+  "atr_prozent": 17.42,
+  "stop_abstand": -34.84,
+  "ziel_abstand": 34.84,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.94,
+    "p_stop": 0.06,
+    "tagesspanne_prozent": 12.857,
+    "vola_prozent": 8.041,
+    "mitte_20": 74.11
+   },
+   "small-64-T15": {
+    "p_ziel": 0.62,
+    "p_stop": 0.38,
+    "tagesspanne_prozent": 24.01,
+    "vola_prozent": 17.492,
+    "mitte_20": 85.17
+   }
+  },
+  "p_ziel_zufall": 0.332,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 11.339,
+   "vola_prozent": 10.36
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "MELI",
+  "kurs_usd": 1542.0,
+  "atr_prozent": 3.53,
+  "stop_abstand": -7.06,
+  "ziel_abstand": 7.06,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.38,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 3.979,
+    "vola_prozent": 2.186,
+    "mitte_20": 5.67
+   },
+   "small-64-T15": {
+    "p_ziel": 0.26,
+    "p_stop": 0.74,
+    "tagesspanne_prozent": 7.858,
+    "vola_prozent": 5.805,
+    "mitte_20": 6.62
+   }
+  },
+  "p_ziel_zufall": 0.488,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.561,
+   "vola_prozent": 3.856
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "IREN",
+  "kurs_usd": 14.89,
+  "atr_prozent": 14.69,
+  "stop_abstand": -29.38,
+  "ziel_abstand": 29.38,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.76,
+    "p_stop": 0.24,
+    "tagesspanne_prozent": 15.719,
+    "vola_prozent": 9.544,
+    "mitte_20": 79.17
+   },
+   "small-64-T15": {
+    "p_ziel": 0.5,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 29.996,
+    "vola_prozent": 21.539,
+    "mitte_20": 88.35
+   }
+  },
+  "p_ziel_zufall": 0.399,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 11.872,
+   "vola_prozent": 10.862
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "NFLX",
+  "kurs_usd": 61.58,
+  "atr_prozent": 3.19,
+  "stop_abstand": -6.37,
+  "ziel_abstand": 6.37,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.32,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 3.557,
+    "vola_prozent": 1.963,
+    "mitte_20": 5.3
+   },
+   "small-64-T15": {
+    "p_ziel": 0.22,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 6.574,
+    "vola_prozent": 4.33,
+    "mitte_20": 7.32
+   }
+  },
+  "p_ziel_zufall": 0.476,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.972,
+   "vola_prozent": 2.125
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "ASTS",
+  "kurs_usd": 28.59,
+  "atr_prozent": 11.59,
+  "stop_abstand": -23.18,
+  "ziel_abstand": 23.18,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.62,
+    "p_stop": 0.38,
+    "tagesspanne_prozent": 15.224,
+    "vola_prozent": 7.329,
+    "mitte_20": 44.14
+   },
+   "small-64-T15": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 24.698,
+    "vola_prozent": 15.601,
+    "mitte_20": 46.79
+   }
+  },
+  "p_ziel_zufall": 0.478,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 12.023,
+   "vola_prozent": 8.551
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "SOFI",
+  "kurs_usd": 13.48,
+  "atr_prozent": 5.67,
+  "stop_abstand": -11.34,
+  "ziel_abstand": 11.34,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.94,
+    "p_stop": 0.06,
+    "tagesspanne_prozent": 5.305,
+    "vola_prozent": 2.569,
+    "mitte_20": 16.23
+   },
+   "small-64-T15": {
+    "p_ziel": 0.78,
+    "p_stop": 0.22,
+    "tagesspanne_prozent": 8.471,
+    "vola_prozent": 5.425,
+    "mitte_20": 19.17
+   }
+  },
+  "p_ziel_zufall": 0.441,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 5.189,
+   "vola_prozent": 3.457
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "NVDA",
+  "kurs_usd": 152.55,
+  "atr_prozent": 9.6,
+  "stop_abstand": -19.21,
+  "ziel_abstand": 19.21,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.94,
+    "p_stop": 0.0,
+    "tagesspanne_prozent": 6.748,
+    "vola_prozent": 3.439,
+    "mitte_20": 24.62
+   },
+   "small-64-T15": {
+    "p_ziel": 0.96,
+    "p_stop": 0.04,
+    "tagesspanne_prozent": 11.25,
+    "vola_prozent": 7.698,
+    "mitte_20": 32.13
+   }
+  },
+  "p_ziel_zufall": 0.192,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 6.264,
+   "vola_prozent": 7.836
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "MSFT",
+  "kurs_usd": 487.2,
+  "atr_prozent": 3.35,
+  "stop_abstand": -6.71,
+  "ziel_abstand": 6.71,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.5,
+    "p_stop": 0.0,
+    "tagesspanne_prozent": 2.653,
+    "vola_prozent": 1.353,
+    "mitte_20": 4.25
+   },
+   "small-64-T15": {
+    "p_ziel": 0.98,
+    "p_stop": 0.0,
+    "tagesspanne_prozent": 3.793,
+    "vola_prozent": 2.202,
+    "mitte_20": 4.42
+   }
+  },
+  "p_ziel_zufall": 0.452,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.134,
+   "vola_prozent": 2.359
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "META",
+  "kurs_usd": 633.47,
+  "atr_prozent": 3.72,
+  "stop_abstand": -7.43,
+  "ziel_abstand": 7.43,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.1,
+    "p_stop": 0.86,
+    "tagesspanne_prozent": 3.816,
+    "vola_prozent": 2.065,
+    "mitte_20": -2.76
+   },
+   "small-64-T15": {
+    "p_ziel": 0.3,
+    "p_stop": 0.7,
+    "tagesspanne_prozent": 6.75,
+    "vola_prozent": 4.744,
+    "mitte_20": -0.81
+   }
+  },
+  "p_ziel_zufall": 0.479,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.482,
+   "vola_prozent": 3.022
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "GOOGL",
+  "kurs_usd": 295.16,
+  "atr_prozent": 4.21,
+  "stop_abstand": -8.42,
+  "ziel_abstand": 8.42,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.06,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 3.743,
+    "vola_prozent": 1.877,
+    "mitte_20": 1.18
+   },
+   "small-64-T15": {
+    "p_ziel": 0.42,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 6.647,
+    "vola_prozent": 4.551,
+    "mitte_20": 5.93
+   }
+  },
+  "p_ziel_zufall": 0.367,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.708,
+   "vola_prozent": 2.809
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "TSLA",
+  "kurs_usd": 413.73,
+  "atr_prozent": 4.74,
+  "stop_abstand": -9.48,
+  "ziel_abstand": 9.48,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.0,
+    "p_stop": 1.0,
+    "tagesspanne_prozent": 3.499,
+    "vola_prozent": 2.361,
+    "mitte_20": -10.11
+   },
+   "small-64-T15": {
+    "p_ziel": 0.0,
+    "p_stop": 1.0,
+    "tagesspanne_prozent": 4.785,
+    "vola_prozent": 3.513,
+    "mitte_20": -10.46
+   }
+  },
+  "p_ziel_zufall": 0.457,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.627,
+   "vola_prozent": 4.682
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "AMD",
+  "kurs_usd": 427.78,
+  "atr_prozent": 10.92,
+  "stop_abstand": -21.84,
+  "ziel_abstand": 21.84,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.62,
+    "p_stop": 0.0,
+    "tagesspanne_prozent": 6.787,
+    "vola_prozent": 3.694,
+    "mitte_20": 18.45
+   },
+   "small-64-T15": {
+    "p_ziel": 0.98,
+    "p_stop": 0.02,
+    "tagesspanne_prozent": 10.676,
+    "vola_prozent": 8.03,
+    "mitte_20": 26.03
+   }
+  },
+  "p_ziel_zufall": 0.339,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 8.467,
+   "vola_prozent": 8.163
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "PLTR",
+  "kurs_usd": 168.39,
+  "atr_prozent": 5.3,
+  "stop_abstand": -10.61,
+  "ziel_abstand": 10.61,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.34,
+    "p_stop": 0.42,
+    "tagesspanne_prozent": 5.254,
+    "vola_prozent": 2.505,
+    "mitte_20": 3.87
+   },
+   "small-64-T15": {
+    "p_ziel": 0.52,
+    "p_stop": 0.42,
+    "tagesspanne_prozent": 7.829,
+    "vola_prozent": 5.038,
+    "mitte_20": 6.69
+   }
+  },
+  "p_ziel_zufall": 0.49,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 5.283,
+   "vola_prozent": 4.418
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "JPM",
+  "kurs_usd": 322.31,
+  "atr_prozent": 2.29,
+  "stop_abstand": -4.58,
+  "ziel_abstand": 4.58,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.88,
+    "p_stop": 0.08,
+    "tagesspanne_prozent": 2.167,
+    "vola_prozent": 1.122,
+    "mitte_20": 4.15
+   },
+   "small-64-T15": {
+    "p_ziel": 0.92,
+    "p_stop": 0.08,
+    "tagesspanne_prozent": 3.215,
+    "vola_prozent": 1.97,
+    "mitte_20": 4.81
+   }
+  },
+  "p_ziel_zufall": 0.442,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.294,
+   "vola_prozent": 1.95
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "XOM",
+  "kurs_usd": 161.5,
+  "atr_prozent": 2.17,
+  "stop_abstand": -4.33,
+  "ziel_abstand": 4.33,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.2,
+    "p_stop": 0.74,
+    "tagesspanne_prozent": 2.575,
+    "vola_prozent": 1.403,
+    "mitte_20": 0.27
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 3.809,
+    "vola_prozent": 2.667,
+    "mitte_20": 3.19
+   }
+  },
+  "p_ziel_zufall": 0.501,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.257,
+   "vola_prozent": 1.869
+  }
+ },
+ {
+  "signal_tag": "2026-11-30",
+  "ticker": "COST",
+  "kurs_usd": 1079.73,
+  "atr_prozent": 1.6,
+  "stop_abstand": -3.2,
+  "ziel_abstand": 3.2,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.26,
+    "p_stop": 0.74,
+    "tagesspanne_prozent": 2.134,
+    "vola_prozent": 1.502,
+    "mitte_20": -7.12
+   },
+   "small-64-T15": {
+    "p_ziel": 0.16,
+    "p_stop": 0.84,
+    "tagesspanne_prozent": 3.736,
+    "vola_prozent": 2.719,
+    "mitte_20": -9.48
+   }
+  },
+  "p_ziel_zufall": 0.485,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.683,
+   "vola_prozent": 1.378
+  }
  }
 ]
