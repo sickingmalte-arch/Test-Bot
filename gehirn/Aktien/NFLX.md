@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=NFLX)
 
-**Stand Fr 27.11. 2026:** BEOBACHTEN
+**Stand Mo 30.11. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Di 19.01.
 
 ## Übungsdepot
@@ -19,11 +19,11 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 122 Trades · Ø +0,22 R · Treffer 61 %
+- **Alle Strategien zusammen:** 123 Trades · Ø +0,22 R · Treffer 60 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 11 Trades · Ø +0,57 R · Treffer 73 %
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 22 Trades · Ø +0,13 R · Treffer 59 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 11 Trades · Ø +0,36 R · Treffer 73 %
-- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 12 Trades · Ø +0,32 R · Treffer 67 %
+- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 13 Trades · Ø +0,26 R · Treffer 62 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 19 Trades · Ø -0,07 R · Treffer 42 %
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 9 Trades · Ø +0,27 R · Treffer 56 %
 - [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 11 Trades · Ø -0,02 R · Treffer 55 %

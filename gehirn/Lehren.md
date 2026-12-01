@@ -34,14 +34,14 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3089 Trades · Ø +0,11 R · Treffer 57 %
+- Insgesamt: 3094 Trades · Ø +0,11 R · Treffer 56 %
 - Ziel: 1007× (33 %), Ø +0,91 R
-- Zeitstopp: 717× (23 %), Ø +0,02 R
-- Stop: 611× (20 %), Ø -0,99 R
-- vor Quartalszahlen: 510× (17 %), Ø -0,03 R
+- Zeitstopp: 721× (23 %), Ø +0,02 R
+- Stop: 612× (20 %), Ø -0,99 R
+- vor Quartalszahlen: 510× (16 %), Ø -0,03 R
 - Ziel (Kurslücke): 135× (4 %), Ø +1,09 R
 - Stop (Kurslücke): 109× (4 %), Ø -1,13 R
-- Long: 3089 Trades · Ø +0,11 R · Treffer 57 %
+- Long: 3094 Trades · Ø +0,11 R · Treffer 56 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -57,7 +57,7 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 ### Trefferquote je Aktie (Ziel: über 50 %)
 
 - 19 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
-- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 44 % (131 Trades, Ø -0,05 R), [[Aktien/CRWV|CRWV]] 45 % (29 Trades, Ø -0,23 R), [[Aktien/SOFI|SOFI]] 48 % (117 Trades, Ø -0,04 R), [[Aktien/MELI|MELI]] 48 % (126 Trades, Ø -0,05 R), [[Aktien/LLY|LLY]] 49 % (139 Trades, Ø +0,03 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
+- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 44 % (131 Trades, Ø -0,05 R), [[Aktien/CRWV|CRWV]] 45 % (29 Trades, Ø -0,23 R), [[Aktien/SOFI|SOFI]] 48 % (117 Trades, Ø -0,04 R), [[Aktien/MELI|MELI]] 48 % (126 Trades, Ø -0,05 R), [[Aktien/LLY|LLY]] 49 % (140 Trades, Ø +0,03 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
 
 ## 📐 Selbstkontrolle: Ziel-Chance nach Black-Scholes
 
@@ -65,12 +65,12 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
-| unter 30 % | 588 | 26 % | 42 % | 59 % | +0,12 R |
-| 30–40 % | 1141 | 35 % | 41 % | 56 % | +0,10 R |
+| unter 30 % | 589 | 26 % | 42 % | 59 % | +0,12 R |
+| 30–40 % | 1148 | 35 % | 41 % | 56 % | +0,10 R |
 | 40–50 % | 873 | 45 % | 48 % | 55 % | +0,11 R |
-| ab 50 % | 468 | 55 % | 51 % | 58 % | +0,15 R |
+| ab 50 % | 469 | 55 % | 51 % | 58 % | +0,14 R |
 
-- Zusammen: 3070 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3079 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 55 bis 59 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -79,9 +79,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1002 | 56 % | +0,10 R |
-| bärisches Kerzenmuster am Signaltag | 535 | 58 % | +0,13 R |
-| kein Kerzenmuster | 1552 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1004 | 56 % | +0,10 R |
+| bärisches Kerzenmuster am Signaltag | 537 | 58 % | +0,13 R |
+| kein Kerzenmuster | 1553 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -92,7 +92,7 @@ Zu jedem Signal zählt der Bot die guten und schlechten Schlagzeilen der letzten
 | Stimmung am Signaltag | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
 | mehr gute Schlagzeilen | 3 | 0 % | -0,87 R |
-| mehr schlechte | 3 | 0 % | -1,08 R |
+| mehr schlechte | 4 | 25 % | -0,81 R |
 | gleich viele oder keine | 19 | 21 % | -0,58 R |
 
 - Gesammelt: 32 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).

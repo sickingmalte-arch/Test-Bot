@@ -10,7 +10,7 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=IREN)
 
-**Stand Fr 27.11. 2026:** BEOBACHTEN
+**Stand Mo 30.11. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Do 04.02.
 
 ## Übungsdepot
@@ -19,11 +19,11 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 138 Trades · Ø +0,14 R · Treffer 56 %
+- **Alle Strategien zusammen:** 139 Trades · Ø +0,13 R · Treffer 55 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 26 Trades · Ø +0,30 R · Treffer 62 %
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 22 Trades · Ø -0,01 R · Treffer 55 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 5 Trades · Ø +0,18 R · Treffer 60 %
-- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 12 Trades · Ø -0,11 R · Treffer 33 %
+- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 13 Trades · Ø -0,16 R · Treffer 31 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 24 Trades · Ø -0,04 R · Treffer 46 %
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 7 Trades · Ø +0,55 R · Treffer 86 %
 - [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 11 Trades · Ø +0,39 R · Treffer 73 %
