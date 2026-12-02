@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Mi 02.12.2026 04:40 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Mi 02.12.2026 07:59 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 01.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0859 $
+## 📈 SWING-SCANNER · Daten bis 01.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0865 $
 
 3× ⏸ WARTEN · 1× ⚠️ ÜBERHITZT · 20× BEOBACHTEN  
 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Mo 30.11. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).  
@@ -37,11 +37,11 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
 AAPL: Apple chair and former CEO Tim Cook says Buffett was 'one of a kind' (Yahoo Finance, 02.12. 01:05)  
-AAPL: Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others (Yahoo Finance, 02.12. 00:55)  
+AAPL: Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales (Stocktwits, 02.12. 07:22)  
 MSFT: Microsoft CEO Satya Nadella honors Warren Buffett (Yahoo Finance, 02.12. 01:43)  
 MSFT: Nvidia is playing nice with Washington: Microsoft shows the risk (Yahoo Finance Video, 01.12. 23:22)  
+LLY: Eli Lilly (LLY) Funds New Treatments as Drug Demand Expands (Insider Monkey, 02.12. 04:56)  
 LLY: Eli Lilly: 3 Key Takeaways for Long-Term Investors (Motley Fool, 02.12. 02:08)  
-LLY: AbbVie Stock Hits a New All-Time High. Here's Why It's Not Too Late to Buy (Motley Fool, 01.12. 22:36)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 ⚠️ ÜBERHITZT = RSI über 70 oder Kurs am oberen Bollinger-Band (mit Shorts auch das Gegenstück: überverkauft). Nur Info – das Übungsdepot verkauft nicht danach: Im Test über 16 Jahre brachte Verkaufen bei überhitzt bis zu 5,6 Prozentpunkte weniger Rendite pro Jahr, weil die Gewinner früh verkauft werden und die Verlierer trotzdem bis zum Stop laufen. Auch den Stop nachziehen oder am Ziel nur die Hälfte verkaufen war schlechter. Der Bot verkauft am Stop, am Ziel, vor Quartalszahlen oder nach 20 Handelstagen.  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
@@ -87,7 +87,7 @@ Lernregel: Ab 20 Trades wird eine Strategie pausiert, wenn sie im Schnitt mehr a
 
 Depotwert am 01.12.2026: 9.926,16 € (-0,7 %) · davon frei: 6.443,20 € · 3/7 Positionen, offenes Risiko 2,4 %  
 Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 10.084,92 € (+0,8 %)  
-Neu vom 30.11. bis 01.12.: keine Käufe oder Verkäufe.  
+Seit dem letzten Lauf gibt es keinen neuen fertigen Kurstag – nichts zu tun (Stand 01.12.2026).  
 Abgeschlossene Trades: 7 · Gewinner: 2 (29 %) · Summe -298,32 € · größter Rückgang 2,8 % · Kosten: Gebühren 0,00 € + Spread ca. 18,15 €  
 Zinsen aufs freie Geld bisher: 2,82 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
 Keine Aufträge für den nächsten Handelstag.  
