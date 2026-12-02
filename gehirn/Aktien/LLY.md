@@ -10,7 +10,7 @@ Branche: Gesundheit (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=LLY)
 
-**Stand Mo 30.11. 2026:** ⏸ WARTEN – Rücksetzer ↑ – Marktfilter (kein Long im Abwärtsmarkt)
+**Stand Di 01.12. 2026:** ⏸ WARTEN – Rücksetzer ↑ – Marktfilter (kein Long im Abwärtsmarkt)
 **Nächste Quartalszahlen:** Mi 03.02.
 
 ## Übungsdepot
@@ -19,9 +19,9 @@ Branche: Gesundheit (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 140 Trades · Ø +0,03 R · Treffer 49 %
+- **Alle Strategien zusammen:** 141 Trades · Ø +0,04 R · Treffer 50 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 15 Trades · Ø +0,01 R · Treffer 53 %
-- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 23 Trades · Ø -0,05 R · Treffer 48 %
+- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 24 Trades · Ø +0,02 R · Treffer 50 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 5 Trades · Ø +0,03 R · Treffer 60 %
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 22 Trades · Ø -0,11 R · Treffer 36 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 25 Trades · Ø +0,12 R · Treffer 52 %

@@ -4,7 +4,7 @@ typ: "start"
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # 🧠 Gehirn des Swing-Bots
 
-Stand: Kurse bis Mo 30.11.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: Kurse bis Di 01.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 ```mermaid
 flowchart TB
@@ -28,9 +28,9 @@ flowchart TB
     s2 ~~~ s7
     s3 ~~~ s8
   end
-  tb["📓 Tagebuch<br/>3.094 gedachte Trades"]
-  sig["🎯 Signale heute<br/>0 kaufen · 3 warten"]
-  depot["📒 Übungsdepot<br/>9.813 € (-1,9 %)<br/>2 offen"]
+  tb["📓 Tagebuch<br/>3.098 gedachte Trades"]
+  sig["🎯 Signale heute<br/>0 kaufen · 3 warten<br/>1 überhitzt"]
+  depot["📒 Übungsdepot<br/>9.830 € (-1,7 %)<br/>2 offen"]
   lehren["🎓 Lehren<br/>11 abgeschlossene Trades"]
   kurse --> KERN
   termine -->|Sperre| KERN
@@ -63,16 +63,16 @@ flowchart TB
 > - Er **liest [[Meine Regeln]]**: Dort kannst du Aktien sperren und Strategien ausschalten (Kästchen anhaken, dann hochladen – siehe Anleitung).
 > - **Eigene Gedanken** schreibst du am besten in die Trade-Notizen (unter „Meine Gedanken“) oder in eigene Notizen im Ordner `gehirn/Notizen` – die ändert der Bot nie. Die übrigen Seiten schreibt er bei jedem Lauf neu.
 
-## Heute: [[Tage/2026-11-30]] · Diese Woche: [[Wochen/2026-W49|Woche 49]]
+## Heute: [[Tage/2026-12-01]] · Diese Woche: [[Wochen/2026-W49|Woche 49]]
 
 - Signale: keine
-- 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Fr 27.11. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).
+- 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Mo 30.11. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).
 
 ## Übungsdepot
 
-- 9.813,43 € (-1,9 % seit 2026-10-20) · 2 offen · 11 Trades · Ø -0,09 R · Treffer 45 %
+- 9.830,00 € (-1,7 % seit 2026-10-20) · 2 offen · 11 Trades · Ø -0,09 R · Treffer 45 %
 - Letzte Trades: [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]], [[Trades/2026-10-21 INTU ATR-Ausbruch Long|INTU -0,3 R]], [[Trades/2026-10-29 SOFI Ausbruch Long|SOFI -0,9 R]]
-- Rückblick 12 Monate: -0,4 % (alle Aktien kaufen und halten: -5,2 %)
+- Rückblick 12 Monate: +1,3 % (alle Aktien kaufen und halten: -3,9 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 

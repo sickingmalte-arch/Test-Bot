@@ -10,7 +10,7 @@ Branche: Finanzen (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=JPM)
 
-**Stand Mo 30.11. 2026:** BEOBACHTEN
+**Stand Di 01.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Do 14.01.
 
 ## Übungsdepot
@@ -19,12 +19,12 @@ Branche: Finanzen (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 149 Trades · Ø +0,15 R · Treffer 60 %
+- **Alle Strategien zusammen:** 150 Trades · Ø +0,14 R · Treffer 60 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 7 Trades · Ø +0,29 R · Treffer 71 %
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 30 Trades · Ø +0,12 R · Treffer 53 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 10 Trades · Ø +0,20 R · Treffer 60 %
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 19 Trades · Ø +0,36 R · Treffer 79 %
-- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 29 Trades · Ø +0,12 R · Treffer 59 %
+- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 30 Trades · Ø +0,09 R · Treffer 57 %
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 9 Trades · Ø +0,38 R · Treffer 67 %
 - [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 12 Trades · Ø +0,15 R · Treffer 67 %
 - [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 25 Trades · Ø -0,07 R · Treffer 48 %

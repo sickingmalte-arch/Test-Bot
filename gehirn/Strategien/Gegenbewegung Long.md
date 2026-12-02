@@ -14,14 +14,14 @@ tags:
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
 - Letzte 60 Trades: Ø +0,12 R · Treffer 63 % · ± Zufall 0,19 R
-- Ganze Geschichte: 157 Trades · Ø +0,22 R · Treffer 68 %
+- Ganze Geschichte: 156 Trades · Ø +0,23 R · Treffer 68 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
 - Ziel: 77× (49 %), Ø +0,77 R
-- Zeitstopp: 25× (16 %), Ø +0,04 R
 - Stop: 24× (15 %), Ø -0,99 R
+- Zeitstopp: 24× (15 %), Ø +0,06 R
 - vor Quartalszahlen: 16× (10 %), Ø -0,08 R
 - Ziel (Kurslücke): 9× (6 %), Ø +0,83 R
 - Stop (Kurslücke): 6× (4 %), Ø -1,25 R
@@ -32,9 +32,9 @@ tags:
 2. [[Aktien/INTU|INTU]]: 7 Trades · Ø +0,61 R · Treffer 86 %
 3. [[Aktien/MELI|MELI]]: 8 Trades · Ø +0,46 R · Treffer 75 %
 …
-18. [[Aktien/LLY|LLY]]: 5 Trades · Ø +0,03 R · Treffer 60 %
-19. [[Aktien/HIMS|HIMS]]: 6 Trades · Ø -0,23 R · Treffer 33 %
-20. [[Aktien/AMZN|AMZN]]: 8 Trades · Ø -0,32 R · Treffer 38 %
+17. [[Aktien/LLY|LLY]]: 5 Trades · Ø +0,03 R · Treffer 60 %
+18. [[Aktien/HIMS|HIMS]]: 6 Trades · Ø -0,23 R · Treffer 33 %
+19. [[Aktien/AMZN|AMZN]]: 8 Trades · Ø -0,32 R · Treffer 38 %
 - Vorsicht: Bei so wenigen Trades je Aktie ist vieles Zufall – der Bot sperrt deshalb keine Aktien von selbst. Das kannst du in [[Meine Regeln]] tun.
 
 ### Lernverlauf (letzte 12 Monate)

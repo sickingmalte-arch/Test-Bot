@@ -14,7 +14,7 @@ tags:
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
 - Letzte 60 Trades: Ø -0,09 R · Treffer 43 % · ± Zufall 0,21 R
-- Ganze Geschichte: 555 Trades · Ø +0,04 R · Treffer 52 %
+- Ganze Geschichte: 557 Trades · Ø +0,04 R · Treffer 52 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
@@ -22,15 +22,15 @@ tags:
 - Ziel: 152× (27 %), Ø +0,96 R
 - Zeitstopp: 141× (25 %), Ø -0,04 R
 - vor Quartalszahlen: 111× (20 %), Ø -0,06 R
-- Stop: 109× (20 %), Ø -0,98 R
-- Stop (Kurslücke): 22× (4 %), Ø -1,11 R
+- Stop: 110× (20 %), Ø -0,98 R
+- Stop (Kurslücke): 23× (4 %), Ø -1,11 R
 - Ziel (Kurslücke): 20× (4 %), Ø +1,12 R
 
 ### Rangliste der Aktien (ab 5 Trades, nach Ø R)
 
 1. [[Aktien/NBIS|NBIS]]: 12 Trades · Ø +0,28 R · Treffer 58 %
 2. [[Aktien/SOFI|SOFI]]: 21 Trades · Ø +0,22 R · Treffer 62 %
-3. [[Aktien/MELI|MELI]]: 21 Trades · Ø +0,21 R · Treffer 67 %
+3. [[Aktien/HIMS|HIMS]]: 22 Trades · Ø +0,18 R · Treffer 64 %
 …
 22. [[Aktien/NVDA|NVDA]]: 28 Trades · Ø -0,13 R · Treffer 43 %
 23. [[Aktien/INTU|INTU]]: 24 Trades · Ø -0,16 R · Treffer 42 %

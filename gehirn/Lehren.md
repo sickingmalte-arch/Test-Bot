@@ -34,14 +34,14 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3094 Trades · Ø +0,11 R · Treffer 56 %
+- Insgesamt: 3098 Trades · Ø +0,11 R · Treffer 57 %
 - Ziel: 1007× (33 %), Ø +0,91 R
 - Zeitstopp: 721× (23 %), Ø +0,02 R
-- Stop: 612× (20 %), Ø -0,99 R
+- Stop: 614× (20 %), Ø -0,99 R
 - vor Quartalszahlen: 510× (16 %), Ø -0,03 R
-- Ziel (Kurslücke): 135× (4 %), Ø +1,09 R
-- Stop (Kurslücke): 109× (4 %), Ø -1,13 R
-- Long: 3094 Trades · Ø +0,11 R · Treffer 56 %
+- Ziel (Kurslücke): 136× (4 %), Ø +1,09 R
+- Stop (Kurslücke): 110× (4 %), Ø -1,13 R
+- Long: 3098 Trades · Ø +0,11 R · Treffer 57 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -50,14 +50,14 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 3. [[Aktien/PLTR|PLTR]]: 151 Trades · Ø +0,24 R · Treffer 66 %
 …
 22. [[Aktien/TSLA|TSLA]]: 131 Trades · Ø -0,05 R · Treffer 44 %
-23. [[Aktien/MELI|MELI]]: 126 Trades · Ø -0,05 R · Treffer 48 %
+23. [[Aktien/MELI|MELI]]: 127 Trades · Ø -0,06 R · Treffer 48 %
 24. [[Aktien/CRWV|CRWV]]: 29 Trades · Ø -0,23 R · Treffer 45 %
 - Hinweis: Selbst 20–50 Trades je Aktie sind wenig. Sperren kannst du eine Aktie in [[Meine Regeln]].
 
 ### Trefferquote je Aktie (Ziel: über 50 %)
 
 - 19 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
-- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 44 % (131 Trades, Ø -0,05 R), [[Aktien/CRWV|CRWV]] 45 % (29 Trades, Ø -0,23 R), [[Aktien/SOFI|SOFI]] 48 % (117 Trades, Ø -0,04 R), [[Aktien/MELI|MELI]] 48 % (126 Trades, Ø -0,05 R), [[Aktien/LLY|LLY]] 49 % (140 Trades, Ø +0,03 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
+- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 44 % (131 Trades, Ø -0,05 R), [[Aktien/CRWV|CRWV]] 45 % (29 Trades, Ø -0,23 R), [[Aktien/SOFI|SOFI]] 48 % (117 Trades, Ø -0,04 R), [[Aktien/MELI|MELI]] 48 % (127 Trades, Ø -0,06 R), [[Aktien/LLY|LLY]] 50 % (141 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
 
 ## 📐 Selbstkontrolle: Ziel-Chance nach Black-Scholes
 
@@ -65,13 +65,13 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
-| unter 30 % | 589 | 26 % | 42 % | 59 % | +0,12 R |
+| unter 30 % | 591 | 26 % | 42 % | 58 % | +0,12 R |
 | 30–40 % | 1148 | 35 % | 41 % | 56 % | +0,10 R |
-| 40–50 % | 873 | 45 % | 48 % | 55 % | +0,11 R |
-| ab 50 % | 469 | 55 % | 51 % | 58 % | +0,14 R |
+| 40–50 % | 876 | 45 % | 48 % | 55 % | +0,11 R |
+| ab 50 % | 470 | 55 % | 51 % | 58 % | +0,15 R |
 
-- Zusammen: 3079 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
-- Trades im Plus je Gruppe: 55 bis 59 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
+- Zusammen: 3085 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Trades im Plus je Gruppe: 55 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
 
@@ -79,9 +79,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1004 | 56 % | +0,10 R |
-| bärisches Kerzenmuster am Signaltag | 537 | 58 % | +0,13 R |
-| kein Kerzenmuster | 1553 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1008 | 56 % | +0,10 R |
+| bärisches Kerzenmuster am Signaltag | 539 | 58 % | +0,13 R |
+| kein Kerzenmuster | 1551 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -113,7 +113,7 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 
 - [[Aktien/HIMS|HIMS]] 2026-10-21 → 2026-11-02, -1,0 R (Stop): Normales Auf und Ab (kein besonderer Grund)
 - [[Aktien/XOM|XOM]] 2026-11-02 → 2026-11-04, -1,2 R (Stop (Kurslücke)): Kurslücke unter den Stop (über Nacht), Branche schwach, Quartalszahlen
-- [[Aktien/SOFI|SOFI]] 2026-10-29 → 2026-11-16, -0,9 R (Stop): Absturz des Gesamtmarkts, Signal zu spät (Aktie war schon weit gelaufen) (vorläufig)
+- [[Aktien/SOFI|SOFI]] 2026-10-29 → 2026-11-16, -0,9 R (Stop): Absturz des Gesamtmarkts, Signal zu spät (Aktie war schon weit gelaufen)
 - [[Aktien/INTU|INTU]] 2026-10-21 → 2026-11-17, -0,3 R (Zeitstopp): Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung (vorläufig)
 - [[Aktien/MSFT|MSFT]] 2026-11-05 → 2026-11-17, -0,8 R (Stop): Absturz des Gesamtmarkts, Branche schwach (vorläufig)
 - [[Aktien/JPM|JPM]] 2026-10-30 → 2026-11-18, -0,7 R (Stop): Absturz des Gesamtmarkts (vorläufig)
@@ -121,29 +121,29 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 
 ### Häufigste Fehler aller Kauf-Signale (12 Monate)
 
-Von 25013 gedachten Trades verloren 47 %; von den 9427 mit der besten Punktzahl 46 %.
+Von 23784 gedachten Trades verloren 48 %; von den 7049 mit der besten Punktzahl 48 %.
 
-- Branche schwach: 15 % aller Signale · bei den besten 15 %
-- Zeitstopp ohne Schwung: 13 % aller Signale · bei den besten 14 %
-- Quartalszahlen: 10 % aller Signale · bei den besten 5 %
-- Normales Auf und Ab (kein besonderer Grund): 10 % aller Signale · bei den besten 10 %
-- Absturz des Gesamtmarkts: 6 % aller Signale · bei den besten 5 %
+- Branche schwach: 15 % aller Signale · bei den besten 16 %
+- Zeitstopp ohne Schwung: 13 % aller Signale · bei den besten 13 %
+- Quartalszahlen: 10 % aller Signale · bei den besten 6 %
+- Normales Auf und Ab (kein besonderer Grund): 10 % aller Signale · bei den besten 11 %
+- Absturz des Gesamtmarkts: 7 % aller Signale · bei den besten 7 %
 - Stop zu eng (Kurs war danach schnell wieder über dem Einstieg): 4 % aller Signale · bei den besten 5 %
 - Signal zu spät (Aktie war schon weit gelaufen): 4 % aller Signale · bei den besten 2 %
-- Kurslücke unter den Stop (über Nacht): 3 % aller Signale · bei den besten 3 %
+- Kurslücke unter den Stop (über Nacht): 3 % aller Signale · bei den besten 4 %
 - Plötzlicher Einbruch nur dieser Aktie (vermutlich eine Nachricht): 1 % aller Signale · bei den besten 1 %
 
 ### Worauf das Lernmodell am meisten achtet
 
 - Anteil Aktien über 50-Tage-Linie: je niedriger, desto besser
-- Markt 3 Monate: im Zusammenspiel
-- Markt 1 Woche: im Zusammenspiel
 - Chance/Risiko: je niedriger, desto besser
-- Tage bis zu den Quartalszahlen: im Zusammenspiel
-- Branche über 50-Tage-Linie: je niedriger, desto besser
 - Markt 1 Monat: je niedriger, desto besser
+- Branche über 50-Tage-Linie: je niedriger, desto besser
 - Momentum 12 Monate ohne letzten Monat: im Zusammenspiel
-- Trennschärfe der letzten 12 Monate: 0,52 (0,50 = Münzwurf)
+- Tage bis zu den Quartalszahlen: im Zusammenspiel
+- Stärke gegenüber dem S&P 500 (3 Monate): im Zusammenspiel
+- schon gelaufen (vom 10-Tage-Tief): je niedriger, desto besser
+- Trennschärfe der letzten 12 Monate: 0,51 (0,50 = Münzwurf)
 
 Übersicht: [[Start]] · [[Meine Regeln]]
 %% BOT-ENDE %%

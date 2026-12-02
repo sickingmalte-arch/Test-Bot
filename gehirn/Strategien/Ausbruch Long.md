@@ -14,13 +14,13 @@ tags:
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
 - Letzte 60 Trades: Ø -0,09 R · Treffer 43 % · ± Zufall 0,21 R
-- Ganze Geschichte: 321 Trades · Ø +0,20 R · Treffer 58 %
+- Ganze Geschichte: 322 Trades · Ø +0,20 R · Treffer 58 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
 - Ziel: 116× (36 %), Ø +0,99 R
-- Zeitstopp: 80× (25 %), Ø +0,05 R
+- Zeitstopp: 81× (25 %), Ø +0,05 R
 - Stop: 67× (21 %), Ø -0,95 R
 - vor Quartalszahlen: 32× (10 %), Ø +0,10 R
 - Ziel (Kurslücke): 16× (5 %), Ø +1,10 R
@@ -28,8 +28,8 @@ tags:
 
 ### Rangliste der Aktien (ab 5 Trades, nach Ø R)
 
-1. [[Aktien/NFLX|NFLX]]: 11 Trades · Ø +0,57 R · Treffer 73 %
-2. [[Aktien/NBIS|NBIS]]: 8 Trades · Ø +0,55 R · Treffer 88 %
+1. [[Aktien/NBIS|NBIS]]: 8 Trades · Ø +0,55 R · Treffer 88 %
+2. [[Aktien/NFLX|NFLX]]: 12 Trades · Ø +0,53 R · Treffer 75 %
 3. [[Aktien/NVDA|NVDA]]: 9 Trades · Ø +0,50 R · Treffer 67 %
 …
 21. [[Aktien/LLY|LLY]]: 15 Trades · Ø +0,01 R · Treffer 53 %
