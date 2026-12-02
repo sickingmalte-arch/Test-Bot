@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Mi 02.12.2026 07:59 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Mi 02.12.2026 10:06 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 01.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0865 $
+## 📈 SWING-SCANNER · Daten bis 01.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0862 $
 
 3× ⏸ WARTEN · 1× ⚠️ ÜBERHITZT · 20× BEOBACHTEN  
 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Mo 30.11. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).  
@@ -37,7 +37,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
 AAPL: Apple chair and former CEO Tim Cook says Buffett was 'one of a kind' (Yahoo Finance, 02.12. 01:05)  
-AAPL: Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales (Stocktwits, 02.12. 07:22)  
+AAPL: Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others (Yahoo Finance, 02.12. 00:55)  
 MSFT: Microsoft CEO Satya Nadella honors Warren Buffett (Yahoo Finance, 02.12. 01:43)  
 MSFT: Nvidia is playing nice with Washington: Microsoft shows the risk (Yahoo Finance Video, 01.12. 23:22)  
 LLY: Eli Lilly (LLY) Funds New Treatments as Drug Demand Expands (Insider Monkey, 02.12. 04:56)  
