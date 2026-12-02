@@ -3,10 +3,10 @@
   "name": "Lernmodell: beste Punktzahl zuerst",
   "beschreibung": "Wie das Übungsdepot, nur: Gibt es mehr Kauf-Signale als freie Plätze, kauft es die Signale mit der besten Punktzahl des Lernmodells zuerst. Im Rückblick war das 2015–2021 und 2022–2026 besser, 2010–2014 aber schlechter – deshalb hier live mit Spielgeld weiter beobachtet.",
   "seit": "2026-11-02",
-  "bis": "2026-11-27",
-  "experiment_prozent": -1.33,
-  "papier_prozent": -1.64,
-  "depotwert": 9866.82,
+  "bis": "2026-12-01",
+  "experiment_prozent": -0.74,
+  "papier_prozent": -1.27,
+  "depotwert": 9926.16,
   "positionen": 3,
   "trades": 7,
   "gewinner": 2,
@@ -105,32 +105,20 @@
     "tag": "2026-11-27",
     "experiment": -1.33,
     "papier": -1.64
+   },
+   {
+    "tag": "2026-11-30",
+    "experiment": -1.15,
+    "papier": -1.44
+   },
+   {
+    "tag": "2026-12-01",
+    "experiment": -0.74,
+    "papier": -1.27
    }
   ]
  },
  "ideen": [
-  {
-   "datum": "2026-11-18",
-   "datei": "optionen_gedeckter_call",
-   "name": "Optionen 2: Gedeckter Call am Kursziel",
-   "urteil": "nicht überall besser (Preise günstig: -1,0 / -0,2 / +0,7 Punkte; Preise teuer: +3,4 / +4,0 / +4,4 Punkte)",
-   "plus": [
-    -1.0,
-    -0.2,
-    0.7
-   ]
-  },
-  {
-   "datum": "2026-11-18",
-   "datei": "optionen_put_statt_short",
-   "name": "Optionen 4: Put statt Short",
-   "urteil": "nicht überall besser (Preise günstig: -2,2 / -0,1 / +0,0 Punkte; Preise teuer: -2,1 / -0,1 / +0,0 Punkte)",
-   "plus": [
-    -2.2,
-    -0.1,
-    0.0
-   ]
-  },
   {
    "datum": "2026-11-18",
    "datei": "optionen_put_verkauf",
@@ -217,6 +205,28 @@
     0.0,
     0.0,
     0.9
+   ]
+  },
+  {
+   "datum": "2026-11-28",
+   "datei": "hoch52_90",
+   "name": "52-Wochen-Hoch 1: nur kaufen ab 90 % des 52-Wochen-Hochs",
+   "urteil": "nicht überall besser",
+   "plus": [
+    -4.8,
+    -0.8,
+    -2.0
+   ]
+  },
+  {
+   "datum": "2026-11-28",
+   "datei": "hoch52_95",
+   "name": "52-Wochen-Hoch 2: nur kaufen ab 95 % des 52-Wochen-Hochs",
+   "urteil": "nicht überall besser",
+   "plus": [
+    -7.2,
+    -2.2,
+    -1.6
    ]
   }
  ]
