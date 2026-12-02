@@ -1,5 +1,5 @@
 {
- "stand": "01.12.2026 23:42 Uhr",
+ "stand": "02.12.2026 19:22 Uhr",
  "tag": "2026-12-01",
  "monat": "2026-12",
  "anteil": 0.3,
@@ -3432,8 +3432,8 @@
   "2026-12-01": {
    "AOS": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.5843,
-    "rang": 76,
+    "punkte": 0.5871,
+    "rang": 77,
     "beste": true,
     "watchlist": false
    },
@@ -3533,13 +3533,6 @@
     "punkte": 0.5864,
     "rang": 77,
     "beste": true,
-    "watchlist": false
-   },
-   "BALL": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.5269,
-    "rang": 43,
-    "beste": false,
     "watchlist": false
    },
    "BAX": {
@@ -3719,8 +3712,8 @@
    },
    "CMS": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.6237,
-    "rang": 88,
+    "punkte": 0.6188,
+    "rang": 87,
     "beste": true,
     "watchlist": false
    },
@@ -3845,8 +3838,8 @@
    },
    "ERIE": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.5539,
-    "rang": 62,
+    "punkte": 0.549,
+    "rang": 59,
     "beste": false,
     "watchlist": false
    },
@@ -3908,8 +3901,8 @@
    },
    "FOXA": {
     "strategie": "macd_long",
-    "punkte": 0.5472,
-    "rang": 58,
+    "punkte": 0.5549,
+    "rang": 63,
     "beste": false,
     "watchlist": false
    },
@@ -3948,13 +3941,6 @@
     "beste": false,
     "watchlist": false
    },
-   "HIG": {
-    "strategie": "rsi2_long",
-    "punkte": 0.6232,
-    "rang": 88,
-    "beste": true,
-    "watchlist": false
-   },
    "HSY": {
     "strategie": "ruecksetzer_long",
     "punkte": 0.5612,
@@ -3985,8 +3971,8 @@
    },
    "IVZ": {
     "strategie": "trendlinie_long",
-    "punkte": 0.5591,
-    "rang": 65,
+    "punkte": 0.5542,
+    "rang": 62,
     "beste": false,
     "watchlist": false
    },
@@ -4033,7 +4019,7 @@
     "watchlist": true
    },
    "LMT": {
-    "strategie": "ruecksetzer_long",
+    "strategie": "macd_long",
     "punkte": 0.53,
     "rang": 45,
     "beste": false,
@@ -4044,6 +4030,13 @@
     "punkte": 0.5752,
     "rang": 73,
     "beste": true,
+    "watchlist": false
+   },
+   "MCD": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.5641,
+    "rang": 68,
+    "beste": false,
     "watchlist": false
    },
    "MCK": {
@@ -4167,15 +4160,15 @@
    },
    "PH": {
     "strategie": "macd_long",
-    "punkte": 0.5482,
-    "rang": 59,
+    "punkte": 0.551,
+    "rang": 60,
     "beste": false,
     "watchlist": false
    },
    "PYPL": {
     "strategie": "macd_long",
-    "punkte": 0.5519,
-    "rang": 61,
+    "punkte": 0.547,
+    "rang": 58,
     "beste": false,
     "watchlist": false
    },
@@ -4202,8 +4195,8 @@
    },
    "PRU": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.5702,
-    "rang": 71,
+    "punkte": 0.5751,
+    "rang": 73,
     "beste": true,
     "watchlist": false
    },
@@ -4321,9 +4314,9 @@
    },
    "TSN": {
     "strategie": "rsi2_long",
-    "punkte": 0.5726,
-    "rang": 72,
-    "beste": true,
+    "punkte": 0.5673,
+    "rang": 69,
+    "beste": false,
     "watchlist": false
    },
    "UDR": {
