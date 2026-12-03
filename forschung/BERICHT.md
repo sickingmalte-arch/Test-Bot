@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Do 03.12.2026 09:19 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Do 03.12.2026 12:41 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 02.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0817 $
+## 📈 SWING-SCANNER · Daten bis 02.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0834 $
 
 3× ⏸ WARTEN · 21× BEOBACHTEN  
 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Di 01.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).  
@@ -36,8 +36,8 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 1.004,09 | – | – | – | – | – | – | – | Do 10.12. |  |
 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
-AAPL: Berkshire could drop 99% and still beat the S&P: Buffett's lesson (Yahoo Finance Video, 02.12. 20:29)  
-AAPL: Warren Buffett's greatest lesson for bitcoin holders (Yahoo Finance Video, 02.12. 18:00)  
+AAPL: Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Charts’ (Stocktwits, 03.12. 12:34)  
+AAPL: Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains (Investor's Business Daily, 03.12. 12:26)  
 AMZN: Jensen Huang returns to offense ahead of his Senate testimony (Yahoo Finance Video, 02.12. 23:16)  
 AMZN: Do enterprises need to have the latest AI models? (Yahoo Finance Video, 02.12. 22:50)  
 PLTR: Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes (Stocktwits, 03.12. 09:01)  
@@ -87,7 +87,7 @@ Lernregel: Ab 20 Trades wird eine Strategie pausiert, wenn sie im Schnitt mehr a
 
 Depotwert am 02.12.2026: 9.958,94 € (-0,4 %) · davon frei: 6.443,56 € · 3/7 Positionen, offenes Risiko 2,4 %  
 Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 10.051,07 € (+0,5 %)  
-Neu am 02.12.: keine Käufe oder Verkäufe.  
+Seit dem letzten Lauf gibt es keinen neuen fertigen Kurstag – nichts zu tun (Stand 02.12.2026).  
 Abgeschlossene Trades: 7 · Gewinner: 2 (29 %) · Summe -298,32 € · größter Rückgang 2,8 % · Kosten: Gebühren 0,00 € + Spread ca. 18,15 €  
 Zinsen aufs freie Geld bisher: 3,18 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
 Keine Aufträge für den nächsten Handelstag.  
