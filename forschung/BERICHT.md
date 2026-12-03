@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Do 03.12.2026 12:41 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Do 03.12.2026 14:33 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 02.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0834 $
+## 📈 SWING-SCANNER · Daten bis 02.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0824 $
 
 3× ⏸ WARTEN · 21× BEOBACHTEN  
 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Di 01.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).  
@@ -36,12 +36,12 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 1.004,09 | – | – | – | – | – | – | – | Do 10.12. |  |
 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
-AAPL: Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Charts’ (Stocktwits, 03.12. 12:34)  
-AAPL: Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains (Investor's Business Daily, 03.12. 12:26)  
+AAPL: Apple’s iPhone Duo closes in on Samsung’s Fold8 in early sales (Investing.com, 03.12. 14:24)  
+AAPL: Crypto stocks slide as quantum and cybersecurity shares rally on encryption fears (Investing.com, 03.12. 14:01)  
+AMZN: Why Jeff Bezos gave his AI away for free (Yahoo Finance Video, 03.12. 13:00)  
 AMZN: Jensen Huang returns to offense ahead of his Senate testimony (Yahoo Finance Video, 02.12. 23:16)  
-AMZN: Do enterprises need to have the latest AI models? (Yahoo Finance Video, 02.12. 22:50)  
+PLTR: Palantir Stock Monitors Multiple Buy Points. Wall Street Watches. (Investor's Business Daily, 03.12. 14:00)  
 PLTR: Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes (Stocktwits, 03.12. 09:01)  
-PLTR: Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027? (Motley Fool, 02.12. 21:20)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
 📰 Schlagzeilen: Spricht eine erkannte Meldung der letzten Tage gegen ein Signal (⚠️, z. B. Herabstufung, Kapitalerhöhung, Ermittlungen, Übernahme), wartet der Bot (⏸ WARTEN – Nachricht) und kauft auch im Papier-Depot nicht. Die Wortsuche versteht keinen Zusammenhang – vor dem Kauf selbst lesen. Rückwirkend lässt sich diese Regel nicht testen; im Rückblick gilt sie nur für den letzten Tag.  
