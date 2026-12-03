@@ -66,11 +66,11 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
 | unter 30 % | 591 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1148 | 35 % | 41 % | 56 % | +0,10 R |
+| 30–40 % | 1149 | 35 % | 41 % | 56 % | +0,10 R |
 | 40–50 % | 876 | 45 % | 48 % | 55 % | +0,11 R |
 | ab 50 % | 470 | 55 % | 51 % | 58 % | +0,15 R |
 
-- Zusammen: 3085 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3086 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 55 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -79,9 +79,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1008 | 56 % | +0,10 R |
-| bärisches Kerzenmuster am Signaltag | 539 | 58 % | +0,13 R |
-| kein Kerzenmuster | 1551 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1007 | 56 % | +0,10 R |
+| bärisches Kerzenmuster am Signaltag | 537 | 58 % | +0,13 R |
+| kein Kerzenmuster | 1554 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -114,14 +114,14 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 - [[Aktien/HIMS|HIMS]] 2026-10-21 → 2026-11-02, -1,0 R (Stop): Normales Auf und Ab (kein besonderer Grund)
 - [[Aktien/XOM|XOM]] 2026-11-02 → 2026-11-04, -1,2 R (Stop (Kurslücke)): Kurslücke unter den Stop (über Nacht), Branche schwach, Quartalszahlen
 - [[Aktien/SOFI|SOFI]] 2026-10-29 → 2026-11-16, -0,9 R (Stop): Absturz des Gesamtmarkts, Signal zu spät (Aktie war schon weit gelaufen)
-- [[Aktien/INTU|INTU]] 2026-10-21 → 2026-11-17, -0,3 R (Zeitstopp): Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung (vorläufig)
-- [[Aktien/MSFT|MSFT]] 2026-11-05 → 2026-11-17, -0,8 R (Stop): Absturz des Gesamtmarkts, Branche schwach (vorläufig)
+- [[Aktien/INTU|INTU]] 2026-10-21 → 2026-11-17, -0,3 R (Zeitstopp): Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung
+- [[Aktien/MSFT|MSFT]] 2026-11-05 → 2026-11-17, -0,8 R (Stop): Absturz des Gesamtmarkts, Branche schwach
 - [[Aktien/JPM|JPM]] 2026-10-30 → 2026-11-18, -0,7 R (Stop): Absturz des Gesamtmarkts (vorläufig)
 - Zusammen: Absturz des Gesamtmarkts 4×, Branche schwach 3×, Normales Auf und Ab (kein besonderer Grund) 1×, Kurslücke unter den Stop (über Nacht) 1×, Quartalszahlen 1×, Signal zu spät (Aktie war schon weit gelaufen) 1×, Zeitstopp ohne Schwung 1×
 
 ### Häufigste Fehler aller Kauf-Signale (12 Monate)
 
-Von 23784 gedachten Trades verloren 48 %; von den 7049 mit der besten Punktzahl 48 %.
+Von 23854 gedachten Trades verloren 48 %; von den 7058 mit der besten Punktzahl 48 %.
 
 - Branche schwach: 15 % aller Signale · bei den besten 16 %
 - Zeitstopp ohne Schwung: 13 % aller Signale · bei den besten 13 %
