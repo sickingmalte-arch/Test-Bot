@@ -1,14 +1,14 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 02.12.2026 19:22 Uhr · Kurse bis 01.12.2026 · 523 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 03.12.2026 04:55 Uhr · Kurse bis 02.12.2026 · 523 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
 ## ⚠️ Daten
 
-- ✅ Alle Kurse, Termine und Bilanzen sind da.
+- ⚠️ Alte Kurse (nicht bis 02.12.2026) bei 1 Aktien: AES – sie werden heute nicht gehandelt.
 
-## 📋 Kauf-Signale vom 01.12.2026 mit Punktzahl
+## 📋 Kauf-Signale vom 02.12.2026 mit Punktzahl
 
 Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = besser als so viel Prozent der Signale der 12 Monate davor. ✅ = unter den besten 30 % (Kauf-Schwelle diesen Monat: 57 %).
 
@@ -16,35 +16,35 @@ Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = 
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| AAPL | Rücksetzer | 54 % | 55 | – |
-| LLY | Rücksetzer | 53 % | 47 | – |
-| MSFT | RSI-2-Rücksetzer | 49 % | 18 | – |
+| AAPL | Rücksetzer | 60 % | 81 | ✅ |
+| PLTR | EMA-Kreuz | 57 % | 71 | ✅ |
+| AMZN | MACD-Wende | 56 % | 64 | – |
 
-**Ganzer Markt – die 15 besten von 140 Signalen** (nur zum Lernen und Vergleichen):
+**Ganzer Markt – die 15 besten von 136 Signalen** (nur zum Lernen und Vergleichen):
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| O | Rücksetzer | 64 % | 91 | ✅ |
-| ED | RSI-2-Rücksetzer | 63 % | 90 | ✅ |
-| BRK-B | Rücksetzer | 63 % | 88 | ✅ |
-| KIM | RSI-2-Rücksetzer | 62 % | 87 | ✅ |
-| CMS | Rücksetzer | 62 % | 87 | ✅ |
-| VZ | Rücksetzer | 62 % | 86 | ✅ |
-| FRT | Rücksetzer | 62 % | 86 | ✅ |
-| CB | Rücksetzer | 61 % | 86 | ✅ |
-| DTE | Rücksetzer | 61 % | 85 | ✅ |
-| VMRK | Rücksetzer | 61 % | 85 | ✅ |
-| ACGL | RSI-2-Rücksetzer | 61 % | 85 | ✅ |
-| PGR | RSI-2-Rücksetzer | 61 % | 84 | ✅ |
-| BNY | MACD-Wende | 61 % | 84 | ✅ |
-| AEP | Rücksetzer | 60 % | 82 | ✅ |
-| NI | Rücksetzer | 60 % | 82 | ✅ |
+| BRK-B | Rücksetzer | 65 % | 93 | ✅ |
+| VZ | Squeeze-Ausbruch | 64 % | 91 | ✅ |
+| AOS | Rücksetzer | 64 % | 91 | ✅ |
+| LNT | Trendlinien-Ausbruch | 64 % | 91 | ✅ |
+| DUK | Trendlinien-Ausbruch | 64 % | 90 | ✅ |
+| VMRK | MACD-Wende | 63 % | 90 | ✅ |
+| BAX | RSI-2-Rücksetzer | 63 % | 90 | ✅ |
+| PEG | MACD-Wende | 63 % | 90 | ✅ |
+| KIM | Rücksetzer | 63 % | 90 | ✅ |
+| AIG | Rücksetzer | 63 % | 89 | ✅ |
+| FE | Rücksetzer | 63 % | 89 | ✅ |
+| WEC | Trendlinien-Ausbruch | 63 % | 89 | ✅ |
+| HIG | Rücksetzer | 63 % | 89 | ✅ |
+| FRT | Rücksetzer | 63 % | 88 | ✅ |
+| D | MACD-Wende | 63 % | 88 | ✅ |
 
 ## 🧠 Was das Modell gelernt hat
 
 Modell für 2026-12: trainiert am Monatsanfang mit **482.625 abgeschlossenen gedachten Trades** (alle Kauf-Signale aller Aktien seit 2008, Ergebnis bekannt bis 2026-11-30).
 
-**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (22840 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
+**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (22911 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
 
 | Punktzahl | Trefferquote | Ø Ergebnis |
 |---|---:|---:|
@@ -75,7 +75,7 @@ Trennschärfe (AUC): 0,51 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Bö
 
 ## 🔎 Häufigste Fehler
 
-Alle gedachten Trades der letzten 12 Monate: 23783 Signale, davon verloren 48 %. Von den 7049 Signalen mit ✅ verloren 48 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
+Alle gedachten Trades der letzten 12 Monate: 23854 Signale, davon verloren 48 %. Von den 7058 Signalen mit ✅ verloren 48 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
 
 | Warum verloren? | bei allen Signalen | bei ✅ |
 |---|---:|---:|
@@ -97,8 +97,8 @@ Anteil an allen Trades; ein Trade kann mehrere Gründe haben. ↓ = das Modell m
 |---|---|---|---:|---|---|
 | COST | 06.11.26 | 25.11.26 | +1,86 R | Ziel | – |
 | JPM | 30.10.26 | 18.11.26 | -0,75 R | Stop | Absturz des Gesamtmarkts (vorläufig) |
-| MSFT | 05.11.26 | 17.11.26 | -0,76 R | Stop | Absturz des Gesamtmarkts, Branche schwach (vorläufig) |
-| INTU | 21.10.26 | 17.11.26 | -0,33 R | Zeitstopp | Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung (vorläufig) |
+| MSFT | 05.11.26 | 17.11.26 | -0,76 R | Stop | Absturz des Gesamtmarkts, Branche schwach |
+| INTU | 21.10.26 | 17.11.26 | -0,33 R | Zeitstopp | Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung |
 | SOFI | 29.10.26 | 16.11.26 | -0,93 R | Stop | Absturz des Gesamtmarkts, Signal zu spät (Aktie war schon weit gelaufen) |
 | MSFT | 03.11.26 | 04.11.26 | +0,96 R | Ziel (Kurslücke) | – |
 | XOM | 02.11.26 | 04.11.26 | -1,24 R | Stop (Kurslücke) | Kurslücke unter den Stop (über Nacht), Branche schwach, Quartalszahlen |
