@@ -1,5 +1,5 @@
 {
- "stand": "03.12.2026 23:16 Uhr",
+ "stand": "04.12.2026 06:19 Uhr",
  "tag": "2026-12-03",
  "monat": "2026-12",
  "anteil": 0.3,
@@ -3220,8 +3220,8 @@
    },
    "IEX": {
     "strategie": "ema_kreuz_long",
-    "punkte": 0.5978,
-    "rang": 81,
+    "punkte": 0.6006,
+    "rang": 82,
     "beste": true,
     "watchlist": false
    },
@@ -3789,8 +3789,8 @@
    },
    "AIZ": {
     "strategie": "rsi2_long",
-    "punkte": 0.5229,
-    "rang": 40,
+    "punkte": 0.5117,
+    "rang": 32,
     "beste": false,
     "watchlist": false
    },
@@ -3880,8 +3880,8 @@
    },
    "CVNA": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.4045,
-    "rang": 3,
+    "punkte": 0.4119,
+    "rang": 4,
     "beste": false,
     "watchlist": false
    },
@@ -4006,8 +4006,8 @@
    },
    "EIX": {
     "strategie": "macd_long",
-    "punkte": 0.5294,
-    "rang": 45,
+    "punkte": 0.5265,
+    "rang": 43,
     "beste": false,
     "watchlist": false
    },
@@ -4186,13 +4186,6 @@
     "beste": false,
     "watchlist": false
    },
-   "J": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.485,
-    "rang": 18,
-    "beste": false,
-    "watchlist": false
-   },
    "JCI": {
     "strategie": "ema_kreuz_long",
     "punkte": 0.494,
@@ -4243,9 +4236,9 @@
     "watchlist": true
    },
    "LIN": {
-    "strategie": "trendlinie_long",
-    "punkte": 0.5047,
-    "rang": 28,
+    "strategie": "macd_long",
+    "punkte": 0.5005,
+    "rang": 26,
     "beste": false,
     "watchlist": false
    },
@@ -4426,8 +4419,8 @@
    },
    "SJM": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.4821,
-    "rang": 17,
+    "punkte": 0.4792,
+    "rang": 16,
     "beste": false,
     "watchlist": false
    },
@@ -4461,8 +4454,8 @@
    },
    "TPR": {
     "strategie": "macd_long",
-    "punkte": 0.468,
-    "rang": 12,
+    "punkte": 0.4642,
+    "rang": 11,
     "beste": false,
     "watchlist": false
    },
@@ -4565,7 +4558,7 @@
     "watchlist": false
    },
    "WMB": {
-    "strategie": "atr_ausbruch_long",
+    "strategie": "ausbruch_long",
     "punkte": 0.4625,
     "rang": 10,
     "beste": false,
@@ -4587,8 +4580,8 @@
    },
    "CCEP": {
     "strategie": "squeeze_long",
-    "punkte": 0.4555,
-    "rang": 9,
+    "punkte": 0.4526,
+    "rang": 8,
     "beste": false,
     "watchlist": false
    },

@@ -1,6 +1,6 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 03.12.2026 23:16 Uhr · Kurse bis 03.12.2026 · 523 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 04.12.2026 06:19 Uhr · Kurse bis 03.12.2026 · 523 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
@@ -21,7 +21,7 @@ Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = 
 | MSFT | RSI-2-Rücksetzer | 45 % | 7 | – |
 | AMZN | Rücksetzer | 44 % | 6 | – |
 
-**Ganzer Markt – die 15 besten von 125 Signalen** (nur zum Lernen und Vergleichen):
+**Ganzer Markt – die 15 besten von 124 Signalen** (nur zum Lernen und Vergleichen):
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
