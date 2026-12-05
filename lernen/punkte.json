@@ -1,971 +1,10 @@
 {
- "stand": "04.12.2026 12:41 Uhr",
- "tag": "2026-12-03",
+ "stand": "05.12.2026 05:45 Uhr",
+ "tag": "2026-12-04",
  "monat": "2026-12",
  "anteil": 0.3,
  "schwelle": 0.5689397224885732,
  "tage": {
-  "2026-11-27": {
-   "MMM": {
-    "strategie": "macd_long",
-    "punkte": 0.2858,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ABT": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.31,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ABBV": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2862,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ACN": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3099,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "AES": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.2641,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "A": {
-    "strategie": "trendlinie_long",
-    "punkte": 0.2883,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ABNB": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2608,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "AMCR": {
-    "strategie": "macd_long",
-    "punkte": 0.2486,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "AEP": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.306,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "AXP": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3143,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "AMP": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3008,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "AMGN": {
-    "strategie": "macd_long",
-    "punkte": 0.292,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "AAPL": {
-    "strategie": "macd_long",
-    "punkte": 0.2843,
-    "rang": 0,
-    "beste": false,
-    "watchlist": true
-   },
-   "T": {
-    "strategie": "squeeze_long",
-    "punkte": 0.3712,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ADP": {
-    "strategie": "macd_long",
-    "punkte": 0.2913,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "BLK": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3071,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "BX": {
-    "strategie": "macd_long",
-    "punkte": 0.2265,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "BNY": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3176,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "BSX": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.2727,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "BR": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3313,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CPT": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2999,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CVNA": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2293,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CDW": {
-    "strategie": "macd_long",
-    "punkte": 0.2758,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CNP": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CF": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2193,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CRL": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2924,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CMCSA": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.3137,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "STZ": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.284,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CSGP": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.2769,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CRH": {
-    "strategie": "macd_long",
-    "punkte": 0.3023,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "CSX": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.3017,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "DHR": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2794,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "DRI": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.2998,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "DECK": {
-    "strategie": "macd_long",
-    "punkte": 0.2874,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "DAL": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.33,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "DG": {
-    "strategie": "macd_long",
-    "punkte": 0.3006,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "DOV": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2934,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ECL": {
-    "strategie": "trendlinie_long",
-    "punkte": 0.2874,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "EMR": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2734,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ETR": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3029,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "EL": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.2593,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ES": {
-    "strategie": "trendlinie_long",
-    "punkte": 0.3348,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "EXC": {
-    "strategie": "trendlinie_long",
-    "punkte": 0.3265,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "FDS": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2973,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "FAST": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.276,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "FRT": {
-    "strategie": "macd_long",
-    "punkte": 0.3602,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "FERG": {
-    "strategie": "macd_long",
-    "punkte": 0.2828,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "FTV": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2919,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "FOXA": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2787,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "FOX": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.276,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "BEN": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2831,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "GRMN": {
-    "strategie": "macd_long",
-    "punkte": 0.2507,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "GE": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2464,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "GD": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.2993,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "GM": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3051,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "GPN": {
-    "strategie": "macd_long",
-    "punkte": 0.2633,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "HAS": {
-    "strategie": "rsi2_long",
-    "punkte": 0.3041,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "DOC": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.3242,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "HD": {
-    "strategie": "macd_long",
-    "punkte": 0.2857,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "HON": {
-    "strategie": "macd_long",
-    "punkte": 0.2694,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "HST": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3024,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "HWM": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2511,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "HPQ": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.2807,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "IDXX": {
-    "strategie": "trendlinie_long",
-    "punkte": 0.2722,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ITW": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2986,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "JBHT": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.2855,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "JKHY": {
-    "strategie": "macd_long",
-    "punkte": 0.2819,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "JNJ": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3108,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "KDP": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2517,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "KMB": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2827,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "KMI": {
-    "strategie": "macd_long",
-    "punkte": 0.2569,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "KKR": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2237,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "LVS": {
-    "strategie": "macd_long",
-    "punkte": 0.2837,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "LDOS": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2939,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "LEN": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.3581,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "LLY": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2847,
-    "rang": 0,
-    "beste": false,
-    "watchlist": true
-   },
-   "LIN": {
-    "strategie": "trendlinie_long",
-    "punkte": 0.2723,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "LMT": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.3028,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "L": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.392,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "LOW": {
-    "strategie": "macd_long",
-    "punkte": 0.2984,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "LULU": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3298,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "MRSH": {
-    "strategie": "macd_long",
-    "punkte": 0.292,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "MLM": {
-    "strategie": "macd_long",
-    "punkte": 0.2163,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "MDT": {
-    "strategie": "rsi2_long",
-    "punkte": 0.3735,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "MET": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3074,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "MGM": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.2924,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "MAA": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2966,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "MRNA": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3083,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "MSCI": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2768,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "NKE": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3497,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "NSC": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2819,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "NOC": {
-    "strategie": "macd_long",
-    "punkte": 0.3069,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "NUE": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2556,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "NVR": {
-    "strategie": "macd_long",
-    "punkte": 0.2751,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "NXPI": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2829,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "OMC": {
-    "strategie": "macd_long",
-    "punkte": 0.2732,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "PCAR": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.2868,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "PANW": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.3223,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "PAYX": {
-    "strategie": "macd_long",
-    "punkte": 0.3388,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "PNR": {
-    "strategie": "macd_long",
-    "punkte": 0.2758,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "PCG": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.2727,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "PPL": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3534,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "PGR": {
-    "strategie": "macd_long",
-    "punkte": 0.3404,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "PHM": {
-    "strategie": "macd_long",
-    "punkte": 0.3053,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "QCOM": {
-    "strategie": "macd_long",
-    "punkte": 0.2967,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "RL": {
-    "strategie": "macd_long",
-    "punkte": 0.2729,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "REGN": {
-    "strategie": "macd_long",
-    "punkte": 0.3191,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "RF": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.279,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "RMD": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3061,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "RCL": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2816,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "SJM": {
-    "strategie": "rsi2_long",
-    "punkte": 0.331,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "SW": {
-    "strategie": "macd_long",
-    "punkte": 0.2852,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "SNA": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3454,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "SOLV": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2822,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "SYY": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.3369,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "TROW": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2906,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "TPR": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2592,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "TEL": {
-    "strategie": "macd_long",
-    "punkte": 0.2299,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "TSLA": {
-    "strategie": "macd_long",
-    "punkte": 0.2856,
-    "rang": 0,
-    "beste": false,
-    "watchlist": true
-   },
-   "TXT": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3112,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "TDG": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2192,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "TFC": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3227,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "USB": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3241,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ULTA": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2902,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "UNP": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.301,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "UAL": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.3022,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "UHS": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.3044,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "VRSK": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.286,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "VMRK": {
-    "strategie": "macd_long",
-    "punkte": 0.3247,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "VMC": {
-    "strategie": "macd_long",
-    "punkte": 0.268,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "GWW": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2756,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "WMT": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.2569,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "WAT": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2665,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "WST": {
-    "strategie": "rsi2_long",
-    "punkte": 0.3315,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "WY": {
-    "strategie": "ema_kreuz_long",
-    "punkte": 0.2954,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "WYNN": {
-    "strategie": "atr_ausbruch_long",
-    "punkte": 0.2655,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   },
-   "ZTS": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.2902,
-    "rang": 0,
-    "beste": false,
-    "watchlist": false
-   }
-  },
   "2026-11-30": {
    "ABBV": {
     "strategie": "ruecksetzer_long",
@@ -2301,8 +1340,8 @@
    },
    "GPC": {
     "strategie": "trendlinie_long",
-    "punkte": 0.5756,
-    "rang": 73,
+    "punkte": 0.5708,
+    "rang": 71,
     "beste": true,
     "watchlist": false
    },
@@ -2539,8 +1578,8 @@
    },
    "PYPL": {
     "strategie": "macd_long",
-    "punkte": 0.547,
-    "rang": 58,
+    "punkte": 0.5519,
+    "rang": 61,
     "beste": false,
     "watchlist": false
    },
@@ -3859,8 +2898,8 @@
    },
    "BF-B": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.4675,
-    "rang": 12,
+    "punkte": 0.5005,
+    "rang": 26,
     "beste": false,
     "watchlist": false
    },
@@ -4125,8 +3164,8 @@
    },
    "GPC": {
     "strategie": "trendlinie_long",
-    "punkte": 0.4811,
-    "rang": 16,
+    "punkte": 0.4774,
+    "rang": 15,
     "beste": false,
     "watchlist": false
    },
@@ -4603,6 +3642,806 @@
     "strategie": "ema_kreuz_long",
     "punkte": 0.4579,
     "rang": 9,
+    "beste": false,
+    "watchlist": false
+   }
+  },
+  "2026-12-04": {
+   "ABBV": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4231,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "ACN": {
+    "strategie": "macd_long",
+    "punkte": 0.4474,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "ABNB": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3998,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "AKAM": {
+    "strategie": "atr_ausbruch_long",
+    "punkte": 0.3944,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "MO": {
+    "strategie": "macd_long",
+    "punkte": 0.4665,
+    "rang": 11,
+    "beste": false,
+    "watchlist": false
+   },
+   "AEE": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.5453,
+    "rang": 57,
+    "beste": false,
+    "watchlist": false
+   },
+   "AMT": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.487,
+    "rang": 19,
+    "beste": false,
+    "watchlist": false
+   },
+   "AWK": {
+    "strategie": "macd_long",
+    "punkte": 0.4469,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "AMP": {
+    "strategie": "rsi2_long",
+    "punkte": 0.4228,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "AON": {
+    "strategie": "rsi2_long",
+    "punkte": 0.4417,
+    "rang": 6,
+    "beste": false,
+    "watchlist": false
+   },
+   "APO": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3113,
+    "rang": 1,
+    "beste": false,
+    "watchlist": false
+   },
+   "AAPL": {
+    "strategie": "rsi2_long",
+    "punkte": 0.4726,
+    "rang": 13,
+    "beste": false,
+    "watchlist": true
+   },
+   "APP": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3619,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "AIZ": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4488,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "ATO": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.5053,
+    "rang": 28,
+    "beste": false,
+    "watchlist": false
+   },
+   "ADP": {
+    "strategie": "macd_long",
+    "punkte": 0.4363,
+    "rang": 6,
+    "beste": false,
+    "watchlist": false
+   },
+   "AVY": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4836,
+    "rang": 17,
+    "beste": false,
+    "watchlist": false
+   },
+   "BALL": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.438,
+    "rang": 6,
+    "beste": false,
+    "watchlist": false
+   },
+   "BLK": {
+    "strategie": "rsi2_long",
+    "punkte": 0.4524,
+    "rang": 8,
+    "beste": false,
+    "watchlist": false
+   },
+   "BMY": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.4439,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "BF-B": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.4507,
+    "rang": 8,
+    "beste": false,
+    "watchlist": false
+   },
+   "CPT": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4615,
+    "rang": 10,
+    "beste": false,
+    "watchlist": false
+   },
+   "CCL": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4453,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "CBRE": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4101,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "CDW": {
+    "strategie": "squeeze_long",
+    "punkte": 0.3898,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "COR": {
+    "strategie": "macd_long",
+    "punkte": 0.4349,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "CF": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3068,
+    "rang": 1,
+    "beste": false,
+    "watchlist": false
+   },
+   "CHD": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.4747,
+    "rang": 14,
+    "beste": false,
+    "watchlist": false
+   },
+   "CINF": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4575,
+    "rang": 9,
+    "beste": false,
+    "watchlist": false
+   },
+   "KO": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.465,
+    "rang": 11,
+    "beste": false,
+    "watchlist": false
+   },
+   "ED": {
+    "strategie": "squeeze_long",
+    "punkte": 0.513,
+    "rang": 33,
+    "beste": false,
+    "watchlist": false
+   },
+   "STZ": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.4643,
+    "rang": 11,
+    "beste": false,
+    "watchlist": false
+   },
+   "COO": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3857,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "CPAY": {
+    "strategie": "macd_long",
+    "punkte": 0.3783,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "COST": {
+    "strategie": "atr_ausbruch_long",
+    "punkte": 0.4108,
+    "rang": 4,
+    "beste": false,
+    "watchlist": true
+   },
+   "DHR": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.4008,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "DE": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.3777,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "DLTR": {
+    "strategie": "macd_long",
+    "punkte": 0.3535,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "DHI": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4688,
+    "rang": 12,
+    "beste": false,
+    "watchlist": false
+   },
+   "DTE": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.502,
+    "rang": 26,
+    "beste": false,
+    "watchlist": false
+   },
+   "EQIX": {
+    "strategie": "macd_long",
+    "punkte": 0.4161,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "ESS": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.5196,
+    "rang": 38,
+    "beste": false,
+    "watchlist": false
+   },
+   "FFIV": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.3949,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "FDS": {
+    "strategie": "macd_long",
+    "punkte": 0.3814,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "F": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3826,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "FTNT": {
+    "strategie": "ausbruch_long",
+    "punkte": 0.4703,
+    "rang": 12,
+    "beste": false,
+    "watchlist": false
+   },
+   "BEN": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3854,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "GEN": {
+    "strategie": "macd_long",
+    "punkte": 0.3283,
+    "rang": 1,
+    "beste": false,
+    "watchlist": false
+   },
+   "GD": {
+    "strategie": "atr_ausbruch_long",
+    "punkte": 0.4181,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "GM": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4078,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "GPC": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.4165,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "GPN": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.335,
+    "rang": 1,
+    "beste": false,
+    "watchlist": false
+   },
+   "HLT": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4326,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "HST": {
+    "strategie": "macd_long",
+    "punkte": 0.4661,
+    "rang": 11,
+    "beste": false,
+    "watchlist": false
+   },
+   "IDXX": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.4462,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "ITW": {
+    "strategie": "macd_long",
+    "punkte": 0.429,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "INCY": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3854,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "IVZ": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3999,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "JKHY": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3569,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "J": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.3696,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "KMB": {
+    "strategie": "macd_long",
+    "punkte": 0.4176,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "LH": {
+    "strategie": "squeeze_long",
+    "punkte": 0.466,
+    "rang": 11,
+    "beste": false,
+    "watchlist": false
+   },
+   "MCD": {
+    "strategie": "squeeze_long",
+    "punkte": 0.3985,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "MTD": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4393,
+    "rang": 6,
+    "beste": false,
+    "watchlist": false
+   },
+   "MSFT": {
+    "strategie": "rsi2_long",
+    "punkte": 0.4521,
+    "rang": 8,
+    "beste": false,
+    "watchlist": true
+   },
+   "MAA": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.5059,
+    "rang": 29,
+    "beste": false,
+    "watchlist": false
+   },
+   "MDLZ": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.5153,
+    "rang": 35,
+    "beste": false,
+    "watchlist": false
+   },
+   "MPWR": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4143,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "MNST": {
+    "strategie": "macd_long",
+    "punkte": 0.4273,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "MCO": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3838,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "MSCI": {
+    "strategie": "macd_long",
+    "punkte": 0.3722,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "NUE": {
+    "strategie": "squeeze_long",
+    "punkte": 0.4219,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "PKG": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4333,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "PAYX": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4712,
+    "rang": 13,
+    "beste": false,
+    "watchlist": false
+   },
+   "PFE": {
+    "strategie": "macd_long",
+    "punkte": 0.4606,
+    "rang": 10,
+    "beste": false,
+    "watchlist": false
+   },
+   "PPL": {
+    "strategie": "macd_long",
+    "punkte": 0.5347,
+    "rang": 49,
+    "beste": false,
+    "watchlist": false
+   },
+   "PLD": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.52,
+    "rang": 38,
+    "beste": false,
+    "watchlist": false
+   },
+   "PSA": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.4654,
+    "rang": 11,
+    "beste": false,
+    "watchlist": false
+   },
+   "PHM": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4208,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "DGX": {
+    "strategie": "macd_long",
+    "punkte": 0.4674,
+    "rang": 12,
+    "beste": false,
+    "watchlist": false
+   },
+   "RL": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3619,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "REG": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.4481,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "REGN": {
+    "strategie": "macd_long",
+    "punkte": 0.4365,
+    "rang": 6,
+    "beste": false,
+    "watchlist": false
+   },
+   "RMD": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4471,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "RVTY": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.4471,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "SBAC": {
+    "strategie": "macd_long",
+    "punkte": 0.4074,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "SRE": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.4242,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "SW": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4466,
+    "rang": 7,
+    "beste": false,
+    "watchlist": false
+   },
+   "SNA": {
+    "strategie": "macd_long",
+    "punkte": 0.4983,
+    "rang": 24,
+    "beste": false,
+    "watchlist": false
+   },
+   "SWK": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4586,
+    "rang": 9,
+    "beste": false,
+    "watchlist": false
+   },
+   "STE": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.479,
+    "rang": 15,
+    "beste": false,
+    "watchlist": false
+   },
+   "TMUS": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4696,
+    "rang": 12,
+    "beste": false,
+    "watchlist": false
+   },
+   "TPR": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.3628,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "TEL": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4078,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "TXT": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4538,
+    "rang": 8,
+    "beste": false,
+    "watchlist": false
+   },
+   "TMO": {
+    "strategie": "macd_long",
+    "punkte": 0.3842,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "TJX": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4061,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "TKO": {
+    "strategie": "atr_ausbruch_long",
+    "punkte": 0.3903,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "TSCO": {
+    "strategie": "rsi2_long",
+    "punkte": 0.4265,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "TRV": {
+    "strategie": "macd_long",
+    "punkte": 0.4745,
+    "rang": 14,
+    "beste": false,
+    "watchlist": false
+   },
+   "UDR": {
+    "strategie": "squeeze_long",
+    "punkte": 0.4957,
+    "rang": 23,
+    "beste": false,
+    "watchlist": false
+   },
+   "UNP": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.4358,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "VTR": {
+    "strategie": "macd_long",
+    "punkte": 0.4663,
+    "rang": 11,
+    "beste": false,
+    "watchlist": false
+   },
+   "VRSN": {
+    "strategie": "atr_ausbruch_long",
+    "punkte": 0.3472,
+    "rang": 1,
+    "beste": false,
+    "watchlist": false
+   },
+   "VRSK": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4296,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "VZ": {
+    "strategie": "squeeze_long",
+    "punkte": 0.4984,
+    "rang": 24,
+    "beste": false,
+    "watchlist": false
+   },
+   "VRTX": {
+    "strategie": "ema_kreuz_long",
+    "punkte": 0.4276,
+    "rang": 5,
+    "beste": false,
+    "watchlist": false
+   },
+   "VICI": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.5639,
+    "rang": 68,
+    "beste": false,
+    "watchlist": false
+   },
+   "VMRK": {
+    "strategie": "trendlinie_long",
+    "punkte": 0.5193,
+    "rang": 38,
+    "beste": false,
+    "watchlist": false
+   },
+   "VMC": {
+    "strategie": "macd_long",
+    "punkte": 0.4001,
+    "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "WELL": {
+    "strategie": "macd_long",
+    "punkte": 0.4202,
+    "rang": 4,
+    "beste": false,
+    "watchlist": false
+   },
+   "YUM": {
+    "strategie": "macd_long",
+    "punkte": 0.349,
+    "rang": 2,
+    "beste": false,
+    "watchlist": false
+   },
+   "ZTS": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.4399,
+    "rang": 6,
+    "beste": false,
+    "watchlist": false
+   },
+   "CCEP": {
+    "strategie": "macd_long",
+    "punkte": 0.4207,
+    "rang": 4,
     "beste": false,
     "watchlist": false
    }
@@ -6062,6 +5901,11 @@
    "AAPL",
    "AMZN",
    "LLY",
+   "MSFT"
+  ],
+  "2026-12-04": [
+   "AAPL",
+   "COST",
    "MSFT"
   ]
  },
@@ -7983,6 +7827,11 @@
    "AAPL": 0.5003,
    "LLY": 0.4811,
    "MSFT": 0.4471
+  },
+  "2026-12-04": {
+   "AAPL": 0.4726,
+   "COST": 0.4108,
+   "MSFT": 0.4521
   }
  }
 }

@@ -1,12 +1,12 @@
 {
- "stand": "04.12.2026 12:41 Uhr",
- "tag": "2026-12-03",
+ "stand": "05.12.2026 05:45 Uhr",
+ "tag": "2026-12-04",
  "monat": "2026-12",
  "aktien": 523,
  "anteil": 0.3,
  "schwelle": 0.5689397224885732,
  "warnungen": [
-  "Alte Kurse (nicht bis 03.12.2026) bei 1 Aktien: TECH – sie werden heute nicht gehandelt."
+  "Alte Kurse (nicht bis 04.12.2026) bei 1 Aktien: TECH – sie werden heute nicht gehandelt."
  ],
  "gelernt": [
   {
@@ -448,106 +448,106 @@
  "training": 482625,
  "training_bis": "2026-11-30",
  "guete": {
-  "auc": 0.508784855561353,
+  "auc": 0.5067310457616302,
   "fuenftel": [
    {
     "fuenftel": 1,
-    "R": 0.002012849787910173,
-    "n": 4605,
-    "treffer": 0.5061889250814332
+    "R": 0.00869226724434732,
+    "n": 4623,
+    "treffer": 0.5111399524118537
    },
    {
     "fuenftel": 2,
-    "R": 0.023036988313211697,
-    "n": 4605,
-    "treffer": 0.5226927252985885
+    "R": 0.024594691561426126,
+    "n": 4622,
+    "treffer": 0.5233665080051926
    },
    {
     "fuenftel": 3,
-    "R": 0.004888577489082874,
-    "n": 4604,
-    "treffer": 0.511511728931364
+    "R": 0.005647107748607839,
+    "n": 4623,
+    "treffer": 0.5120051914341337
    },
    {
     "fuenftel": 4,
-    "R": -0.022129557994426875,
-    "n": 4605,
-    "treffer": 0.5087947882736157
+    "R": -0.020002009385117706,
+    "n": 4622,
+    "treffer": 0.5097360450021635
    },
    {
     "fuenftel": 5,
-    "R": 0.0037626582540544436,
-    "n": 4605,
-    "treffer": 0.5333333333333333
+    "R": 0.002794375291778042,
+    "n": 4623,
+    "treffer": 0.5327709279688514
    }
   ],
   "auc_je_jahr": {
    "2025": 0.47655911996538847,
-   "2026": 0.5115337102665043
+   "2026": 0.5091522405086076
   },
-  "n": 23024
+  "n": 23113
  },
  "fehler": {
   "tabelle": [
    {
     "grund": "branche",
     "text": "Branche schwach",
-    "alle": 0.1457420620019193,
-    "ausgewaehlt": 0.16145021951564933
+    "alle": 0.14520285999334887,
+    "ausgewaehlt": 0.1613588110403397
    },
    {
     "grund": "zeit",
     "text": "Zeitstopp ohne Schwung",
-    "alle": 0.1275086577377227,
-    "ausgewaehlt": 0.1315677666052967
+    "alle": 0.12745261057532425,
+    "ausgewaehlt": 0.13149327671620664
    },
    {
     "grund": "zahlen",
     "text": "Quartalszahlen",
-    "alle": 0.10159803062544331,
-    "ausgewaehlt": 0.05806542982580371
+    "alle": 0.10134685733288992,
+    "ausgewaehlt": 0.058174097664543525
    },
    {
     "grund": "normal",
     "text": "Normales Auf und Ab (kein besonderer Grund)",
-    "alle": 0.0960070096382526,
-    "ausgewaehlt": 0.10763347967709956
+    "alle": 0.09561024276687728,
+    "ausgewaehlt": 0.1075725406935598
    },
    {
     "grund": "markt",
     "text": "Absturz des Gesamtmarkts",
-    "alle": 0.075144991029332,
-    "ausgewaehlt": 0.06741254779776236
+    "alle": 0.07540738277352843,
+    "ausgewaehlt": 0.06751592356687898
    },
    {
     "grund": "stop_eng",
     "text": "Stop zu eng (Kurs war danach schnell wieder über dem Einstieg)",
-    "alle": 0.04376851504151542,
-    "ausgewaehlt": 0.05197564084407308
+    "alle": 0.04398071167276355,
+    "ausgewaehlt": 0.05251238499646143
    },
    {
     "grund": "zu_spaet",
     "text": "Signal zu spät (Aktie war schon weit gelaufen)",
-    "alle": 0.039470939208077774,
-    "ausgewaehlt": 0.024500778926497664
+    "alle": 0.03932490854672431,
+    "ausgewaehlt": 0.02448690728945506
    },
    {
     "grund": "kursluecke",
     "text": "Kurslücke unter den Stop (über Nacht)",
-    "alle": 0.029749238536320773,
-    "ausgewaehlt": 0.03823820988528537
+    "alle": 0.029680744928500168,
+    "ausgewaehlt": 0.03821656050955414
    },
    {
     "grund": "nachricht",
     "text": "Plötzlicher Einbruch nur dieser Aktie (vermutlich eine Nachricht)",
-    "alle": 0.01076480160220303,
-    "ausgewaehlt": 0.006797903979606288
+    "alle": 0.010724975058197538,
+    "ausgewaehlt": 0.006794055201698514
    }
   ],
-  "n_alle": 23967,
-  "n_ausgewaehlt": 7061,
-  "verlust_alle": 0.4822046981265907,
-  "verlust_ausgewaehlt": 0.483217674550347
+  "n_alle": 24056,
+  "n_ausgewaehlt": 7065,
+  "verlust_alle": 0.48096109078816096,
+  "verlust_ausgewaehlt": 0.48308563340410476
  },
  "bot_trades": [
   {
