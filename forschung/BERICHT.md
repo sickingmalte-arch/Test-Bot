@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 05.12.2026 16:57 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 05.12.2026 19:04 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 04.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0813 $
 
@@ -38,10 +38,10 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
 AAPL: No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS (TIKR, 05.12. 15:51)  
 AAPL: Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion (24/7 Wall St., 05.12. 13:57)  
-MSFT: 3 Reasons Microsoft Could Be a Millionaire-Maker Stock -- and 1 Reason It Might Not (Motley Fool, 05.12. 14:25)  
-MSFT: Get your cash out of US banks now and change passwords quickly, warns Yang: ‘Rolling outages’ are coming (Moneywise, 05.12. 14:15)  
+MSFT: Microsoft Stock Just Had Its Worst Week Since March 2020 (24/7 Wall St., 05.12. 18:03)  
+MSFT: Prediction: This Will Be Microsoft's Stock Price by the End of 2027 (Motley Fool, 05.12. 17:47)  
+COST: Costco Just Paid a $30 Special Dividend. Its December 10 Report Has to Prove the Cash Keeps Coming (TIKR, 05.12. 18:35)  
 COST: Costco's holiday momentum just left analysts impressed (TheStreet, 05.12. 04:33)  
-COST: 5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027 (Insider Monkey, 05.12. 03:01)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
 📰 Schlagzeilen: Spricht eine erkannte Meldung der letzten Tage gegen ein Signal (⚠️, z. B. Herabstufung, Kapitalerhöhung, Ermittlungen, Übernahme), wartet der Bot (⏸ WARTEN – Nachricht) und kauft auch im Papier-Depot nicht. Die Wortsuche versteht keinen Zusammenhang – vor dem Kauf selbst lesen. Rückwirkend lässt sich diese Regel nicht testen; im Rückblick gilt sie nur für den letzten Tag.  
@@ -87,7 +87,7 @@ Lernregel: Ab 20 Trades wird eine Strategie pausiert, wenn sie im Schnitt mehr a
 
 Depotwert am 04.12.2026: 9.951,07 € (-0,5 %) · davon frei: 9.191,54 € · 1/7 Positionen, offenes Risiko 0,9 %  
 Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 9.913,68 € (-0,9 %)  
-Neu am 04.12.: ausgestiegen: COST (Zeitstopp, +178,16 €, +2,44 R), AMZN (Zeitstopp, +10,57 €, +0,14 R).  
+Seit dem letzten Lauf gibt es keinen neuen fertigen Kurstag – nichts zu tun (Stand 04.12.2026).  
 Abgeschlossene Trades: 9 · Gewinner: 4 (44 %) · Summe -109,60 € · größter Rückgang 2,8 % · Kosten: Gebühren 0,00 € + Spread ca. 20,90 €  
 Zinsen aufs freie Geld bisher: 3,88 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
 Keine Aufträge für den nächsten Handelstag.  
