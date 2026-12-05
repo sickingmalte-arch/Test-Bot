@@ -14,11 +14,11 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 - [[Strategien/Abbruch Short|Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: ✅ aktiv (Ø -0,05 R über die letzten 60 Trades)
 - [[Strategien/RSI-2-Übertreibung Short|RSI-2-Übertreibung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: ✅ aktiv (Ø +0,12 R über die letzten 60 Trades)
+- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: ✅ aktiv (Ø +0,13 R über die letzten 60 Trades)
 - [[Strategien/Rückfall Short|Rückfall ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,12 R)
 - [[Strategien/MACD-Wende Short|MACD-Wende ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: ✅ aktiv (Ø -0,09 R über die letzten 60 Trades)
+- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,10 R)
 - [[Strategien/Erholung Short|Erholung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: ✅ aktiv (Ø +0,13 R über die letzten 60 Trades)
 - [[Strategien/Squeeze-Abbruch Short|Squeeze-Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
@@ -31,17 +31,18 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 ### Änderungen der letzten 30 Tage
 
 - Do 05.11.: [[Strategien/MACD-Wende Long|MACD-Wende ↑]] ⏸ pausiert/aus
+- Fr 04.12.: [[Strategien/Rücksetzer Long|Rücksetzer ↑]] ⏸ pausiert/aus
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3099 Trades · Ø +0,11 R · Treffer 56 %
+- Insgesamt: 3102 Trades · Ø +0,11 R · Treffer 56 %
 - Ziel: 1007× (32 %), Ø +0,91 R
-- Zeitstopp: 721× (23 %), Ø +0,02 R
+- Zeitstopp: 724× (23 %), Ø +0,02 R
 - Stop: 616× (20 %), Ø -0,99 R
 - vor Quartalszahlen: 510× (16 %), Ø -0,03 R
 - Ziel (Kurslücke): 135× (4 %), Ø +1,09 R
 - Stop (Kurslücke): 110× (4 %), Ø -1,13 R
-- Long: 3099 Trades · Ø +0,11 R · Treffer 56 %
+- Long: 3102 Trades · Ø +0,11 R · Treffer 56 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -65,12 +66,12 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
-| unter 30 % | 592 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1153 | 35 % | 41 % | 56 % | +0,09 R |
-| 40–50 % | 878 | 45 % | 48 % | 55 % | +0,10 R |
-| ab 50 % | 470 | 55 % | 51 % | 57 % | +0,14 R |
+| unter 30 % | 593 | 26 % | 42 % | 58 % | +0,12 R |
+| 30–40 % | 1155 | 35 % | 41 % | 56 % | +0,09 R |
+| 40–50 % | 880 | 45 % | 48 % | 55 % | +0,11 R |
+| ab 50 % | 471 | 55 % | 51 % | 57 % | +0,14 R |
 
-- Zusammen: 3093 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3099 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 55 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -79,9 +80,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1009 | 55 % | +0,10 R |
-| bärisches Kerzenmuster am Signaltag | 541 | 58 % | +0,12 R |
-| kein Kerzenmuster | 1549 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1005 | 56 % | +0,10 R |
+| bärisches Kerzenmuster am Signaltag | 544 | 58 % | +0,12 R |
+| kein Kerzenmuster | 1553 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -93,17 +94,17 @@ Zu jedem Signal zählt der Bot die guten und schlechten Schlagzeilen der letzten
 | --- | --- | --- | --- |
 | mehr gute Schlagzeilen | 3 | 0 % | -0,87 R |
 | mehr schlechte | 4 | 25 % | -0,81 R |
-| gleich viele oder keine | 19 | 21 % | -0,58 R |
+| gleich viele oder keine | 22 | 23 % | -0,51 R |
 
 - Gesammelt: 32 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).
 
 ## Aus dem Übungsdepot (echte Vorwärts-Trades)
 
-- 11 Trades · Ø -0,09 R · Treffer 45 % · Summe -236,78 €
-- Gewinn wieder abgegeben (erst mehr als den halben Weg zum Ziel im Plus, am Ende im Minus): 2 von 11
-- Stop mit Kurslücke (größerer Verlust als geplant): 1 von 11
-- Zeitstopp (nach 20 Tagen ohne Ziel und Stop): 1 von 11
-- Erst 11 Trades – für belastbare Schlüsse braucht es deutlich mehr (etwa 100).
+- 13 Trades · Ø -0,04 R · Treffer 54 % · Summe -219,18 €
+- Gewinn wieder abgegeben (erst mehr als den halben Weg zum Ziel im Plus, am Ende im Minus): 2 von 13
+- Stop mit Kurslücke (größerer Verlust als geplant): 1 von 13
+- Zeitstopp (nach 20 Tagen ohne Ziel und Stop): 3 von 13
+- Erst 13 Trades – für belastbare Schlüsse braucht es deutlich mehr (etwa 100).
 
 ## 🔎 Fehler-Analyse und Lernmodell
 
@@ -121,7 +122,7 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 
 ### Häufigste Fehler aller Kauf-Signale (12 Monate)
 
-Von 23967 gedachten Trades verloren 48 %; von den 7061 mit der besten Punktzahl 48 %.
+Von 24056 gedachten Trades verloren 48 %; von den 7065 mit der besten Punktzahl 48 %.
 
 - Branche schwach: 15 % aller Signale · bei den besten 16 %
 - Zeitstopp ohne Schwung: 13 % aller Signale · bei den besten 13 %

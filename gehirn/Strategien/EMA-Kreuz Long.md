@@ -14,12 +14,12 @@ tags:
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
 - Letzte 60 Trades: Ø -0,09 R · Treffer 43 % · ± Zufall 0,20 R
-- Ganze Geschichte: 309 Trades · Ø +0,06 R · Treffer 54 %
+- Ganze Geschichte: 310 Trades · Ø +0,06 R · Treffer 54 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
-- Zeitstopp: 90× (29 %), Ø +0,02 R
+- Zeitstopp: 91× (29 %), Ø +0,01 R
 - Ziel: 77× (25 %), Ø +0,97 R
 - Stop: 61× (20 %), Ø -1,01 R
 - vor Quartalszahlen: 60× (19 %), Ø +0,06 R
@@ -44,7 +44,7 @@ tags:
 
 ## Trades im Übungsdepot (Papier-Depot)
 
-- noch keine
+- [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]] (Zeitstopp, 2026-12-04)
 
 Übersicht: [[Start]] · [[Lehren]] · [[Meine Regeln]]
 %% BOT-ENDE %%

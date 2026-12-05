@@ -43,6 +43,7 @@ tags:
 
 ## Trades im Übungsdepot (Papier-Depot)
 
+- [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]] (Zeitstopp, 2026-12-04)
 - [[Trades/2026-11-03 MSFT RSI-2-Rücksetzer Long|MSFT +1,0 R]] (Ziel (Kurslücke), 2026-11-04)
 
 Übersicht: [[Start]] · [[Lehren]] · [[Meine Regeln]]

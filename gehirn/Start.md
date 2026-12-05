@@ -4,7 +4,7 @@ typ: "start"
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # 🧠 Gehirn des Swing-Bots
 
-Stand: Kurse bis Do 03.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: Kurse bis Fr 04.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 ```mermaid
 flowchart TB
@@ -12,13 +12,13 @@ flowchart TB
   termine["📅 Quartalszahlen<br/>24 Termine"]
   markt["🔴 Markt<br/>Nasdaq-100 unter der<br/>200-Tage-Linie: kein Kauf"]
   regeln["📝 Meine Regeln<br/>nichts gesperrt"]
-  subgraph KERN["🧠 9 Strategien · 8 aktiv"]
+  subgraph KERN["🧠 9 Strategien · 7 aktiv"]
     direction TB
     s0["✅ Ausbruch ↑<br/>Ø -0,09 R"]
     s1["✅ RSI-2-Rücksetzer ↑<br/>Ø -0,05 R"]
-    s2["✅ Gegenbewegung ↑<br/>Ø +0,12 R"]
+    s2["✅ Gegenbewegung ↑<br/>Ø +0,13 R"]
     s3["⏸ MACD-Wende ↑<br/>Ø -0,12 R"]
-    s4["✅ Rücksetzer ↑<br/>Ø -0,09 R"]
+    s4["⏸ Rücksetzer ↑<br/>Ø -0,10 R"]
     s5["✅ Squeeze-Ausbruch ↑<br/>Ø +0,13 R"]
     s6["✅ EMA-Kreuz ↑<br/>Ø -0,09 R"]
     s7["✅ ATR-Ausbruch ↑<br/>Ø -0,07 R"]
@@ -28,16 +28,16 @@ flowchart TB
     s2 ~~~ s7
     s3 ~~~ s8
   end
-  tb["📓 Tagebuch<br/>3.099 gedachte Trades"]
-  sig["🎯 Signale heute<br/>0 kaufen · 4 warten"]
-  depot["📒 Übungsdepot<br/>9.823 € (-1,8 %)<br/>2 offen"]
-  lehren["🎓 Lehren<br/>11 abgeschlossene Trades"]
+  tb["📓 Tagebuch<br/>3.102 gedachte Trades"]
+  sig["🎯 Signale heute<br/>0 kaufen · 3 warten"]
+  depot["📒 Übungsdepot<br/>9.815 € (-1,8 %)<br/>0 offen"]
+  lehren["🎓 Lehren<br/>13 abgeschlossene Trades"]
   kurse --> KERN
   termine -->|Sperre| KERN
   markt -->|Filter| KERN
   regeln --> KERN
   KERN -->|denkt mit| tb
-  tb -->|Lernregel: 1 pausiert| KERN
+  tb -->|Lernregel: 2 pausiert| KERN
   KERN --> sig
   sig -->|kauft zur Eröffnung| depot
   depot --> lehren
@@ -50,8 +50,8 @@ flowchart TB
   class kurse,termine,regeln ein
   class markt rot
   class tb,sig,depot,lehren aus2
-  class s0,s1,s2,s4,s5,s6,s7,s8 aktiv
-  class s3 pausiert
+  class s0,s1,s2,s5,s6,s7,s8 aktiv
+  class s3,s4 pausiert
   style KERN fill:#0b1016,stroke:#3987e5,color:#e6edf3
 ```
 
@@ -63,21 +63,21 @@ flowchart TB
 > - Er **liest [[Meine Regeln]]**: Dort kannst du Aktien sperren und Strategien ausschalten (Kästchen anhaken, dann hochladen – siehe Anleitung).
 > - **Eigene Gedanken** schreibst du am besten in die Trade-Notizen (unter „Meine Gedanken“) oder in eigene Notizen im Ordner `gehirn/Notizen` – die ändert der Bot nie. Die übrigen Seiten schreibt er bei jedem Lauf neu.
 
-## Heute: [[Tage/2026-12-03]] · Diese Woche: [[Wochen/2026-W49|Woche 49]]
+## Heute: [[Tage/2026-12-04]] · Diese Woche: [[Wochen/2026-W49|Woche 49]]
 
 - Signale: keine
-- 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Mi 02.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).
+- 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Do 03.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).
 
 ## Übungsdepot
 
-- 9.823,02 € (-1,8 % seit 2026-10-20) · 2 offen · 11 Trades · Ø -0,09 R · Treffer 45 %
-- Letzte Trades: [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]], [[Trades/2026-10-21 INTU ATR-Ausbruch Long|INTU -0,3 R]], [[Trades/2026-10-29 SOFI Ausbruch Long|SOFI -0,9 R]]
-- Rückblick 12 Monate: -0,9 % (alle Aktien kaufen und halten: -3,2 %)
+- 9.815,30 € (-1,8 % seit 2026-10-20) · 0 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
+- Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
+- Rückblick 12 Monate: -2,1 % (alle Aktien kaufen und halten: -6,7 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 
-- ✅ aktiv: [[Strategien/Ausbruch Long|Ausbruch ↑]], [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]], [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]], [[Strategien/Rücksetzer Long|Rücksetzer ↑]], [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]], [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]], [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]], [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]
-- ⏸ pausiert: [[Strategien/MACD-Wende Long|MACD-Wende ↑]]
+- ✅ aktiv: [[Strategien/Ausbruch Long|Ausbruch ↑]], [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]], [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]], [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]], [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]], [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]], [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]
+- ⏸ pausiert: [[Strategien/MACD-Wende Long|MACD-Wende ↑]], [[Strategien/Rücksetzer Long|Rücksetzer ↑]]
 - – Short ausgeschaltet: [[Strategien/Abbruch Short|Abbruch ↓]], [[Strategien/RSI-2-Übertreibung Short|RSI-2-Übertreibung ↓]], [[Strategien/Rückfall Short|Rückfall ↓]], [[Strategien/MACD-Wende Short|MACD-Wende ↓]], [[Strategien/Erholung Short|Erholung ↓]], [[Strategien/Squeeze-Abbruch Short|Squeeze-Abbruch ↓]], [[Strategien/EMA-Kreuz Short|EMA-Kreuz ↓]], [[Strategien/ATR-Abbruch Short|ATR-Abbruch ↓]]
 
 ## Deine Regeln → [[Meine Regeln]]
