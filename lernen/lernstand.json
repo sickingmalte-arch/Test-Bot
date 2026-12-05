@@ -1,5 +1,5 @@
 {
- "stand": "05.12.2026 05:45 Uhr",
+ "stand": "05.12.2026 14:26 Uhr",
  "tag": "2026-12-04",
  "monat": "2026-12",
  "aktien": 523,
@@ -458,7 +458,7 @@
    },
    {
     "fuenftel": 2,
-    "R": 0.024594691561426126,
+    "R": 0.02459469156142613,
     "n": 4622,
     "treffer": 0.5233665080051926
    },
@@ -476,7 +476,7 @@
    },
    {
     "fuenftel": 5,
-    "R": 0.002794375291778042,
+    "R": 0.00279437529177804,
     "n": 4623,
     "treffer": 0.5327709279688514
    }
@@ -703,6 +703,28 @@
    "verkauf_tag": "2026-11-25",
    "grund": "Ziel",
    "R": 1.8639917832342565,
+   "fehler": [],
+   "fertig": false,
+   "fehler_text": []
+  },
+  {
+   "ticker": "AMZN",
+   "strategie": "ema_kreuz_long",
+   "kauf_tag": "2026-11-06",
+   "verkauf_tag": "2026-12-04",
+   "grund": "Zeitstopp",
+   "R": 0.14010019924733716,
+   "fehler": [],
+   "fertig": false,
+   "fehler_text": []
+  },
+  {
+   "ticker": "XOM",
+   "strategie": "rsi2_long",
+   "kauf_tag": "2026-11-06",
+   "verkauf_tag": "2026-12-04",
+   "grund": "Zeitstopp",
+   "R": 0.35329643773894714,
    "fehler": [],
    "fertig": false,
    "fehler_text": []
