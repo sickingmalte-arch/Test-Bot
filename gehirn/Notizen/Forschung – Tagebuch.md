@@ -10,6 +10,18 @@ Hier schreibt der Forschungs-Bot jede geprüfte Idee auf, auch die, die durchfal
 > - Übernommen wird nur, was überall hilft. Ideen, die nur sortieren oder auswählen, müssen zusätzlich den Zufall schlagen (Gegenprobe), weil schon die Reihenfolge die Rendite um bis zu ±2 Punkte im Jahr verschiebt.
 > - Eingebaut wird nur per Pull Request nach deinem „Ja“.
 
+## 04.12.2026 (Freitag) · Sommerpause: keine neuen Käufe von Mai bis Oktober („Sell in May“)
+
+**Idee** (Freitags-Idee aus der Forschung): Bouman & Jacobsen (2002, *American Economic Review*) – Aktien bringen von November bis April deutlich mehr als von Mai bis Oktober („Sell in May and go away“, Halloween-Effekt), in 36 von 37 Ländern. Mit neueren Daten bestätigt (Andrade, Chhaochharia & Fuerst 2013), für die USA aber bezweifelt (Maberly & Pierce 2004). Für den Bot: Kauf-Signale auslassen, wenn der Kauf in die Monate Mai bis Oktober fiele. Offene Positionen laufen normal weiter, der Marktfilter bleibt. Vorab festgelegt: 1 Variante (Mai–Oktober wie in der Studie); widerlegt, wenn ein Zeitraum weniger Rendite oder mehr als 1 Punkt mehr Rückgang bringt oder die Idee nicht die beste von 6 Gegenproben schlägt. Gegenprobe: gleich viele zusätzliche Pausentage in gleich langen Blöcken an zufälligen Stellen.
+
+| Rendite pro Jahr / größter Rückgang | 2010–2014 | 2015–2021 | 2022–2026 |
+|---|---:|---:|---:|
+| Jetziger Bot | +11,5 % / −15 % | +12,5 % / −17 % | +7,7 % / −15 % |
+| Sommerpause (Mai–Oktober) | +9,2 % / −12 % | +5,3 % / −16 % | +2,7 % / −18 % |
+| Zufällige Pausen gleicher Länge (6 Läufe, nur Rendite) | +0,8 bis +12,2 % | +1,2 bis +7,9 % | −0,5 bis +6,3 % |
+
+**Ergebnis:** nicht übernommen. In allen drei Zeiträumen weniger Rendite (−2,4 / −7,3 / −5,1 Punkte), 2022–2026 sogar 2 Punkte mehr Rückgang. Die Sommerpause halbiert die Zahl der Trades (rund 55–65 statt 105–125 im Jahr), aber Trefferquote (57–58 %) und Gewinn je Trade bleiben gleich: Die Trades im Sommer sind nicht schlechter als die im Winter. Zufällige Pausen gleicher Länge landen im selben Bereich, ein Sommer-Effekt ist bei den kurzen Trades des Bots nicht zu sehen. Nebenbei bestätigt: Lange Kaufpausen kosten den Bot viel Rendite, weil er von vielen kleinen Vorteilen lebt.
+
 ## 27.11.2026 (Freitag, nachgeholt am 28.11.) · 52-Wochen-Hoch: nur nahe am Hoch kaufen
 
 **Idee** (Freitags-Idee aus der Forschung): George & Hwang (2004, *Journal of Finance*) – wie nah eine Aktie an ihrem 52-Wochen-Hoch steht, sagt künftige Renditen besser voraus als die vergangene Rendite selbst (Anleger nehmen das alte Hoch als Anker und kaufen gute Nachrichten dort zu zögerlich). Für den Bot: ein Kauf-Signal weglassen, wenn der Schlusskurs am Signaltag unter 90 % bzw. 95 % des höchsten Kurses der letzten 252 Börsentage liegt. 2 Varianten, vorher festgelegt, je mit 6 Gegenproben (gleich viele Signale zufällig weglassen).

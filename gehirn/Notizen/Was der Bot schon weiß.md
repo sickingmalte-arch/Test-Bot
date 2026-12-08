@@ -3,7 +3,7 @@ tags: [lernen, forschung, uebersicht]
 ---
 # 🔬 Was der Bot schon weiß
 
-Stand: 28.11.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: 04.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz ändert der Bot nie. Zurück zur [[Start|Startseite]] · neue Ideen des Forschungs-Bots: [[Notizen/Forschung – Tagebuch]] · was der Bot aus den eigenen Trades lernt: [[Lehren]].
 
@@ -23,7 +23,7 @@ Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz 
 pie showData
     title Geprüfte Ideen
     "übernommen" : 6
-    "nicht übernommen" : 87
+    "nicht übernommen" : 88
 ```
 
 ## ✅ Steckt im Bot
@@ -128,6 +128,7 @@ pie showData
 | Marktfilter 2: Ampel schaltet erst nach 2 Tagen um | −0,5 / +2,3 / +0,2 Pkt | [[Notizen/Forschung – Tagebuch]] |
 | 52-Wochen-Hoch 1: nur kaufen ab 90 % des 52-Wochen-Hochs | −4,8 / −0,8 / −2,0 Pkt, Zufall meist besser | [[Notizen/Forschung – Tagebuch]] |
 | 52-Wochen-Hoch 2: nur kaufen ab 95 % des 52-Wochen-Hochs | −7,2 / −2,2 / −1,6 Pkt, Zufall meist besser | [[Notizen/Forschung – Tagebuch]] |
+| Sommerpause: keine neuen Käufe von Mai bis Oktober („Sell in May“) | −2,4 / −7,3 / −5,1 Pkt, halb so viele Trades bei gleicher Trefferquote, zufällige Pausen gleich gut | [[Notizen/Forschung – Tagebuch]] |
 
 ## ℹ️ Nur zur Info – der Bot handelt nicht danach
 
