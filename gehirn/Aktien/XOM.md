@@ -10,7 +10,7 @@ Branche: Energie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=XOM)
 
-**Stand Fr 04.12. 2026:** BEOBACHTEN
+**Stand Mo 07.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Fr 29.01.
 
 ## Übungsdepot
@@ -20,10 +20,10 @@ Branche: Energie (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 146 Trades · Ø +0,03 R · Treffer 55 %
+- **Alle Strategien zusammen:** 147 Trades · Ø +0,05 R · Treffer 56 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 8 Trades · Ø -0,05 R · Treffer 50 %
-- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 30 Trades · Ø +0,13 R · Treffer 63 %
-- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 8 Trades · Ø +0,06 R · Treffer 50 %
+- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 30 Trades · Ø +0,20 R · Treffer 67 %
+- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 9 Trades · Ø +0,15 R · Treffer 56 %
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 21 Trades · Ø -0,06 R · Treffer 48 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 28 Trades · Ø +0,17 R · Treffer 61 %
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 6 Trades · Ø +0,01 R · Treffer 50 %

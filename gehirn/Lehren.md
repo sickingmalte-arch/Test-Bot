@@ -30,19 +30,18 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ### Änderungen der letzten 30 Tage
 
-- Do 05.11.: [[Strategien/MACD-Wende Long|MACD-Wende ↑]] ⏸ pausiert/aus
 - Fr 04.12.: [[Strategien/Rücksetzer Long|Rücksetzer ↑]] ⏸ pausiert/aus
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3102 Trades · Ø +0,11 R · Treffer 56 %
-- Ziel: 1007× (32 %), Ø +0,91 R
+- Insgesamt: 3102 Trades · Ø +0,11 R · Treffer 57 %
+- Ziel: 1009× (33 %), Ø +0,91 R
 - Zeitstopp: 724× (23 %), Ø +0,02 R
-- Stop: 616× (20 %), Ø -0,99 R
+- Stop: 613× (20 %), Ø -0,99 R
 - vor Quartalszahlen: 510× (16 %), Ø -0,03 R
 - Ziel (Kurslücke): 135× (4 %), Ø +1,09 R
-- Stop (Kurslücke): 110× (4 %), Ø -1,13 R
-- Long: 3102 Trades · Ø +0,11 R · Treffer 56 %
+- Stop (Kurslücke): 111× (4 %), Ø -1,13 R
+- Long: 3102 Trades · Ø +0,11 R · Treffer 57 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -66,13 +65,13 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
-| unter 30 % | 593 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1155 | 35 % | 41 % | 56 % | +0,09 R |
-| 40–50 % | 880 | 45 % | 48 % | 55 % | +0,11 R |
+| unter 30 % | 592 | 26 % | 42 % | 58 % | +0,12 R |
+| 30–40 % | 1156 | 35 % | 41 % | 56 % | +0,09 R |
+| 40–50 % | 880 | 45 % | 48 % | 56 % | +0,11 R |
 | ab 50 % | 471 | 55 % | 51 % | 57 % | +0,14 R |
 
 - Zusammen: 3099 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
-- Trades im Plus je Gruppe: 55 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
+- Trades im Plus je Gruppe: 56 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
 
@@ -80,9 +79,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1005 | 56 % | +0,10 R |
-| bärisches Kerzenmuster am Signaltag | 544 | 58 % | +0,12 R |
-| kein Kerzenmuster | 1553 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1007 | 55 % | +0,10 R |
+| bärisches Kerzenmuster am Signaltag | 545 | 58 % | +0,13 R |
+| kein Kerzenmuster | 1550 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
