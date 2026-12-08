@@ -1,5 +1,5 @@
 {
- "stand": "08.12.2026 09:22 Uhr",
+ "stand": "08.12.2026 16:34 Uhr",
  "tag": "2026-12-07",
  "monat": "2026-12",
  "anteil": 0.3,
@@ -2070,8 +2070,8 @@
    },
    "BF-B": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.5005,
-    "rang": 26,
+    "punkte": 0.5034,
+    "rang": 27,
     "beste": false,
     "watchlist": false
    },
@@ -2961,8 +2961,8 @@
    },
    "BF-B": {
     "strategie": "ema_kreuz_long",
-    "punkte": 0.4507,
-    "rang": 8,
+    "punkte": 0.4478,
+    "rang": 7,
     "beste": false,
     "watchlist": false
    },
