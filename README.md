@@ -328,7 +328,10 @@ Der Forschungs-Bot sucht jeden Tag eine neue Idee aus Fachartikeln, Forschungsar
 sie ehrlich. Das Rechnen übernimmt GitHub (`forschung.yml`):
 - **Prüfstand:** Rückblick 2010–2026 mit dem echten Bot, mit Gegenprobe gegen Zufall.
 - **Experimentier-Depot:** ein eigenes Übungsdepot mit 10.000 € Spielgeld, das nach jedem Morgen-Lauf eine Idee live
-  ausprobiert (zum Start: „Lernmodell: beste Punktzahl zuerst“).
+  ausprobiert. Vom 02.11. bis 09.12.2026 lief „Lernmodell: beste Punktzahl zuerst“ (archiviert in
+  `forschung/experiment_archiv/`), seit dem 09.12.2026 auf Wunsch des Besitzers „Ohne Marktfilter“: Es kauft auch, wenn der
+  Nasdaq-100 unter seiner 200-Tage-Linie liegt. Das Übungsdepot behält den Filter (Kaufregeln eingefroren). Wechselt die
+  Idee in `forschung/experiment.json`, legt der nächste Lauf das alte Depot ins Archiv und beginnt neu mit 10.000 €.
 - **Optionen-Vorwärts-Test** (`optionen-vorwaerts.yml`, werktags während der US-Börsenzeit, angestoßen von der
   Live-Kette gegen 16:15 Uhr deutscher Zeit = 10:15 Uhr New York):
   Für jeden Kauf-Auftrag des Übungsdepots holt er den echten Preis des Calls am Kursziel von Yahoo und vergleicht ihn

@@ -96,6 +96,7 @@ LERNEN_PAUSE_AB = -0.10          # Pause, wenn der Schnitt unter −0,1 R fällt
 LERNEN_WIEDER_AB = 0.0           # wieder aktiv, sobald der Schnitt über 0 R steigt
 LERNEN_LANG_MIN = 50             # ab so vielen Trades insgesamt muss eine Strategie im Schnitt im Plus sein
 MARKTFILTER_TAGE = 200           # Marktfilter: Long nur über, Short nur unter der 200-Tage-Linie des Nasdaq-100
+MARKTFILTER = True               # Marktfilter an (aus nur im Experimentier-Depot, Schalter in forschung/experiment.json)
 ZINS_ABSCHLAG = 0.5              # Bot-Papierdepot: Zinsen aufs freie Geld = EZB-Einlagesatz minus 0,5 Punkte, nie < 0
 EZB_EINLAGESATZ = "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata"
 TAGEBUCH_AB_KERZE = 100          # Tagebuch erst, wenn die Indikatoren eingeschwungen sind
@@ -330,7 +331,7 @@ def lies_einstellungen():
     einst.nachrichten_sperre, einst.nachrichten_tag = frozenset(), None  # Nachrichten-Regel (nur für den letzten Kurstag)
     einst.lern_sperre = {}  # Lernmodell: Signaltag -> Ticker, deren Punktzahl unter der Kauf-Schwelle liegt
     einst.lern_rang = {}  # Lernmodell: Signaltag -> {Ticker: Punktzahl} (beste Punktzahl wird zuerst gekauft)
-    einst.marktfilter = not einst.ohne_marktfilter
+    einst.marktfilter = MARKTFILTER and not einst.ohne_marktfilter
     einst.bruchstuecke = BRUCHSTUECKE or einst.bruchstuecke
     einst.ticker_liste = ticker_aus_text(einst.ticker if einst.ticker else ",".join(TICKER_LISTE))
     if einst.papier_neu and not einst.papier:

@@ -51,6 +51,34 @@ def vergleich(experiment, papier, idee):
             "kurve": kurve}
 
 
+def neue_idee(depot, idee):
+    """Wechselt die Idee in experiment.json, legt der Lauf das alte Depot ins Archiv (forschung/experiment_archiv/)
+    und beginnt ein frisches mit Spielgeld – so mischen sich zwei Ideen nie in einem Depot. Gibt den Archiv-Pfad zurück."""
+    alt = lies(depot)
+    if not alt or alt.get("experiment") == idee.get("name"):
+        return None
+    ordner = os.path.join(HIER, "experiment_archiv")
+    os.makedirs(ordner, exist_ok=True)
+    ziel = os.path.join(ordner, f"bis_{alt.get('bis') or 'unbekannt'}.json")
+    alt["experiment"] = alt.get("experiment") or ALTE_IDEE
+    with open(ziel, "w", encoding="utf-8") as f:
+        json.dump(alt, f, ensure_ascii=False, indent=1)
+    os.remove(depot)
+    return ziel
+
+
+def idee_merken(depot, idee):
+    """Name der Idee im eigenen Depot festhalten (für den nächsten Wechsel)."""
+    stand = lies(depot)
+    if stand and stand.get("experiment") != idee.get("name"):
+        stand["experiment"] = idee.get("name")
+        with open(depot, "w", encoding="utf-8") as f:
+            json.dump(stand, f, ensure_ascii=False, indent=1)
+
+
+ALTE_IDEE = "Lernmodell: beste Punktzahl zuerst"  # lief vom 02.11. bis zum Wechsel am 09.12.2026 (ohne Namen im Depot)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--konto", default="10000")
@@ -65,10 +93,14 @@ def main(argv=None):
         sys.path.insert(0, WURZEL)
         import swing_scanner as sw
         schalter_setzen(sw, idee.get("schalter"))
+        archiv = neue_idee(depot, idee)
+        if archiv:
+            print("Neue Idee – altes Experimentier-Depot archiviert:", os.path.relpath(archiv, WURZEL))
         sys.argv = ["swing_scanner.py", "--konto", a.konto, "--risiko", a.risiko, "--gebuehr", a.gebuehr, "--rueckblick", "0",
                     "--papier", depot, "--bericht", os.path.join(HIER, "BERICHT.md"),
                     "--lernmodell", os.path.join(WURZEL, "lernen")] + (["--ticker", a.ticker] if a.ticker else [])
         sw.main()
+        idee_merken(depot, idee)
     erg = vergleich(lies(depot), lies(os.path.join(WURZEL, "papier", "papier_depot.json")), idee)
     tagebuch = lies(os.path.join(HIER, "ergebnisse", "uebersicht.json"), [])
     with open(os.path.join(WURZEL, "docs", "forschung.json"), "w", encoding="utf-8") as f:

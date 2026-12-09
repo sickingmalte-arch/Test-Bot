@@ -10,6 +10,12 @@ Hier schreibt der Forschungs-Bot jede geprüfte Idee auf, auch die, die durchfal
 > - Übernommen wird nur, was überall hilft. Ideen, die nur sortieren oder auswählen, müssen zusätzlich den Zufall schlagen (Gegenprobe), weil schon die Reihenfolge die Rendite um bis zu ±2 Punkte im Jahr verschiebt.
 > - Eingebaut wird nur per Pull Request nach deinem „Ja“.
 
+## 09.12.2026 · Experimentier-Depot jetzt ohne Marktfilter
+
+**Wunsch des Besitzers** („Der Bot darf wieder handeln“, gewählt: Versuchs-Depot ohne Filter, ab heute): Das Übungsdepot kauft seit Mitte November nicht, weil der Nasdaq-100 unter seiner 200-Tage-Linie liegt. Ob der Filter hilft, ist offen – im Rückblick lag der Unterschied im Zufallsbereich. Das Übungsdepot behält den Filter (Kaufregeln eingefroren bis Ende Januar 2027), das Experimentier-Depot kauft ab dem 09.12. ohne ihn. Der Vergleich beider Depots zeigt live, was der Filter kostet oder bringt. Unter 30 Trades ist das nur eine Vermutung.
+
+Das bisherige Experiment „Lernmodell: beste Punktzahl zuerst“ (02.11.–08.12., 9 abgeschlossene Trades, Depotwert 9.864,82 € = −1,4 %, noch 1 offene Position TSLA) ist damit beendet und liegt in `forschung/experiment_archiv/`. Mit 9 Trades gibt es dazu keine Aussage.
+
 ## 04.12.2026 (Freitag) · Sommerpause: keine neuen Käufe von Mai bis Oktober („Sell in May“)
 
 **Idee** (Freitags-Idee aus der Forschung): Bouman & Jacobsen (2002, *American Economic Review*) – Aktien bringen von November bis April deutlich mehr als von Mai bis Oktober („Sell in May and go away“, Halloween-Effekt), in 36 von 37 Ländern. Mit neueren Daten bestätigt (Andrade, Chhaochharia & Fuerst 2013), für die USA aber bezweifelt (Maberly & Pierce 2004). Für den Bot: Kauf-Signale auslassen, wenn der Kauf in die Monate Mai bis Oktober fiele. Offene Positionen laufen normal weiter, der Marktfilter bleibt. Vorab festgelegt: 1 Variante (Mai–Oktober wie in der Studie); widerlegt, wenn ein Zeitraum weniger Rendite oder mehr als 1 Punkt mehr Rückgang bringt oder die Idee nicht die beste von 6 Gegenproben schlägt. Gegenprobe: gleich viele zusätzliche Pausentage in gleich langen Blöcken an zufälligen Stellen.
