@@ -1,160 +1,24 @@
 {
  "experiment": {
-  "name": "Lernmodell: beste Punktzahl zuerst",
-  "beschreibung": "Wie das Übungsdepot, nur: Gibt es mehr Kauf-Signale als freie Plätze, kauft es die Signale mit der besten Punktzahl des Lernmodells zuerst. Im Rückblick war das 2015–2021 und 2022–2026 besser, 2010–2014 aber schlechter – deshalb hier live mit Spielgeld weiter beobachtet.",
-  "seit": "2026-11-02",
+  "name": "Ohne Marktfilter",
+  "beschreibung": "Wie das Übungsdepot, nur ohne Marktfilter: Es kauft Kauf-Signale auch dann, wenn der Nasdaq-100 unter seiner 200-Tage-Linie liegt. Wunsch des Besitzers vom 09.12.2026 („Der Bot darf wieder handeln“), weil das Übungsdepot seit Mitte November wegen des Filters nicht kauft. Das Übungsdepot behält den Filter (Kaufregeln eingefroren bis Ende Januar 2027). So zeigt der Vergleich live, ob der Filter hilft. Vorher lief hier „Lernmodell: beste Punktzahl zuerst“ (archiviert in forschung/experiment_archiv/).",
+  "seit": "2026-12-08",
   "bis": "2026-12-08",
-  "experiment_prozent": -1.35,
-  "papier_prozent": -1.4,
-  "depotwert": 9864.82,
-  "positionen": 1,
-  "trades": 9,
-  "gewinner": 4,
+  "experiment_prozent": 0.0,
+  "papier_prozent": 0.0,
+  "depotwert": 10000.0,
+  "positionen": 0,
+  "trades": 0,
+  "gewinner": 0,
   "kurve": [
    {
-    "tag": "2026-11-02",
+    "tag": "2026-12-08",
     "experiment": 0.0,
     "papier": 0.0
-   },
-   {
-    "tag": "2026-11-03",
-    "experiment": 0.31,
-    "papier": -0.4
-   },
-   {
-    "tag": "2026-11-04",
-    "experiment": 0.38,
-    "papier": 1.09
-   },
-   {
-    "tag": "2026-11-05",
-    "experiment": -1.29,
-    "papier": -0.72
-   },
-   {
-    "tag": "2026-11-06",
-    "experiment": -1.34,
-    "papier": -1.24
-   },
-   {
-    "tag": "2026-11-09",
-    "experiment": -0.12,
-    "papier": 0.27
-   },
-   {
-    "tag": "2026-11-10",
-    "experiment": -0.51,
-    "papier": -0.39
-   },
-   {
-    "tag": "2026-11-11",
-    "experiment": -0.13,
-    "papier": -0.09
-   },
-   {
-    "tag": "2026-11-12",
-    "experiment": 0.26,
-    "papier": 0.07
-   },
-   {
-    "tag": "2026-11-13",
-    "experiment": 0.33,
-    "papier": 0.58
-   },
-   {
-    "tag": "2026-11-16",
-    "experiment": -0.45,
-    "papier": -0.08
-   },
-   {
-    "tag": "2026-11-17",
-    "experiment": -0.8,
-    "papier": -1.39
-   },
-   {
-    "tag": "2026-11-18",
-    "experiment": -0.66,
-    "papier": -1.57
-   },
-   {
-    "tag": "2026-11-19",
-    "experiment": -1.57,
-    "papier": -1.87
-   },
-   {
-    "tag": "2026-11-20",
-    "experiment": -2.45,
-    "papier": -2.06
-   },
-   {
-    "tag": "2026-11-23",
-    "experiment": -1.57,
-    "papier": -1.93
-   },
-   {
-    "tag": "2026-11-24",
-    "experiment": -1.78,
-    "papier": -1.65
-   },
-   {
-    "tag": "2026-11-25",
-    "experiment": -2.14,
-    "papier": -1.94
-   },
-   {
-    "tag": "2026-11-27",
-    "experiment": -1.33,
-    "papier": -1.64
-   },
-   {
-    "tag": "2026-11-30",
-    "experiment": -1.15,
-    "papier": -1.44
-   },
-   {
-    "tag": "2026-12-01",
-    "experiment": -0.74,
-    "papier": -1.27
-   },
-   {
-    "tag": "2026-12-02",
-    "experiment": -0.41,
-    "papier": -1.22
-   },
-   {
-    "tag": "2026-12-03",
-    "experiment": -0.37,
-    "papier": -1.34
-   },
-   {
-    "tag": "2026-12-04",
-    "experiment": -0.49,
-    "papier": -1.42
-   },
-   {
-    "tag": "2026-12-07",
-    "experiment": -1.27,
-    "papier": -1.4
-   },
-   {
-    "tag": "2026-12-08",
-    "experiment": -1.35,
-    "papier": -1.4
    }
   ]
  },
  "ideen": [
-  {
-   "datum": "2026-11-18",
-   "datei": "optionen_put_verkauf",
-   "name": "Optionen 1: Put-Verkauf mit dem freien Geld (S&P 500, wie der CBOE-PutWrite-Index)",
-   "urteil": "Puts mit 100 % des freien Geldes: nicht überall besser als der Bot allein; Puts mit 50 % des freien Geldes, Rest verzinst: nicht überall besser als der Bot allein",
-   "plus": [
-    3.5,
-    3.0,
-    2.4
-   ]
-  },
   {
    "datum": "2026-11-23",
    "datei": "max_effekt_10",
@@ -252,6 +116,17 @@
     -7.2,
     -2.2,
     -1.6
+   ]
+  },
+  {
+   "datum": "2026-12-04",
+   "datei": "sommerpause",
+   "name": "Sommerpause: keine neuen Käufe von Mai bis Oktober („Sell in May“)",
+   "urteil": "nicht überall besser",
+   "plus": [
+    -2.4,
+    -7.3,
+    -5.1
    ]
   }
  ]
