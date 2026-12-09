@@ -294,6 +294,7 @@ Ehrlich zusammengefasst: Die Trefferquote steigt überall deutlich, die Rückgä
 - *Kaufen nach guten Zahlen* (24.11.2026, Post-Earnings-Drift, Bernard & Thomas 1989): nach einem Kurssprung von mindestens 2 ATR am Zahlen-Tag kaufen, nur außerhalb des Abwärtsmarkts bzw. immer – nicht in allen drei Zeiträumen besser (+0,0 / +1,1 / +0,2 und −0,5 / +1,0 / +0,2 Punkte). Die Regel kauft kaum (0 bis 18 Käufe je Zeitraum, unter 30 gibt es keine Aussage), zufällige Zusatz-Käufe waren oft genauso gut.
 - *Marktfilter feiner* (24.11.2026): S&P 500 statt Nasdaq-100 als Ampel (+1,3 / +1,2 / −0,6 Punkte) und Umschalten erst nach 2 Tagen auf der anderen Seite der 200-Tage-Linie (−0,5 / +2,3 / +0,2) – je ein Zeitraum schlechter. Zufällig verschobene Kaufpausen gleicher Länge streuten stärker als diese Unterschiede.
 - *52-Wochen-Hoch* (27.11.2026, George & Hwang 2004: Aktien nahe am 52-Wochen-Hoch laufen besser, Anker-Effekt): Kauf-Signale nur, wenn der Schluss mindestens 90 % bzw. 95 % des 52-Wochen-Hochs erreicht – in allen drei Zeiträumen schlechter (−4,8 / −0,8 / −2,0 und −7,2 / −2,2 / −1,6 Punkte), zufälliges Weglassen meist besser. Ein guter Teil der Gewinne kommt gerade aus Rücksetzern weit unter dem Hoch.
+- *Sommerpause* (04.12.2026, Bouman & Jacobsen 2002: „Sell in May and go away“, Aktien laufen von November bis April besser): keine neuen Käufe von Mai bis Oktober – in allen drei Zeiträumen schlechter (−2,4 / −7,3 / −5,1 Punkte), halb so viele Trades bei gleicher Trefferquote, zufällige Pausen gleicher Länge ähnlich. Die Sommer-Trades des Bots sind nicht schlechter als die im Winter.
 - *Zinsen auf das freie Geld* wurde für das Papier-Depot des Bots übernommen (24.11.2026, Messung und Wunsch des Besitzers): Einlagesatz der EZB minus 0,5 Punkte auf das Geld, das nicht in Aktien steckt, brachte +0,0 / +0,0 / +0,9 Punkte im Jahr und 2022–2026 1 Punkt weniger Rückgang (2015–2021 waren die Zinsen negativ). Keine Kaufregel, sondern Buchführung wie bei einem Broker mit Guthabenzinsen; Claude-Depot und Rückblick rechnen weiter ohne Zinsen.
 - *Höchstens 2 Positionen je Branche* wurde übernommen: Rendite in 5 von 6 Fällen besser (im Schnitt +0,4 Prozentpunkte, im sechsten innerhalb des Zufalls), größter Rückgang nie schlechter, meist 1–2 Prozentpunkte kleiner.
 
@@ -327,7 +328,10 @@ Der Forschungs-Bot sucht jeden Tag eine neue Idee aus Fachartikeln, Forschungsar
 sie ehrlich. Das Rechnen übernimmt GitHub (`forschung.yml`):
 - **Prüfstand:** Rückblick 2010–2026 mit dem echten Bot, mit Gegenprobe gegen Zufall.
 - **Experimentier-Depot:** ein eigenes Übungsdepot mit 10.000 € Spielgeld, das nach jedem Morgen-Lauf eine Idee live
-  ausprobiert (zum Start: „Lernmodell: beste Punktzahl zuerst“).
+  ausprobiert. Vom 02.11. bis 09.12.2026 lief „Lernmodell: beste Punktzahl zuerst“ (archiviert in
+  `forschung/experiment_archiv/`), seit dem 09.12.2026 auf Wunsch des Besitzers „Ohne Marktfilter“: Es kauft auch, wenn der
+  Nasdaq-100 unter seiner 200-Tage-Linie liegt. Das Übungsdepot behält den Filter (Kaufregeln eingefroren). Wechselt die
+  Idee in `forschung/experiment.json`, legt der nächste Lauf das alte Depot ins Archiv und beginnt neu mit 10.000 €.
 - **Optionen-Vorwärts-Test** (`optionen-vorwaerts.yml`, werktags während der US-Börsenzeit, angestoßen von der
   Live-Kette gegen 16:15 Uhr deutscher Zeit = 10:15 Uhr New York):
   Für jeden Kauf-Auftrag des Übungsdepots holt er den echten Preis des Calls am Kursziel von Yahoo und vergleicht ihn
