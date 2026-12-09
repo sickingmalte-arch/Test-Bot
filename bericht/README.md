@@ -1,52 +1,55 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Di 08.12.2026 07:47 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Mi 09.12.2026 07:47 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 07.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0874 $
+## 📈 SWING-SCANNER · Daten bis 08.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0858 $
 
-24× BEOBACHTEN  
-🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Fr 04.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).  
+1× ⏸ WARTEN · 23× BEOBACHTEN  
+🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Mo 07.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).  
 Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche und zusammen höchstens 5 % = 500 € Risiko – bei mehr Signalen die oberen nehmen.  
 
 | Ticker | Signal | Strategie | Kurs | Limit | Stop | Ziel | CRV | Stück | Einsatz | Risiko | Zahlen | News |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 65,30 | – | – | – | – | – | – | – | Di 02.03. |  |
-| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 13,39 | – | – | – | – | – | – | – | Mo 01.03. |  |
-| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 77,15 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | BEOBACHTEN |  | 252,99 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [CRWV](https://www.tradingview.com/chart/?symbol=CRWV) | BEOBACHTEN |  | 41,80 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [NBIS](https://www.tradingview.com/chart/?symbol=NBIS) | BEOBACHTEN |  | 86,60 | – | – | – | – | – | – | – | Do 11.02. |  |
-| [MELI](https://www.tradingview.com/chart/?symbol=MELI) | BEOBACHTEN |  | 1.355,72 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [IREN](https://www.tradingview.com/chart/?symbol=IREN) | BEOBACHTEN |  | 12,26 | – | – | – | – | – | – | – | Do 04.02. |  |
-| [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | BEOBACHTEN |  | 54,50 | – | – | – | – | – | – | – | Di 19.01. |  |
-| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | BEOBACHTEN |  | 322,93 | – | – | – | – | – | – | – | Do 28.01. |  |
-| [ASTS](https://www.tradingview.com/chart/?symbol=ASTS) | BEOBACHTEN |  | 24,85 | – | – | – | – | – | – | – | Mo 01.03. |  |
-| [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | BEOBACHTEN |  | 11,73 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [NVDA](https://www.tradingview.com/chart/?symbol=NVDA) | BEOBACHTEN |  | 120,93 | – | – | – | – | – | – | – | Mi 24.02. |  |
-| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | BEOBACHTEN |  | 423,76 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | BEOBACHTEN |  | 235,88 | – | – | – | – | – | – | – | Do 04.02. |  |
-| [META](https://www.tradingview.com/chart/?symbol=META) | BEOBACHTEN |  | 601,21 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | BEOBACHTEN |  | 265,90 | – | – | – | – | – | – | – | Mi 03.02. |  |
-| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | BEOBACHTEN |  | 340,17 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [AMD](https://www.tradingview.com/chart/?symbol=AMD) | BEOBACHTEN |  | 396,14 | – | – | – | – | – | – | – | Di 02.02. |  |
-| [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | BEOBACHTEN |  | 164,08 | – | – | – | – | – | – | – | Mo 01.02. |  |
-| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | BEOBACHTEN |  | 290,88 | – | – | – | – | – | – | – | Do 14.01. |  |
-| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | BEOBACHTEN |  | 1.320,09 | – | – | – | – | – | – | – | Mi 03.02. |  |
-| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 149,84 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 1.013,47 | – | – | – | – | – | – | – | Do 10.12. |  |
+| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | ⏸ WARTEN | Rücksetzer ↑ – Marktfilter (kein Long im Abwärtsmarkt) | 238,63 | – | – | – | – | – | – | – | Do 04.02. |  |
+| [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 67,52 | – | – | – | – | – | – | – | Di 02.03. |  |
+| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 13,10 | – | – | – | – | – | – | – | Mo 01.03. |  |
+| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 79,26 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | BEOBACHTEN |  | 260,31 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [CRWV](https://www.tradingview.com/chart/?symbol=CRWV) | BEOBACHTEN |  | 41,27 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [NBIS](https://www.tradingview.com/chart/?symbol=NBIS) | BEOBACHTEN |  | 85,12 | – | – | – | – | – | – | – | Do 11.02. |  |
+| [MELI](https://www.tradingview.com/chart/?symbol=MELI) | BEOBACHTEN |  | 1.360,56 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [IREN](https://www.tradingview.com/chart/?symbol=IREN) | BEOBACHTEN |  | 12,28 | – | – | – | – | – | – | – | Do 04.02. |  |
+| [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | BEOBACHTEN |  | 54,69 | – | – | – | – | – | – | – | Di 19.01. |  |
+| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | BEOBACHTEN |  | 325,67 | – | – | – | – | – | – | – | Do 28.01. |  |
+| [ASTS](https://www.tradingview.com/chart/?symbol=ASTS) | BEOBACHTEN |  | 25,00 | – | – | – | – | – | – | – | Mo 01.03. |  |
+| [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | BEOBACHTEN |  | 12,03 | – | – | – | – | – | – | – | Fr 29.01. |  |
+| [NVDA](https://www.tradingview.com/chart/?symbol=NVDA) | BEOBACHTEN |  | 119,45 | – | – | – | – | – | – | – | Mi 24.02. |  |
+| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | BEOBACHTEN |  | 438,65 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [META](https://www.tradingview.com/chart/?symbol=META) | BEOBACHTEN |  | 607,66 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | BEOBACHTEN |  | 261,74 | – | – | – | – | – | – | – | Mi 03.02. |  |
+| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | BEOBACHTEN |  | 335,47 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [AMD](https://www.tradingview.com/chart/?symbol=AMD) | BEOBACHTEN |  | 385,38 | – | – | – | – | – | – | – | Di 02.02. |  |
+| [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | BEOBACHTEN |  | 169,64 | – | – | – | – | – | – | – | Mo 01.02. |  |
+| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | BEOBACHTEN |  | 286,56 | – | – | – | – | – | – | – | Do 14.01. |  |
+| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | BEOBACHTEN |  | 1.309,94 | – | – | – | – | – | – | – | Mi 03.02. |  |
+| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 149,69 | – | – | – | – | – | – | – | Fr 29.01. |  |
+| [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 998,82 | – | – | – | – | – | – | – | Do 10.12. |  |
 
+📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+AMZN: The next big trade may have nothing to do with AI (Yahoo Finance, 08.12. 21:00)  
+AMZN: Is the department store dead? Saks and Neiman Marcus' CEO has a very different bet on holiday shopping. (Yahoo Finance, 08.12. 17:58)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
+📰 Schlagzeilen: Spricht eine erkannte Meldung der letzten Tage gegen ein Signal (⚠️, z. B. Herabstufung, Kapitalerhöhung, Ermittlungen, Übernahme), wartet der Bot (⏸ WARTEN – Nachricht) und kauft auch im Papier-Depot nicht. Die Wortsuche versteht keinen Zusammenhang – vor dem Kauf selbst lesen. Rückwirkend lässt sich diese Regel nicht testen; im Rückblick gilt sie nur für den letzten Tag.  
 
 ## 🧠 LERNMODELL (nur Anzeige – entscheidet nicht über Käufe)
 
 Das Lernmodell gibt jedem Kauf-Signal eine Punktzahl (geschätzte Chance, dass der Trade im Plus endet). ✅ = unter den besten 30 % der Signale der 12 Monate davor. Nur zur Anzeige – gekauft wird nach den Regeln ohne Lernmodell.  
-⚠️ Für den Mo 07.12. gibt es noch keine Punktzahlen (letzter Lern-Lauf: Kurse bis Fr 04.12.).  
+⚠️ Für den Di 08.12. gibt es noch keine Punktzahlen (letzter Lern-Lauf: Kurse bis Mo 07.12.).  
 Trennschärfe der letzten 12 Monate: 0,51 (0,50 = Münzwurf) · Modell vom 2026-12, gelernt aus 482.625 gedachten Trades  
 Worauf es am meisten achtet: Anteil Aktien über 50-Tage-Linie (je niedriger, desto besser), Chance/Risiko (je niedriger, desto besser), Markt 1 Monat (je niedriger, desto besser), Branche über 50-Tage-Linie (je niedriger, desto besser), Momentum 12 Monate ohne letzten Monat (im Zusammenspiel).  
 Häufigste Fehler (alle Signale, 12 Monate): Branche schwach 15 %, Zeitstopp ohne Schwung 13 %, Quartalszahlen 10 %, Normales Auf und Ab (kein besonderer Grund) 10 %.  
 Fehler-Analyse der letzten Verluste im Übungsdepot: INTU -0,3 R: Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung · MSFT -0,8 R: Absturz des Gesamtmarkts, Branche schwach · JPM -0,7 R: Absturz des Gesamtmarkts  
-⚠️ Daten des Lern-Laufs: Alte Kurse (nicht bis 04.12.2026) bei 1 Aktien: TECH – sie werden heute nicht gehandelt.  
 Alles dazu: lernen/LERNEN.md · ehrlicher Rückblick: lernen/RUECKBLICK.md  
 
 ## 🧠 WIE LIEFEN DIE STRATEGIEN ZULETZT? (Strategie-Tagebuch – jede Strategie handelt gedanklich mit)
@@ -55,8 +58,8 @@ Alles dazu: lernen/LERNEN.md · ehrlicher Rückblick: lernen/RUECKBLICK.md
 | Strategie | Trades | Ø je Trade | ≈ je Trade | ± Zufall | Einschätzung | Status |
 | --- | --- | ---: | --- | ---: | --- | --- |
 | Ausbruch ↑ | 60 von 322 | -0,09 R | -8,85 € | ±0,21 R | unklar – kann Zufall sein | ✅ aktiv |
-| RSI-2-Rücksetzer ↑ | 60 von 505 | -0,05 R | -5,46 € | ±0,21 R | unklar – kann Zufall sein | ✅ aktiv |
-| Gegenbewegung ↑ | 60 von 158 | +0,13 R | +13 € | ±0,19 R | unklar – kann Zufall sein | ✅ aktiv |
+| RSI-2-Rücksetzer ↑ | 60 von 504 | -0,05 R | -5,46 € | ±0,21 R | unklar – kann Zufall sein | ✅ aktiv |
+| Gegenbewegung ↑ | 60 von 157 | +0,13 R | +13 € | ±0,19 R | unklar – kann Zufall sein | ✅ aktiv |
 | MACD-Wende ↑ | 60 von 391 | -0,12 R | -12 € | ±0,20 R | unklar – kann Zufall sein | ⏸ pausiert (lief zuletzt schlecht – kann auch Pech sein) |
 | Rücksetzer ↑ | 60 von 559 | -0,10 R | -10 € | ±0,21 R | unklar – kann Zufall sein | ⏸ pausiert (lief zuletzt schlecht – kann auch Pech sein) |
 | Squeeze-Ausbruch ↑ | 60 von 210 | +0,13 R | +13 € | ±0,21 R | unklar – kann Zufall sein | ✅ aktiv |
@@ -71,11 +74,11 @@ Lernregel: Ab 20 Trades wird eine Strategie pausiert, wenn sie im Schnitt mehr a
 
 ## 📒 PAPIER-DEPOT · Vorwärtstest seit 20.10.2026 mit 10.000 €
 
-Depotwert am 07.12.2026: 9.816,91 € (-1,8 %) · davon frei: 9.816,91 € · 0/7 Positionen, offenes Risiko 0,0 %  
-Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 9.303,21 € (-7,0 %)  
-Neu am 07.12.: keine Käufe oder Verkäufe.  
+Depotwert am 08.12.2026: 9.817,45 € (-1,8 %) · davon frei: 9.817,45 € · 0/7 Positionen, offenes Risiko 0,0 %  
+Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 9.340,60 € (-6,6 %)  
+Neu am 08.12.: keine Käufe oder Verkäufe.  
 Abgeschlossene Trades: 13 · Gewinner: 7 (54 %) · Summe -219,18 € · größter Rückgang 4,4 % · Kosten: Gebühren 12,00 € + Spread ca. 30,54 €  
-Zinsen aufs freie Geld bisher: 6,81 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
+Zinsen aufs freie Geld bisher: 7,35 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
 Keine Aufträge für den nächsten Handelstag.  
 Gespeichert in: papier/papier\_depot.json im Repository (neu anfangen: die Datei im Repository löschen, die Historie bei GitHub behält den alten Stand). Simulation mit echten Kursen, ohne echtes Geld – Ausführung zur Eröffnung bzw. am Stop/Ziel, 0,00 € Gebühr + 0,1 % Spread je Order.  
 
@@ -99,11 +102,11 @@ Gespeichert in: papier/papier\_depot.json im Repository (neu anfangen: die Datei
 ## 🧠 CLAUDE-DEPOT (Versuch)
 
 Gleiche Regeln wie das Übungsdepot und am 22.10.2026 als genaue Kopie gestartet. Einziger Unterschied: Claude lässt einzelne Kauf-Signale aus – mit Begründung, festgehalten vor Börsenbeginn im GitHub-Thema „🧠 Claude-Depot: Entscheidungen“ (Tab Issues). Ohne Entscheidung nimmt das Claude-Depot alle Signale wie das Übungsdepot.  
-Seit Versuchsbeginn (22.10.2026, Stand 07.12.2026): Claude-Depot -3,8 % · Übungsdepot -3,7 % · Nasdaq-100 -5,1 %. Der Unterschied zum Übungsdepot ist die Wirkung von Claudes Entscheidungen.  
+Seit Versuchsbeginn (22.10.2026, Stand 08.12.2026): Claude-Depot -3,8 % · Übungsdepot -3,7 % · Nasdaq-100 -4,7 %. Der Unterschied zum Übungsdepot ist die Wirkung von Claudes Entscheidungen.  
 Claudes letzte Entscheidung (Signale vom Do 05.11., festgehalten 06.11. 10:24 Uhr): genommen: AMZN – Zahlen erst 04.02., keine negative Nachricht, neue Branche; COST – Zahlen erst 10.12. nach dem Zeitstopp, keine negative Nachricht, neue Branche; XOM – Zahlen erst 29.01., keine klar negative Nachricht, Rücksetzer wie von der Strategie gedacht · Keine offenen Tipps; Boden jeweils nur zur Info; Nasdaq über 200-Tage-Linie, aber schwache Woche für Technik.  
-Depotwert am 07.12.2026: 9.810,10 € (-1,9 %) · davon frei: 9.810,10 € · 0/7 Positionen, offenes Risiko 0,0 %  
-Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 9.303,21 € (-7,0 %)  
-Neu am 07.12.: keine Käufe oder Verkäufe.  
+Depotwert am 08.12.2026: 9.810,10 € (-1,9 %) · davon frei: 9.810,10 € · 0/7 Positionen, offenes Risiko 0,0 %  
+Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 9.340,60 € (-6,6 %)  
+Neu am 08.12.: keine Käufe oder Verkäufe.  
 Abgeschlossene Trades: 13 · Gewinner: 7 (54 %) · Summe -219,18 € · größter Rückgang 4,4 % · Kosten: Gebühren 12,00 € + Spread ca. 30,54 €  
 Keine Aufträge für den nächsten Handelstag.  
 Gespeichert in: papier/claude\_depot.json im Repository (neu anfangen: die Datei im Repository löschen, die Historie bei GitHub behält den alten Stand). Simulation mit echten Kursen, ohne echtes Geld – Ausführung zur Eröffnung bzw. am Stop/Ziel, 0,00 € Gebühr + 0,1 % Spread je Order.  
@@ -125,49 +128,50 @@ Gespeichert in: papier/claude\_depot.json im Repository (neu anfangen: die Datei
 | [NOW](https://www.tradingview.com/chart/?symbol=NOW) | Long | Squeeze-Ausbruch ↑ | 21.10.26 | 133,42 | 28.10.26 | 134,76 | vor Quartalszahlen | 1.068 | +8,68 | +0,8 |
 
 
-## 🤖 VIRTUELLES DEPOT · Der Bot handelt seit 08.12.2025 mit 10.000 € nach seinen eigenen Signalen
+## 🤖 VIRTUELLES DEPOT · Der Bot handelt seit 09.12.2025 mit 10.000 € nach seinen eigenen Signalen
 
-Depotwert heute (mit Lernen): 10.097,27 € (+1,0 %) · davon frei: 10.097,27 € · 0/7 Positionen offen, offenes Risiko 0,0 %  
-Ohne Lernen: 10.039,45 € · Unterschied +58 € · Zufallsspanne ±1.223 € → Das liegt im Zufallsbereich – ob das Lernen hilft, lässt sich aus diesem Zeitraum nicht ablesen (das ist fast immer so).  
-Ohne Marktfilter: 10.077,72 € · Unterschied +20 € · Zufallsspanne ±1.354 € → im Zufallsbereich – in diesem Zeitraum kein klarer Unterschied.  
-Zum Vergleich – alle Ticker am 08.12. kaufen und halten: 9.190,91 € (-8,1 %)  
-Abgeschlossene Trades: 134 · Gewinner: 71 (53 %) · größter Rückgang des Depots: 5,0 % · höchstes gleichzeitiges Risiko: 5,0 % (7 Positionen)  
-Long: 134 Trades, 71 Gewinner, +97,27 € · Kosten: Gebühren 0,00 € + Spread ca. 211,01 €  
+Depotwert heute (mit Lernen): 10.699,04 € (+7,0 %) · davon frei: 10.028,10 € · 1/7 Positionen offen, offenes Risiko 0,8 %  
+Ohne Lernen: 10.395,74 € · Unterschied +303 € · Zufallsspanne ±1.111 € → Das liegt im Zufallsbereich – ob das Lernen hilft, lässt sich aus diesem Zeitraum nicht ablesen (das ist fast immer so).  
+Ohne Marktfilter: 10.714,37 € · Unterschied -15 € · Zufallsspanne ±1.150 € → im Zufallsbereich – in diesem Zeitraum kein klarer Unterschied.  
+Zum Vergleich – alle Ticker am 09.12. kaufen und halten: 9.239,01 € (-7,6 %)  
+Abgeschlossene Trades: 126 · Gewinner: 72 (57 %) · größter Rückgang des Depots: 4,5 % · höchstes gleichzeitiges Risiko: 5,0 % (7 Positionen)  
+Long: 126 Trades, 72 Gewinner, +730,86 € · Kosten: Gebühren 0,00 € + Spread ca. 216,19 €  
 
 | Ticker | Art | Strategie | Einstieg | Einstiegskurs | Ausstieg | Ausstiegskurs | Grund | Einsatz | Ergebnis | Ergebnis % |
 | --- | --- | --- | --- | ---: | --- | ---: | --- | ---: | ---: | ---: |
-| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | Long | RSI-2-Rücksetzer ↑ | 06.11.26 | 145,51 | 04.12.26 | 149,94 | Zeitstopp | 291 | +8,87 | +3,0 |
-| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | Long | EMA-Kreuz ↑ | 06.11.26 | 231,62 | 04.12.26 | 235,14 | Zeitstopp | 463 | +7,05 | +1,5 |
+| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | Long | Rücksetzer ↑ | 16.11.26 | 351,38 | offen | 335,47 | noch im Depot (Tag 16/20) | 703 | -31,82 | -4,5 |
+| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | Long | EMA-Kreuz ↑ | 06.11.26 | 231,62 | 04.12.26 | 235,14 | Zeitstopp | 232 | +3,52 | +1,5 |
 | [COST](https://www.tradingview.com/chart/?symbol=COST) | Long | Ausbruch ↑ | 06.11.26 | 906,38 | 25.11.26 | 997,93 | Ziel | 1.813 | +183,10 | +10,1 |
-| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | Long | Trendlinien-Ausbruch ↑ | 05.11.26 | 323,07 | 18.11.26 | 286,23 | Stop | 646 | -73,69 | -11,4 |
-| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | Long | Squeeze-Ausbruch ↑ | 30.10.26 | 309,08 | 18.11.26 | 295,76 | Stop | 1.545 | -66,59 | -4,3 |
-| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | Long | Ausbruch ↑ | 05.11.26 | 493,48 | 17.11.26 | 463,52 | Stop | 987 | -59,92 | -6,1 |
-| [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | Long | Ausbruch ↑ | 29.10.26 | 15,19 | 16.11.26 | 13,50 | Stop | 850 | -94,52 | -11,1 |
-| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | Long | RSI-2-Rücksetzer ↑ | 05.11.26 | 333,33 | 05.11.26 | 311,19 | Stop | 1.000 | -66,42 | -6,6 |
-| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | Long | Rücksetzer ↑ | 29.10.26 | 26,25 | 05.11.26 | 21,47 | Stop | 525 | -95,73 | -18,2 |
-| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | Long | RSI-2-Rücksetzer ↑ | 03.11.26 | 454,37 | 04.11.26 | 483,71 | Ziel (Kurslücke) | 1.363 | +88,02 | +6,5 |
-| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | Long | Ausbruch ↑ | 02.11.26 | 164,03 | 04.11.26 | 154,36 | Stop (Kurslücke) | 164 | -9,67 | -5,9 |
-| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | Long | Rücksetzer ↑ | 23.10.26 | 332,91 | 02.11.26 | 369,30 | Ziel | 666 | +72,78 | +10,9 |
-| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | Long | Rücksetzer ↑ | 21.10.26 | 302,35 | 02.11.26 | 302,71 | vor Quartalszahlen | 1.512 | +1,78 | +0,1 |
+| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | Long | Rücksetzer ↑ | 30.10.26 | 469,28 | 20.11.26 | 449,64 | Stop (Kurslücke) | 1.877 | -78,53 | -4,2 |
+| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | Long | Trendlinien-Ausbruch ↑ | 05.11.26 | 323,07 | 18.11.26 | 286,23 | Stop | 323 | -36,85 | -11,4 |
+| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | Long | Squeeze-Ausbruch ↑ | 30.10.26 | 309,08 | 18.11.26 | 295,76 | Stop | 927 | -39,95 | -4,3 |
+| [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | Long | Ausbruch ↑ | 29.10.26 | 15,19 | 16.11.26 | 13,50 | Stop | 911 | -101,27 | -11,1 |
+| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | Long | Rücksetzer ↑ | 04.11.26 | 154,67 | 06.11.26 | 145,22 | Stop (Kurslücke) | 2.011 | -122,83 | -6,1 |
+| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | Long | Rücksetzer ↑ | 29.10.26 | 26,25 | 05.11.26 | 21,47 | Stop | 630 | -114,88 | -18,2 |
+| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | Long | Rücksetzer ↑ | 23.10.26 | 332,91 | 02.11.26 | 369,30 | Ziel | 999 | +109,16 | +10,9 |
 | [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | Long | Rücksetzer ↑ | 20.10.26 | 171,75 | 02.11.26 | 159,69 | vor Quartalszahlen | 515 | -36,19 | -7,0 |
 | [XOM](https://www.tradingview.com/chart/?symbol=XOM) | Long | ATR-Ausbruch ↑ | 26.10.26 | 161,27 | 29.10.26 | 163,11 | vor Quartalszahlen | 1.613 | +18,42 | +1,1 |
 | [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | Long | Squeeze-Ausbruch ↑ | 08.10.26 | 232,11 | 29.10.26 | 217,58 | Stop | 232 | -14,53 | -6,3 |
+| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | Long | Rücksetzer ↑ | 19.10.26 | 125,81 | 28.10.26 | 134,76 | vor Quartalszahlen | 629 | +44,72 | +7,1 |
+| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | Long | Rücksetzer ↑ | 01.10.26 | 26,21 | 28.10.26 | 26,32 | Zeitstopp | 603 | +2,46 | +0,4 |
 | [LLY](https://www.tradingview.com/chart/?symbol=LLY) | Long | Squeeze-Ausbruch ↑ | 21.10.26 | 1.128,23 | 28.10.26 | 1.154,98 | vor Quartalszahlen | 1.128 | +26,74 | +2,4 |
-| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | Long | Rücksetzer ↑ | 01.10.26 | 26,21 | 28.10.26 | 26,32 | Zeitstopp | 577 | +2,35 | +0,4 |
-| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | Long | Squeeze-Ausbruch ↑ | 13.10.26 | 154,60 | 23.10.26 | 161,63 | Ziel | 1.082 | +49,25 | +4,6 |
-| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | Long | Rücksetzer ↑ | 15.10.26 | 307,97 | 22.10.26 | 286,28 | Stop | 924 | -65,08 | -7,0 |
+| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | Long | Squeeze-Ausbruch ↑ | 13.10.26 | 154,60 | 23.10.26 | 161,63 | Ziel | 1.391 | +63,33 | +4,6 |
+| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | Long | Rücksetzer ↑ | 15.10.26 | 307,97 | 22.10.26 | 286,28 | Stop | 1.232 | -86,77 | -7,0 |
+| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | Long | MACD-Wende ↑ | 08.10.26 | 1.056,34 | 20.10.26 | 1.145,96 | Ziel | 1.056 | +89,61 | +8,5 |
+| [META](https://www.tradingview.com/chart/?symbol=META) | Long | Ausbruch ↑ | 22.09.26 | 638,60 | 19.10.26 | 627,80 | Zeitstopp | 639 | -10,80 | -1,7 |
+| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | Long | Rücksetzer ↑ | 06.10.26 | 123,56 | 16.10.26 | 136,94 | Ziel | 618 | +66,90 | +10,8 |
 
-… 114 ältere Trades nicht angezeigt.  
+… 106 ältere Trades nicht angezeigt.  
 Regeln: Signal zum Schlusskurs, Einstieg zur Eröffnung des nächsten Handelstags nur bis zum Limit; gekauft wird nur, wenn der Nasdaq-100 über seiner 200-Tage-Linie liegt; Ausstieg an Stop oder Ziel (bei beidem am selben Tag zählt der Stop), zum Schluss vor Quartalszahlen oder nach 20 Handelstagen; höchstens 7 Positionen, 2 je Branche und 5 % Gesamtrisiko; 0,00 € Gebühr + 0,1 % Spread je Order; nur ganze Aktien. Termine im Rückblick sind die tatsächlichen, live können sie sich verschieben. Simulation mit vergangenen Kursen – kein echtes Geld, keine Garantie für die Zukunft.  
 ⚠️ Rückblick mit deiner heutigen Watchlist: Du hast diese Aktien heute ausgewählt – oft, weil sie stark gestiegen sind. Im Rückblick sehen Kauf-Strategien und Kaufen & Halten deshalb besser aus und Short-Strategien schlechter, als sie in Zukunft sein müssen.  
 
 ## ⚖️ EHRLICHE BILANZ · Übungsdepot
 
-Seit dem Start am 20.10.2026 (Kurse bis 07.12.2026): Übungsdepot -1,8 % (9.816,91 €) · Nasdaq-100 (QQQ, in € umgerechnet) im selben Zeitraum -7,0 % (9.303,21 €) → das Übungsdepot liegt vorn (Abstand 5,1 Prozentpunkte).  
+Seit dem Start am 20.10.2026 (Kurse bis 08.12.2026): Übungsdepot -1,8 % (9.817,45 €) · Nasdaq-100 (QQQ, in € umgerechnet) im selben Zeitraum -6,6 % (9.340,60 €) → das Übungsdepot liegt vorn (Abstand 4,8 Prozentpunkte).  
 Abgeschlossene Trades: 13 · davon im Plus: 7 (Trefferquote 54 %) · Ø Ergebnis -0,04 R je Trade · Gewinnfaktor 0,5 (alle Gewinne 245,66 € ÷ alle Verluste 464,84 €).  
 Erwartung aus dem Test mit echten Kursen (2010–2026, gleiche Regeln, Aktien der Standard-Watchlist): Trefferquote 57 % · Ø +0,12 R je Trade · Gewinnfaktor 1,4 · etwa 90 Trades im Jahr.  
 Übungsdepot daneben: Trefferquote 54 % statt 57 % (schlechter) · Ø -0,04 R statt +0,12 R (schlechter) · Gewinnfaktor 0,5 statt 1,4 (schlechter).  
 Spielraum des Zufalls: Bei 13 Trades liegt die Trefferquote auch mit genau diesen Regeln meistens irgendwo zwischen 30 % und 85 %, das Ø Ergebnis zwischen -0,38 R und +0,61 R. Das Übungsdepot liegt innerhalb – also so, wie man es nach dem Test erwarten kann.  
 ⚠️ Erst 13 abgeschlossene Trades: Unter etwa 30 Trades kann das alles noch Zufall sein – auch gute Regeln haben Pechsträhnen und schlechte Glückssträhnen. Bei etwa 90 Trades im Jahr dauert es noch grob 2 Monate.  
-Zum Vergleich der Rückblick (12/2025–12/2026, heute nachgerechnet): 134 Trades · Trefferquote 53 % · Ø -0,02 R · Gewinnfaktor 1,0. Er sieht oft zu gut aus, weil die Aktien der Watchlist im Nachhinein ausgewählt sind.  
+Zum Vergleich der Rückblick (12/2025–12/2026, heute nachgerechnet): 126 Trades · Trefferquote 57 % · Ø +0,06 R · Gewinnfaktor 1,2. Er sieht oft zu gut aus, weil die Aktien der Watchlist im Nachhinein ausgewählt sind.  
 So liest du das: Trefferquote = Anteil der Trades mit Gewinn (nach Kosten). R = der Betrag, den der Bot bei einem Trade bis zum Stop riskiert hat (beim Standard 1 % des Kontos, bei 10.000 € also rund 100 €); +0,5 R heißt: halb so viel gewonnen, wie riskiert war. Gewinnfaktor = alle Gewinne zusammen geteilt durch alle Verluste zusammen; über 1 heißt: unterm Strich verdient. Nasdaq-100 (QQQ) = die 100 größten Werte der US-Technologiebörse Nasdaq, mit dem Euro-Kurs umgerechnet wie das Übungsdepot.  

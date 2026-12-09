@@ -10,7 +10,7 @@ Branche: Konsum (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=MELI)
 
-**Stand Mo 07.12. 2026:** BEOBACHTEN
+**Stand Di 08.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Do 25.02.
 
 ## Übungsdepot
