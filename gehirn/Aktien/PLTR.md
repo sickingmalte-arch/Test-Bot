@@ -10,7 +10,7 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
-**Stand Di 08.12. 2026:** BEOBACHTEN
+**Stand Mi 09.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Mo 01.02.
 
 ## Übungsdepot

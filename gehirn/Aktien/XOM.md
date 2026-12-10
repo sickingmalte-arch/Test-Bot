@@ -10,7 +10,7 @@ Branche: Energie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=XOM)
 
-**Stand Di 08.12. 2026:** BEOBACHTEN
+**Stand Mi 09.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Fr 29.01.
 
 ## Übungsdepot
@@ -20,15 +20,15 @@ Branche: Energie (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 145 Trades · Ø +0,04 R · Treffer 55 %
-- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 8 Trades · Ø -0,05 R · Treffer 50 %
+- **Alle Strategien zusammen:** 143 Trades · Ø +0,04 R · Treffer 55 %
+- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 7 Trades · Ø -0,19 R · Treffer 43 %
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 29 Trades · Ø +0,17 R · Treffer 66 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 8 Trades · Ø +0,06 R · Treffer 50 %
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 21 Trades · Ø -0,06 R · Treffer 48 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 28 Trades · Ø +0,17 R · Treffer 61 %
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 6 Trades · Ø +0,01 R · Treffer 50 %
 - [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 13 Trades · Ø -0,03 R · Treffer 54 %
-- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 23 Trades · Ø -0,18 R · Treffer 48 %
+- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 22 Trades · Ø -0,15 R · Treffer 50 %
 - [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 9 Trades · Ø +0,20 R · Treffer 56 %
 
 Übersicht: [[Start]] · [[Meine Regeln]]

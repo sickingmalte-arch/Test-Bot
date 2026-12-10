@@ -14,14 +14,14 @@ tags:
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
 - Letzte 60 Trades: Ø -0,07 R · Treffer 52 % · ± Zufall 0,21 R
-- Ganze Geschichte: 458 Trades · Ø +0,11 R · Treffer 56 %
+- Ganze Geschichte: 457 Trades · Ø +0,11 R · Treffer 56 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
 - Ziel: 136× (30 %), Ø +0,97 R
 - Zeitstopp: 113× (25 %), Ø +0,05 R
-- Stop: 88× (19 %), Ø -0,99 R
+- Stop: 87× (19 %), Ø -0,98 R
 - vor Quartalszahlen: 79× (17 %), Ø -0,02 R
 - Ziel (Kurslücke): 22× (5 %), Ø +1,10 R
 - Stop (Kurslücke): 20× (4 %), Ø -1,12 R
@@ -33,8 +33,8 @@ tags:
 3. [[Aktien/GOOGL|GOOGL]]: 21 Trades · Ø +0,31 R · Treffer 52 %
 …
 22. [[Aktien/TSLA|TSLA]]: 16 Trades · Ø -0,14 R · Treffer 38 %
-23. [[Aktien/CRWV|CRWV]]: 5 Trades · Ø -0,18 R · Treffer 40 %
-24. [[Aktien/XOM|XOM]]: 23 Trades · Ø -0,18 R · Treffer 48 %
+23. [[Aktien/XOM|XOM]]: 22 Trades · Ø -0,15 R · Treffer 50 %
+24. [[Aktien/CRWV|CRWV]]: 5 Trades · Ø -0,18 R · Treffer 40 %
 - Vorsicht: Bei so wenigen Trades je Aktie ist vieles Zufall – der Bot sperrt deshalb keine Aktien von selbst. Das kannst du in [[Meine Regeln]] tun.
 
 ### Lernverlauf (letzte 12 Monate)

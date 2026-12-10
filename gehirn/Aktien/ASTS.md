@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=ASTS)
 
-**Stand Di 08.12. 2026:** BEOBACHTEN
+**Stand Mi 09.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Mo 01.03.
 
 ## Übungsdepot
@@ -19,11 +19,11 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 120 Trades · Ø +0,12 R · Treffer 57 %
+- **Alle Strategien zusammen:** 119 Trades · Ø +0,13 R · Treffer 57 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 25 Trades · Ø +0,26 R · Treffer 64 %
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 16 Trades · Ø +0,22 R · Treffer 69 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 4 Trades · Ø +0,58 R · Treffer 100 %
-- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 14 Trades · Ø -0,18 R · Treffer 36 %
+- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 13 Trades · Ø -0,12 R · Treffer 38 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 22 Trades · Ø -0,18 R · Treffer 36 %
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 7 Trades · Ø -0,36 R · Treffer 43 %
 - [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 9 Trades · Ø +0,50 R · Treffer 67 %
