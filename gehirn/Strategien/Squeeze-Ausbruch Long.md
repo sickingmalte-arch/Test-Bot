@@ -14,14 +14,14 @@ tags:
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
 - Letzte 60 Trades: Ø +0,13 R · Treffer 55 % · ± Zufall 0,21 R
-- Ganze Geschichte: 210 Trades · Ø +0,19 R · Treffer 61 %
+- Ganze Geschichte: 211 Trades · Ø +0,19 R · Treffer 62 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
 - Ziel: 70× (33 %), Ø +0,96 R
-- Zeitstopp: 52× (25 %), Ø +0,12 R
-- Stop: 39× (19 %), Ø -0,99 R
+- Zeitstopp: 53× (25 %), Ø +0,13 R
+- Stop: 39× (18 %), Ø -0,99 R
 - vor Quartalszahlen: 32× (15 %), Ø +0,08 R
 - Ziel (Kurslücke): 9× (4 %), Ø +1,31 R
 - Stop (Kurslücke): 8× (4 %), Ø -1,11 R

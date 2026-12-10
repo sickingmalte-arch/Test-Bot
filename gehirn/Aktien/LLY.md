@@ -10,7 +10,7 @@ Branche: Gesundheit (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=LLY)
 
-**Stand Mi 09.12. 2026:** ⏸ WARTEN – Rücksetzer ↑ – Marktfilter (kein Long im Abwärtsmarkt)
+**Stand Do 10.12. 2026:** ⏸ WARTEN – RSI-2-Rücksetzer ↑ – Marktfilter (kein Long im Abwärtsmarkt)
 **Nächste Quartalszahlen:** Mi 03.02.
 
 ## Übungsdepot
@@ -19,16 +19,16 @@ Branche: Gesundheit (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 140 Trades · Ø +0,02 R · Treffer 49 %
-- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 15 Trades · Ø +0,01 R · Treffer 53 %
+- **Alle Strategien zusammen:** 145 Trades · Ø +0,05 R · Treffer 50 %
+- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 16 Trades · Ø +0,06 R · Treffer 56 %
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 23 Trades · Ø -0,05 R · Treffer 48 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 5 Trades · Ø +0,03 R · Treffer 60 %
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 22 Trades · Ø -0,11 R · Treffer 36 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 25 Trades · Ø +0,12 R · Treffer 52 %
-- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 6 Trades · Ø +0,12 R · Treffer 50 %
-- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 18 Trades · Ø -0,08 R · Treffer 44 %
-- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 17 Trades · Ø +0,22 R · Treffer 59 %
-- [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 9 Trades · Ø +0,05 R · Treffer 44 %
+- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 7 Trades · Ø +0,22 R · Treffer 57 %
+- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 19 Trades · Ø -0,03 R · Treffer 47 %
+- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 18 Trades · Ø +0,25 R · Treffer 61 %
+- [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 10 Trades · Ø +0,13 R · Treffer 50 %
 
 Übersicht: [[Start]] · [[Meine Regeln]]
 %% BOT-ENDE %%
