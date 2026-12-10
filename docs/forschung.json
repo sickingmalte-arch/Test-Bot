@@ -5,7 +5,7 @@
   "seit": "2026-12-08",
   "bis": "2026-12-09",
   "experiment_prozent": -0.07,
-  "papier_prozent": 0.0,
+  "papier_prozent": 0.01,
   "depotwert": 9993.42,
   "positionen": 1,
   "trades": 0,
@@ -19,7 +19,7 @@
    {
     "tag": "2026-12-09",
     "experiment": -0.07,
-    "papier": 0.0
+    "papier": 0.01
    }
   ]
  },
