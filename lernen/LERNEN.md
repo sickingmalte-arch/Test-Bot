@@ -1,6 +1,6 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 09.12.2026 19:00 Uhr · Kurse bis 08.12.2026 · 523 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 10.12.2026 12:24 Uhr · Kurse bis 09.12.2026 · 523 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
@@ -8,7 +8,7 @@ Stand: 09.12.2026 19:00 Uhr · Kurse bis 08.12.2026 · 523 Aktien (S&P 500, Nasd
 
 - ✅ Alle Kurse, Termine und Bilanzen sind da.
 
-## 📋 Kauf-Signale vom 08.12.2026 mit Punktzahl
+## 📋 Kauf-Signale vom 09.12.2026 mit Punktzahl
 
 Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = besser als so viel Prozent der Signale der 12 Monate davor. ✅ = unter den besten 30 % (Kauf-Schwelle diesen Monat: 57 %).
 
@@ -16,33 +16,35 @@ Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = 
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| AMZN | Rücksetzer | 29 % | 0 | – |
+| AAPL | Rücksetzer | 36 % | 2 | – |
+| LLY | Rücksetzer | 33 % | 1 | – |
+| AMZN | Rücksetzer | 32 % | 1 | – |
 
-**Ganzer Markt – die 15 besten von 123 Signalen** (nur zum Lernen und Vergleichen):
+**Ganzer Markt – die 15 besten von 131 Signalen** (nur zum Lernen und Vergleichen):
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| AEE | RSI-2-Rücksetzer | 46 % | 9 | – |
-| HPE | Trendlinien-Ausbruch | 45 % | 7 | – |
-| DUK | Rücksetzer | 45 % | 7 | – |
-| EVRG | RSI-2-Rücksetzer | 44 % | 6 | – |
-| LNT | RSI-2-Rücksetzer | 43 % | 5 | – |
-| D | RSI-2-Rücksetzer | 42 % | 4 | – |
-| XEL | RSI-2-Rücksetzer | 42 % | 4 | – |
-| PNW | RSI-2-Rücksetzer | 41 % | 4 | – |
-| BRK-B | Rücksetzer | 41 % | 4 | – |
-| O | Rücksetzer | 41 % | 3 | – |
-| DAL | RSI-2-Rücksetzer | 40 % | 3 | – |
-| CMS | Rücksetzer | 40 % | 3 | – |
-| CNC | RSI-2-Rücksetzer | 39 % | 3 | – |
-| ED | Rücksetzer | 39 % | 3 | – |
-| CCL | Rücksetzer | 39 % | 3 | – |
+| DUK | RSI-2-Rücksetzer | 53 % | 43 | – |
+| WEC | RSI-2-Rücksetzer | 52 % | 35 | – |
+| AEE | RSI-2-Rücksetzer | 51 % | 32 | – |
+| D | RSI-2-Rücksetzer | 49 % | 21 | – |
+| EVRG | RSI-2-Rücksetzer | 49 % | 20 | – |
+| DRI | RSI-2-Rücksetzer | 49 % | 19 | – |
+| GEHC | RSI-2-Rücksetzer | 48 % | 16 | – |
+| XEL | RSI-2-Rücksetzer | 47 % | 14 | – |
+| SO | RSI-2-Rücksetzer | 47 % | 13 | – |
+| EXC | RSI-2-Rücksetzer | 47 % | 11 | – |
+| ES | RSI-2-Rücksetzer | 46 % | 11 | – |
+| SWK | RSI-2-Rücksetzer | 46 % | 9 | – |
+| SYY | RSI-2-Rücksetzer | 45 % | 8 | – |
+| UPS | RSI-2-Rücksetzer | 45 % | 7 | – |
+| UNP | RSI-2-Rücksetzer | 44 % | 7 | – |
 
 ## 🧠 Was das Modell gelernt hat
 
 Modell für 2026-12: trainiert am Monatsanfang mit **482.625 abgeschlossenen gedachten Trades** (alle Kauf-Signale aller Aktien seit 2008, Ergebnis bekannt bis 2026-11-30).
 
-**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23169 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
+**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23225 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
 
 | Punktzahl | Trefferquote | Ø Ergebnis |
 |---|---:|---:|
@@ -73,12 +75,12 @@ Trennschärfe (AUC): 0,51 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Bö
 
 ## 🔎 Häufigste Fehler
 
-Alle gedachten Trades der letzten 12 Monate: 24203 Signale, davon verloren 48 %. Von den 7058 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
+Alle gedachten Trades der letzten 12 Monate: 24259 Signale, davon verloren 48 %. Von den 7084 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
 
 | Warum verloren? | bei allen Signalen | bei ✅ |
 |---|---:|---:|
 | Branche schwach | 14 % | 16 % |
-| Zeitstopp ohne Schwung | 13 % | 13 % |
+| Zeitstopp ohne Schwung | 13 % | 14 % |
 | Quartalszahlen | 10 % | 6 % ↓ |
 | Normales Auf und Ab (kein besonderer Grund) | 10 % | 11 % |
 | Absturz des Gesamtmarkts | 8 % | 7 % |
