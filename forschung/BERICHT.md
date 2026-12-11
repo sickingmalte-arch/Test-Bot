@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Fr 11.12.2026 03:41 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Fr 11.12.2026 05:29 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 10.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0777 $
+## 📈 SWING-SCANNER · Daten bis 10.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0769 $
 
 2× ⏸ WARTEN · 22× BEOBACHTEN  
 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mi 09.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).  
@@ -37,7 +37,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
 LLY \[Behörde ermittelt/warnt\]: FDA calls out Lilly trial clinical investigator’s research conduct in warning letter (Clinical Trials Arena, 10.12. 18:12)  
-LLY: Eli Lilly (LLY) Stock Moves -2.68%: What You Should Know (Zacks, 10.12. 22:45)  
+LLY: Eli Lilly (LLY) Captivating Investor Interest With Interesting Prospects for the Coming Year (Insider Monkey, 11.12. 03:54)  
 COST \[Zahlen besser als erwartet\]: Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions (Yahoo Finance, 10.12. 23:10)  
 COST \[Zahlen besser als erwartet\]: Costco earnings top estimates as U.S. sales strength offsets slower Canada growth (Investing.com, 10.12. 22:56)  
 RSI-2-Rücksetzer ↑: RSI(2) unter 10 über der 200-Tage-Linie (kurzer Rücksetzer im langen Aufwärtstrend). Stop −2,5 ATR, Ziel +2 ATR – braucht etwa 56 % Treffer  
@@ -81,7 +81,7 @@ Depotwert am 10.12.2026: 9.980,85 € (-0,2 %) · davon frei: 9.284,63 € · 1/
 Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 9.717,93 € (-2,8 %)  
 Seit dem letzten Lauf gibt es keinen neuen fertigen Kurstag – nichts zu tun (Stand 10.12.2026).  
 Zinsen aufs freie Geld bisher: 1,06 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
-Aufträge für Fr 11.12. (zur Eröffnung, nur bis zum Limit; die Stückzahl ergibt sich erst beim Kauf aus Depotwert, Risiko und freiem Geld): 🟢 COST RSI-2-Rücksetzer ↑ Limit 997,87, Stop 947,29, Ziel 1.023,16 €  
+Aufträge für Fr 11.12. (zur Eröffnung, nur bis zum Limit; die Stückzahl ergibt sich erst beim Kauf aus Depotwert, Risiko und freiem Geld): 🟢 COST RSI-2-Rücksetzer ↑ Limit 998,62, Stop 948,00, Ziel 1.023,93 €  
 Die Aufträge stammen vom letzten fertigen Kurstag und berücksichtigen die offenen Positionen und das Geld des Papier-Depots – sie können deshalb vom Handelsplan oben (für ein leeres Konto) abweichen.  
 Gespeichert in: forschung/experiment\_depot.json im Repository (neu anfangen: die Datei im Repository löschen, die Historie bei GitHub behält den alten Stand). Simulation mit echten Kursen, ohne echtes Geld – Ausführung zur Eröffnung bzw. am Stop/Ziel, 0,00 € Gebühr + 0,1 % Spread je Order.  
 
