@@ -3,11 +3,11 @@
   "name": "Ohne Marktfilter",
   "beschreibung": "Wie das Übungsdepot, nur ohne Marktfilter: Es kauft Kauf-Signale auch dann, wenn der Nasdaq-100 unter seiner 200-Tage-Linie liegt. Wunsch des Besitzers vom 09.12.2026 („Der Bot darf wieder handeln“), weil das Übungsdepot seit Mitte November wegen des Filters nicht kauft. Das Übungsdepot behält den Filter (Kaufregeln eingefroren bis Ende Januar 2027). So zeigt der Vergleich live, ob der Filter hilft. Vorher lief hier „Lernmodell: beste Punktzahl zuerst“ (archiviert in forschung/experiment_archiv/).",
   "seit": "2026-12-08",
-  "bis": "2026-12-10",
-  "experiment_prozent": -0.19,
-  "papier_prozent": 0.01,
-  "depotwert": 9980.85,
-  "positionen": 1,
+  "bis": "2026-12-11",
+  "experiment_prozent": -0.58,
+  "papier_prozent": 0.02,
+  "depotwert": 9941.95,
+  "positionen": 2,
   "trades": 0,
   "gewinner": 0,
   "kurve": [
@@ -25,6 +25,11 @@
     "tag": "2026-12-10",
     "experiment": -0.19,
     "papier": 0.01
+   },
+   {
+    "tag": "2026-12-11",
+    "experiment": -0.58,
+    "papier": 0.02
    }
   ]
  },
