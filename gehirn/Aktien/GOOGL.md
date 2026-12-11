@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
-**Stand Do 10.12. 2026:** BEOBACHTEN
+**Stand Fr 11.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Mi 03.02.
 
 ## Übungsdepot
