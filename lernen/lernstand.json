@@ -1,6 +1,6 @@
 {
- "stand": "10.12.2026 20:45 Uhr",
- "tag": "2026-12-09",
+ "stand": "11.12.2026 13:11 Uhr",
+ "tag": "2026-12-10",
  "monat": "2026-12",
  "aktien": 523,
  "anteil": 0.3,
@@ -446,106 +446,106 @@
  "training": 482625,
  "training_bis": "2026-11-30",
  "guete": {
-  "auc": 0.5054909278453742,
+  "auc": 0.5070542023151213,
   "fuenftel": [
    {
     "fuenftel": 1,
-    "R": 0.008375556920707426,
-    "n": 4645,
-    "treffer": 0.5106566200215286
+    "R": -0.0004468004528569915,
+    "n": 4659,
+    "treffer": 0.5056879158617729
    },
    {
     "fuenftel": 2,
-    "R": 0.02638482824425735,
-    "n": 4645,
-    "treffer": 0.5240043057050592
+    "R": 0.02617093576973921,
+    "n": 4659,
+    "treffer": 0.5235028976175145
    },
    {
     "fuenftel": 3,
-    "R": 0.0035030663490553822,
-    "n": 4645,
-    "treffer": 0.5104413347685683
+    "R": 0.0019800310018419386,
+    "n": 4659,
+    "treffer": 0.51019532088431
    },
    {
     "fuenftel": 4,
-    "R": -0.021306802593286468,
-    "n": 4645,
-    "treffer": 0.5076426264800861
+    "R": -0.020878593108015694,
+    "n": 4659,
+    "treffer": 0.5074050225370251
    },
    {
     "fuenftel": 5,
-    "R": -0.0014243545078192793,
-    "n": 4645,
-    "treffer": 0.5291711517761033
+    "R": -0.0028789633302007517,
+    "n": 4659,
+    "treffer": 0.5284395793088645
    }
   ],
   "auc_je_jahr": {
    "2025": 0.4751991875262597,
-   "2026": 0.5079096400544502
+   "2026": 0.5095391168005297
   },
-  "n": 23225
+  "n": 23295
  },
  "fehler": {
   "tabelle": [
    {
     "grund": "branche",
     "text": "Branche schwach",
-    "alle": 0.144276351044973,
-    "ausgewaehlt": 0.16092603049124787
+    "alle": 0.14390233877265815,
+    "ausgewaehlt": 0.1607898448519041
    },
    {
     "grund": "zeit",
     "text": "Zeitstopp ohne Schwung",
-    "alle": 0.12935405416546436,
-    "ausgewaehlt": 0.13565782044042915
+    "alle": 0.12988614410785482,
+    "ausgewaehlt": 0.13554301833568405
    },
    {
     "grund": "zahlen",
     "text": "Quartalszahlen",
-    "alle": 0.10103466754606538,
-    "ausgewaehlt": 0.05815923207227555
+    "alle": 0.10078507131406964,
+    "ausgewaehlt": 0.05811001410437235
    },
    {
     "grund": "normal",
     "text": "Normales Auf und Ab (kein besonderer Grund)",
-    "alle": 0.09559338802094068,
-    "ausgewaehlt": 0.10714285714285714
+    "alle": 0.09531834436269472,
+    "ausgewaehlt": 0.10705218617771509
    },
    {
     "grund": "markt",
     "text": "Absturz des Gesamtmarkts",
-    "alle": 0.07807411682262254,
-    "ausgewaehlt": 0.07241671372106155
+    "alle": 0.08052118870483785,
+    "ausgewaehlt": 0.07320169252468266
    },
    {
     "grund": "stop_eng",
     "text": "Stop zu eng (Kurs war danach schnell wieder über dem Einstieg)",
-    "alle": 0.04390123253225607,
-    "ausgewaehlt": 0.05223037831733484
+    "alle": 0.043774918821159935,
+    "ausgewaehlt": 0.05218617771509168
    },
    {
     "grund": "zu_spaet",
     "text": "Signal zu spät (Aktie war schon weit gelaufen)",
-    "alle": 0.03940805474256977,
-    "ausgewaehlt": 0.0251270468661773
+    "alle": 0.03933577212380287,
+    "ausgewaehlt": 0.025105782792665725
    },
    {
     "grund": "kursluecke",
     "text": "Kurslücke unter den Stop (über Nacht)",
-    "alle": 0.02943237561317449,
-    "ausgewaehlt": 0.03811405985319029
+    "alle": 0.02938879526491019,
+    "ausgewaehlt": 0.0382228490832158
    },
    {
     "grund": "nachricht",
     "text": "Plötzlicher Einbruch nur dieser Aktie (vermutlich eine Nachricht)",
-    "alle": 0.010800115421080836,
-    "ausgewaehlt": 0.006775832862789385
+    "alle": 0.01076904106210695,
+    "ausgewaehlt": 0.006770098730606488
    }
   ],
-  "n_alle": 24259,
-  "n_ausgewaehlt": 7084,
-  "verlust_alle": 0.48204789974854695,
-  "verlust_ausgewaehlt": 0.48658949745906266
+  "n_alle": 24329,
+  "n_ausgewaehlt": 7090,
+  "verlust_alle": 0.48333264827983063,
+  "verlust_ausgewaehlt": 0.48702397743300424
  },
  "bot_trades": [
   {
@@ -702,7 +702,7 @@
    "grund": "Ziel",
    "R": 1.8639917832342565,
    "fehler": [],
-   "fertig": false,
+   "fertig": true,
    "fehler_text": []
   },
   {
