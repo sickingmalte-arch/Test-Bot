@@ -14,24 +14,24 @@ Noch keine Signale ausgewertet (das geht frühestens 20 Handelstage nach dem Sig
 
 ## 2. Alle Aktien der Watchlist täglich (small-64, small-64-T15, Stop −2 ATR, Ziel +2 ATR)
 
-Gerechnet: 600 an 25 Tagen · ausgewertet: 48 an 2 Tagen · offen: 552. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
+Gerechnet: 600 an 25 Tagen · ausgewertet: 72 an 3 Tagen · offen: 528. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
 
 **Richtung: Ziel oder Stop zuerst?** (Fehler = Brier-Wert, kleiner ist besser)
 
 | Vorhersage | Anzahl | Brier Kronos | Brier Zufallsweg | Unterschied (98-%-Intervall) | Ø Chance Kronos | wirklich Ziel zuerst | Urteil gegen Zufallsweg |
 |---|---:|---:|---:|---|---:|---:|---|
-| small-64 | 48 | 0,517 | 0,227 | +0,290 (+0,289 bis +0,291) | 58% | 27% | noch zu wenig Tage (2 von 15) |
-| small-64-T15 | 48 | 0,479 | 0,227 | +0,252 (+0,234 bis +0,270) | 58% | 27% | noch zu wenig Tage (2 von 15) |
-| Mittel aller Varianten | 48 | 0,491 | 0,227 | +0,264 (+0,255 bis +0,273) | 58% | 27% | noch zu wenig Tage (2 von 15) |
-| Mittel ½ + Zufall ½ | 48 | 0,320 | 0,227 | +0,093 (+0,090 bis +0,096) | 51% | 27% | noch zu wenig Tage (2 von 15) |
+| small-64 | 72 | 0,516 | 0,218 | +0,298 (+0,289 bis +0,314) | 57% | 22% | noch zu wenig Tage (3 von 15) |
+| small-64-T15 | 72 | 0,477 | 0,218 | +0,259 (+0,234 bis +0,271) | 57% | 22% | noch zu wenig Tage (3 von 15) |
+| Mittel aller Varianten | 72 | 0,490 | 0,218 | +0,272 (+0,255 bis +0,288) | 57% | 22% | noch zu wenig Tage (3 von 15) |
+| Mittel ½ + Zufall ½ | 72 | 0,314 | 0,218 | +0,096 (+0,090 bis +0,101) | 50% | 22% | noch zu wenig Tage (3 von 15) |
 
 **Schwankung: mittlere Tagesspanne der nächsten 20 Tage** (Fehler = mittlere Abweichung; „Rangfolge“ = Spearman-Korrelation mit der echten Spanne, ohne Urteil)
 
 | Vorhersage | Anzahl | Fehler Kronos | Fehler „letzte 20 Tage“ | Unterschied (98-%-Intervall) | Ø Kronos | Ø echt | Rangfolge Kronos / letzte 20 T. | Urteil |
 |---|---:|---:|---:|---|---:|---:|---:|---|
-| small-64 | 48 | 0,70 % | 0,68 % | +0,02 (-0,05 bis +0,08) | 4,76 % | 4,89 % | +0,90 / +0,92 | noch zu wenig Tage (2 von 15) |
-| small-64-T15 | 48 | 2,93 % | 0,68 % | +2,25 (+2,15 bis +2,34) | 7,74 % | 4,89 % | +0,88 / +0,92 | noch zu wenig Tage (2 von 15) |
-| Mittel aller Varianten | 48 | 1,56 % | 0,68 % | +0,88 (+0,81 bis +0,95) | 6,25 % | 4,89 % | +0,89 / +0,92 | noch zu wenig Tage (2 von 15) |
+| small-64 | 72 | 0,77 % | 0,68 % | +0,09 (-0,05 bis +0,25) | 4,80 % | 4,85 % | +0,90 / +0,92 | noch zu wenig Tage (3 von 15) |
+| small-64-T15 | 72 | 3,02 % | 0,68 % | +2,34 (+2,15 bis +2,53) | 7,80 % | 4,85 % | +0,87 / +0,92 | noch zu wenig Tage (3 von 15) |
+| Mittel aller Varianten | 72 | 1,64 % | 0,68 % | +0,97 (+0,81 bis +1,15) | 6,30 % | 4,85 % | +0,89 / +0,92 | noch zu wenig Tage (3 von 15) |
 
 ## Alle Kauf-Signale
 
