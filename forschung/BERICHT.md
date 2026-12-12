@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 12.12.2026 05:18 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 12.12.2026 23:45 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 11.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0762 $
 
@@ -12,7 +12,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [META](https://www.tradingview.com/chart/?symbol=META) | 🟢 KAUFEN | Ausbruch ↑ | 638,68 | 650,71 | 566,46 | 710,89 | 1,0 | 1 | 639 | 72 | Mi 27.01. |  |
 | [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | 🟢 KAUFEN | RSI-2-Rücksetzer ↑ | 314,67 | 318,09 | 297,61 | 328,33 | 0,8 | 5 | 1.573 | 85 | Do 28.01. |  |
-| [COST](https://www.tradingview.com/chart/?symbol=COST) | ⏸ WARTEN | Zahlen gerade erst – Gegenbewegung riskant | 974,62 | – | – | – | – | – | – | – | Do 04.03. | 📰 Zahlen besser als erwartet |
+| [COST](https://www.tradingview.com/chart/?symbol=COST) | ⏸ WARTEN | Zahlen gerade erst – Gegenbewegung riskant | 974,62 | – | – | – | – | – | – | – | Do 04.03. |  |
 | [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 68,11 | – | – | – | – | – | – | – | Di 02.03. |  |
 | [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 12,00 | – | – | – | – | – | – | – | Mo 01.03. |  |
 | [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 70,20 | – | – | – | – | – | – | – | Mi 27.01. |  |
@@ -38,12 +38,12 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 🟢 1. META · Ausbruch ↑: Am Mo 14.12. ab 15:30 Uhr (US-Börsenstart) 1 Stück kaufen, Limit 650,71 € (höchster Kaufkurs). Sofort Stop 566,46 € setzen, Ziel 710,89 €. Greift der Stop, verlierst du ca. 72 € (bei Einstieg zum Limit bis 84 €, bei Kurslücken mehr). Spätestens Di 12.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Musterziel 732,36 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 710,89 €). Boden 519,13 € (23,0 % unter dem Kurs, 5,0 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 637,00 € (−0,3 %: altes Hoch) · 600,40–603,98 € (−6,1 %: runde Zahl 650 $, altes Hoch, viel Handel) · 585,60 € (−9,1 %: viel Handel). Widerstand darüber: 716,66 € (+12,2 %, 3,2 ATR). Fallende Trendlinie seit 13.10.: heute bei 488,42 €, Kurs darüber (gebrochen) (nur Info).  
 🟢 2. AAPL · RSI-2-Rücksetzer ↑: Am Mo 14.12. ab 15:30 Uhr (US-Börsenstart) 5 Stück kaufen, Limit 318,09 € (höchster Kaufkurs). Sofort Stop 297,61 € setzen, Ziel 328,33 €. Greift der Stop, verlierst du ca. 85 € (bei Einstieg zum Limit bis 102 €, bei Kurslücken mehr). Spätestens Di 12.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 43 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three Black Crows (bärisch) – gedachte Trades mit so einem Muster bisher 58 % im Plus. Boden 302,07 € (4,2 % unter dem Kurs, 1,8 ATR, 2-mal gedreht, über der 200-Tage-Linie; Stop darunter). Unterstützung darunter: 308,49–314,48 € (−1,0 %: Wendetief, viel Handel 2×, altes Hoch) · 302,51 € (−4,1 %: großes Wendetief 2×) · 297,38 € (−6,0 %: altes Hoch, Wendetief). Widerstand darüber: 334,05 € (+6,2 %, 2,8 ATR). Fallende Trendlinie seit 13.11.: heute bei 332,67 €, Kurs darunter (nur Info).  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
-META: Google puts AI on your face with new smart glasses (Yahoo Finance, 11.12. 17:13)  
-META: 3 reasons Meta Muse is uniquely advantaged to win the AI agent race (Yahoo Finance Video, 11.12. 16:59)  
-AAPL: Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring (WSJ, 12.12. 00:00)  
-AAPL: Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks (CryptoProwl, 11.12. 23:17)  
-COST \[Zahlen besser als erwartet\]: Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions (Yahoo Finance, 10.12. 23:10)  
-COST: AI models keep getting smarter, but 'customers don't really care' (Yahoo Finance Video, 11.12. 23:00)  
+META: Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks (Investor's Business Daily, 12.12. 19:34)  
+META: The AI boom’s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion (Fortune, 12.12. 17:49)  
+AAPL: Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It (24/7 Wall St., 12.12. 22:33)  
+AAPL: Apple (AAPL) Deepens Its Ireland Footprint (Simply Wall St., 12.12. 18:17)  
+COST: Costco CEO reveals a surprising twist in its latest sales growth (TheStreet, 12.12. 18:03)  
+COST: Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500 (Moneywise, 12.12. 17:00)  
 Ausbruch ↑: Schluss über dem 20-Tage-Hoch mit 1,5-fachem Volumen, über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 RSI-2-Rücksetzer ↑: RSI(2) unter 10 über der 200-Tage-Linie (kurzer Rücksetzer im langen Aufwärtstrend). Stop −2,5 ATR, Ziel +2 ATR – braucht etwa 56 % Treffer  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
@@ -53,10 +53,15 @@ Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünne
 ## 🧠 LERNMODELL (nur Anzeige – entscheidet nicht über Käufe)
 
 Das Lernmodell gibt jedem Kauf-Signal eine Punktzahl (geschätzte Chance, dass der Trade im Plus endet). ✅ = unter den besten 30 % der Signale der 12 Monate davor. Nur zur Anzeige – gekauft wird nach den Regeln ohne Lernmodell.  
-⚠️ Für den Fr 11.12. gibt es noch keine Punktzahlen (letzter Lern-Lauf: Kurse bis Do 10.12.).  
+
+| Ticker | Signal | Strategie | Punktzahl | Rang | Lernmodell |
+| --- | --- | --- | ---: | ---: | --- |
+| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | 🟢 KAUFEN | RSI-2-Rücksetzer ↑ | 33 % | 1 | – |
+| [META](https://www.tradingview.com/chart/?symbol=META) | 🟢 KAUFEN | Ausbruch ↑ | 30 % | 1 | – |
+
 Trennschärfe der letzten 12 Monate: 0,51 (0,50 = Münzwurf) · Modell vom 2026-12, gelernt aus 482.625 gedachten Trades  
 Worauf es am meisten achtet: Anteil Aktien über 50-Tage-Linie (je niedriger, desto besser), Chance/Risiko (je niedriger, desto besser), Markt 1 Monat (je niedriger, desto besser), Branche über 50-Tage-Linie (je niedriger, desto besser), Momentum 12 Monate ohne letzten Monat (im Zusammenspiel).  
-Häufigste Fehler (alle Signale, 12 Monate): Branche schwach 14 %, Zeitstopp ohne Schwung 13 %, Quartalszahlen 10 %, Normales Auf und Ab (kein besonderer Grund) 10 %.  
+Häufigste Fehler (alle Signale, 12 Monate): Branche schwach 14 %, Zeitstopp ohne Schwung 13 %, Quartalszahlen 10 %, Normales Auf und Ab (kein besonderer Grund) 9 %.  
 Fehler-Analyse der letzten Verluste im Übungsdepot: INTU -0,3 R: Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung · MSFT -0,8 R: Absturz des Gesamtmarkts, Branche schwach · JPM -0,7 R: Absturz des Gesamtmarkts  
 Alles dazu: /home/runner/work/Test-Bot/Test-Bot/lernen/LERNEN.md · ehrlicher Rückblick: /home/runner/work/Test-Bot/Test-Bot/lernen/RUECKBLICK.md  
 
