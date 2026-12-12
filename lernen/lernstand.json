@@ -1,6 +1,6 @@
 {
- "stand": "11.12.2026 21:55 Uhr",
- "tag": "2026-12-10",
+ "stand": "12.12.2026 13:37 Uhr",
+ "tag": "2026-12-11",
  "monat": "2026-12",
  "aktien": 523,
  "anteil": 0.3,
@@ -446,106 +446,106 @@
  "training": 482625,
  "training_bis": "2026-11-30",
  "guete": {
-  "auc": 0.5070542023151213,
+  "auc": 0.5075565344942978,
   "fuenftel": [
    {
     "fuenftel": 1,
-    "R": -0.0004468004528569901,
-    "n": 4659,
-    "treffer": 0.5056879158617729
+    "R": -0.008193436669866232,
+    "n": 4681,
+    "treffer": 0.5018158513138218
    },
    {
     "fuenftel": 2,
-    "R": 0.026170935769739206,
-    "n": 4659,
-    "treffer": 0.5235028976175145
+    "R": 0.02430023691048388,
+    "n": 4681,
+    "treffer": 0.5229651783806879
    },
    {
     "fuenftel": 3,
-    "R": 0.0019800310018419386,
-    "n": 4659,
-    "treffer": 0.51019532088431
+    "R": 0.001852466548631077,
+    "n": 4680,
+    "treffer": 0.5098290598290598
    },
    {
     "fuenftel": 4,
-    "R": -0.020878593108015698,
-    "n": 4659,
-    "treffer": 0.5074050225370251
+    "R": -0.02488475299095949,
+    "n": 4681,
+    "treffer": 0.5056611835077974
    },
    {
     "fuenftel": 5,
-    "R": -0.0028789633302007517,
-    "n": 4659,
-    "treffer": 0.5284395793088645
+    "R": -0.004538583568378205,
+    "n": 4681,
+    "treffer": 0.5259559923093357
    }
   ],
   "auc_je_jahr": {
    "2025": 0.4751991875262597,
-   "2026": 0.5095391168005297
+   "2026": 0.5101058416430693
   },
-  "n": 23295
+  "n": 23404
  },
  "fehler": {
   "tabelle": [
    {
     "grund": "branche",
     "text": "Branche schwach",
-    "alle": 0.14390233877265815,
-    "ausgewaehlt": 0.1607898448519041
+    "alle": 0.14346509534331778,
+    "ausgewaehlt": 0.15987680246395072
    },
    {
     "grund": "zeit",
     "text": "Zeitstopp ohne Schwung",
-    "alle": 0.12988614410785482,
-    "ausgewaehlt": 0.13554301833568405
+    "alle": 0.13077993289139864,
+    "ausgewaehlt": 0.13957720845583088
    },
    {
     "grund": "zahlen",
     "text": "Quartalszahlen",
-    "alle": 0.10078507131406964,
-    "ausgewaehlt": 0.05811001410437235
+    "alle": 0.1003355430067927,
+    "ausgewaehlt": 0.05767884642307154
    },
    {
     "grund": "normal",
     "text": "Normales Auf und Ab (kein besonderer Grund)",
-    "alle": 0.09531834436269472,
-    "ausgewaehlt": 0.10705218617771509
+    "alle": 0.09489319911613062,
+    "ausgewaehlt": 0.10625787484250315
    },
    {
     "grund": "markt",
     "text": "Absturz des Gesamtmarkts",
-    "alle": 0.08052118870483785,
-    "ausgewaehlt": 0.07320169252468266
+    "alle": 0.0840494312136836,
+    "ausgewaehlt": 0.07867842643147137
    },
    {
     "grund": "stop_eng",
     "text": "Stop zu eng (Kurs war danach schnell wieder über dem Einstieg)",
-    "alle": 0.043774918821159935,
-    "ausgewaehlt": 0.05218617771509168
+    "alle": 0.04357967100417383,
+    "ausgewaehlt": 0.05179896402071959
    },
    {
     "grund": "zu_spaet",
     "text": "Signal zu spät (Aktie war schon weit gelaufen)",
-    "alle": 0.03933577212380287,
-    "ausgewaehlt": 0.025105782792665725
+    "alle": 0.039160324085440706,
+    "ausgewaehlt": 0.024919501609967802
    },
    {
     "grund": "kursluecke",
     "text": "Kurslücke unter den Stop (über Nacht)",
-    "alle": 0.02938879526491019,
-    "ausgewaehlt": 0.0382228490832158
+    "alle": 0.02962599230706277,
+    "ausgewaehlt": 0.038359232815343695
    },
    {
     "grund": "nachricht",
     "text": "Plötzlicher Einbruch nur dieser Aktie (vermutlich eine Nachricht)",
-    "alle": 0.01076904106210695,
-    "ausgewaehlt": 0.006770098730606488
+    "alle": 0.010721008265815533,
+    "ausgewaehlt": 0.006719865602687947
    }
   ],
-  "n_alle": 24329,
-  "n_ausgewaehlt": 7090,
-  "verlust_alle": 0.48333264827983063,
-  "verlust_ausgewaehlt": 0.48702397743300424
+  "n_alle": 24438,
+  "n_ausgewaehlt": 7143,
+  "verlust_alle": 0.4850642442098371,
+  "verlust_ausgewaehlt": 0.4894302113957721
  },
  "bot_trades": [
   {
