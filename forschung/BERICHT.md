@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 12.12.2026 23:45 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: So 13.12.2026 02:14 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 11.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0762 $
 
@@ -38,8 +38,8 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 🟢 1. META · Ausbruch ↑: Am Mo 14.12. ab 15:30 Uhr (US-Börsenstart) 1 Stück kaufen, Limit 650,71 € (höchster Kaufkurs). Sofort Stop 566,46 € setzen, Ziel 710,89 €. Greift der Stop, verlierst du ca. 72 € (bei Einstieg zum Limit bis 84 €, bei Kurslücken mehr). Spätestens Di 12.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Musterziel 732,36 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 710,89 €). Boden 519,13 € (23,0 % unter dem Kurs, 5,0 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 637,00 € (−0,3 %: altes Hoch) · 600,40–603,98 € (−6,1 %: runde Zahl 650 $, altes Hoch, viel Handel) · 585,60 € (−9,1 %: viel Handel). Widerstand darüber: 716,66 € (+12,2 %, 3,2 ATR). Fallende Trendlinie seit 13.10.: heute bei 488,42 €, Kurs darüber (gebrochen) (nur Info).  
 🟢 2. AAPL · RSI-2-Rücksetzer ↑: Am Mo 14.12. ab 15:30 Uhr (US-Börsenstart) 5 Stück kaufen, Limit 318,09 € (höchster Kaufkurs). Sofort Stop 297,61 € setzen, Ziel 328,33 €. Greift der Stop, verlierst du ca. 85 € (bei Einstieg zum Limit bis 102 €, bei Kurslücken mehr). Spätestens Di 12.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 43 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three Black Crows (bärisch) – gedachte Trades mit so einem Muster bisher 58 % im Plus. Boden 302,07 € (4,2 % unter dem Kurs, 1,8 ATR, 2-mal gedreht, über der 200-Tage-Linie; Stop darunter). Unterstützung darunter: 308,49–314,48 € (−1,0 %: Wendetief, viel Handel 2×, altes Hoch) · 302,51 € (−4,1 %: großes Wendetief 2×) · 297,38 € (−6,0 %: altes Hoch, Wendetief). Widerstand darüber: 334,05 € (+6,2 %, 2,8 ATR). Fallende Trendlinie seit 13.11.: heute bei 332,67 €, Kurs darunter (nur Info).  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+META: Anthropic raises a red flag weeks before training its next model (TheStreet, 13.12. 01:37)  
 META: Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks (Investor's Business Daily, 12.12. 19:34)  
-META: The AI boom’s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion (Fortune, 12.12. 17:49)  
 AAPL: Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It (24/7 Wall St., 12.12. 22:33)  
 AAPL: Apple (AAPL) Deepens Its Ireland Footprint (Simply Wall St., 12.12. 18:17)  
 COST: Costco CEO reveals a surprising twist in its latest sales growth (TheStreet, 12.12. 18:03)  
