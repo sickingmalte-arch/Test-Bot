@@ -2546,6 +2546,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.78,
    "vola_prozent": 2.75
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 5,
+  "echt": {
+   "tagesspanne_prozent": 4.315,
+   "vola_prozent": 3.645
   }
  },
  {
@@ -2575,6 +2581,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.167,
    "vola_prozent": 1.692
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 1.943,
+   "vola_prozent": 1.182
   }
  },
  {
@@ -2604,6 +2616,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.907,
    "vola_prozent": 3.766
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 4.247,
+   "vola_prozent": 4.423
   }
  },
  {
@@ -2633,6 +2651,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.939,
    "vola_prozent": 7.286
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 7.356,
+   "vola_prozent": 6.466
   }
  },
  {
@@ -2662,6 +2686,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.137,
    "vola_prozent": 2.382
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 2.619,
+   "vola_prozent": 1.578
   }
  },
  {
@@ -2691,6 +2721,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 1.683,
    "vola_prozent": 1.397
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 1.526,
+   "vola_prozent": 0.865
   }
  },
  {
@@ -2720,6 +2756,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.919,
    "vola_prozent": 3.402
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 4.207,
+   "vola_prozent": 2.913
   }
  },
  {
@@ -2749,6 +2791,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.261,
    "vola_prozent": 6.9
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 5.764,
+   "vola_prozent": 3.384
   }
  },
  {
@@ -2778,6 +2826,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.747,
    "vola_prozent": 7.485
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 4.438,
+   "vola_prozent": 2.565
   }
  },
  {
@@ -2807,6 +2861,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 9.97,
    "vola_prozent": 8.521
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 3,
+  "echt": {
+   "tagesspanne_prozent": 10.06,
+   "vola_prozent": 8.0
   }
  },
  {
@@ -2836,6 +2896,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 9.203,
    "vola_prozent": 8.195
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 1,
+  "echt": {
+   "tagesspanne_prozent": 10.536,
+   "vola_prozent": 9.768
   }
  },
  {
@@ -2865,6 +2931,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.37,
    "vola_prozent": 3.713
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 3.161,
+   "vola_prozent": 2.298
   }
  },
  {
@@ -2894,6 +2966,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 9.767,
    "vola_prozent": 8.812
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 4,
+  "echt": {
+   "tagesspanne_prozent": 10.417,
+   "vola_prozent": 8.966
   }
  },
  {
@@ -2923,6 +3001,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.774,
    "vola_prozent": 2.407
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 3,
+  "echt": {
+   "tagesspanne_prozent": 3.061,
+   "vola_prozent": 1.757
   }
  },
  {
@@ -2952,6 +3036,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 10.097,
    "vola_prozent": 7.162
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 4,
+  "echt": {
+   "tagesspanne_prozent": 9.741,
+   "vola_prozent": 6.336
   }
  },
  {
@@ -2981,6 +3071,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.979,
    "vola_prozent": 4.248
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 4,
+  "echt": {
+   "tagesspanne_prozent": 4.678,
+   "vola_prozent": 3.222
   }
  },
  {
@@ -3010,6 +3106,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.328,
    "vola_prozent": 3.239
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 1,
+  "echt": {
+   "tagesspanne_prozent": 5.975,
+   "vola_prozent": 7.735
   }
  },
  {
@@ -3039,6 +3141,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.613,
    "vola_prozent": 2.291
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 2.984,
+   "vola_prozent": 2.048
   }
  },
  {
@@ -3068,6 +3176,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.056,
    "vola_prozent": 2.605
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 3.141,
+   "vola_prozent": 2.426
   }
  },
  {
@@ -3097,6 +3211,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.258,
    "vola_prozent": 2.522
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 3.435,
+   "vola_prozent": 2.839
   }
  },
  {
@@ -3126,6 +3246,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.555,
    "vola_prozent": 3.312
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 3.528,
+   "vola_prozent": 2.892
   }
  },
  {
@@ -3155,6 +3281,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.126,
    "vola_prozent": 3.896
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 4.752,
+   "vola_prozent": 3.998
   }
  },
  {
@@ -3184,6 +3316,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 1.963,
    "vola_prozent": 1.691
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 5,
+  "echt": {
+   "tagesspanne_prozent": 2.162,
+   "vola_prozent": 1.436
   }
  },
  {
@@ -3213,6 +3351,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.455,
    "vola_prozent": 1.951
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 8,
+  "echt": {
+   "tagesspanne_prozent": 1.834,
+   "vola_prozent": 1.357
   }
  },
  {
