@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: So 13.12.2026 02:14 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: So 13.12.2026 04:00 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 11.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0762 $
 
@@ -41,7 +41,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 META: Anthropic raises a red flag weeks before training its next model (TheStreet, 13.12. 01:37)  
 META: Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks (Investor's Business Daily, 12.12. 19:34)  
 AAPL: Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It (24/7 Wall St., 12.12. 22:33)  
-AAPL: Apple (AAPL) Deepens Its Ireland Footprint (Simply Wall St., 12.12. 18:17)  
+AAPL: Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion. (Barchart, 12.12. 21:30)  
 COST: Costco CEO reveals a surprising twist in its latest sales growth (TheStreet, 12.12. 18:03)  
 COST: Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500 (Moneywise, 12.12. 17:00)  
 Ausbruch ↑: Schluss über dem 20-Tage-Hoch mit 1,5-fachem Volumen, über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
