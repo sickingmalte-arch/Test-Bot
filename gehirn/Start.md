@@ -72,7 +72,7 @@ flowchart TB
 
 - 9.819,06 € (-1,8 % seit 2026-10-20) · 0 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
 - Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
-- Rückblick 12 Monate: +2,7 % (alle Aktien kaufen und halten: -9,6 %)
+- Rückblick 12 Monate: +0,6 % (alle Aktien kaufen und halten: -9,3 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 

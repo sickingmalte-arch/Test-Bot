@@ -79,9 +79,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1004 | 56 % | +0,10 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1006 | 55 % | +0,10 R |
 | bärisches Kerzenmuster am Signaltag | 540 | 58 % | +0,12 R |
-| kein Kerzenmuster | 1555 | 57 % | +0,11 R |
+| kein Kerzenmuster | 1553 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -121,15 +121,15 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 
 ### Häufigste Fehler aller Kauf-Signale (12 Monate)
 
-Von 24329 gedachten Trades verloren 48 %; von den 7090 mit der besten Punktzahl 49 %.
+Von 24438 gedachten Trades verloren 49 %; von den 7143 mit der besten Punktzahl 49 %.
 
 - Branche schwach: 14 % aller Signale · bei den besten 16 %
 - Zeitstopp ohne Schwung: 13 % aller Signale · bei den besten 14 %
 - Quartalszahlen: 10 % aller Signale · bei den besten 6 %
-- Normales Auf und Ab (kein besonderer Grund): 10 % aller Signale · bei den besten 11 %
-- Absturz des Gesamtmarkts: 8 % aller Signale · bei den besten 7 %
+- Normales Auf und Ab (kein besonderer Grund): 9 % aller Signale · bei den besten 11 %
+- Absturz des Gesamtmarkts: 8 % aller Signale · bei den besten 8 %
 - Stop zu eng (Kurs war danach schnell wieder über dem Einstieg): 4 % aller Signale · bei den besten 5 %
-- Signal zu spät (Aktie war schon weit gelaufen): 4 % aller Signale · bei den besten 3 %
+- Signal zu spät (Aktie war schon weit gelaufen): 4 % aller Signale · bei den besten 2 %
 - Kurslücke unter den Stop (über Nacht): 3 % aller Signale · bei den besten 4 %
 - Plötzlicher Einbruch nur dieser Aktie (vermutlich eine Nachricht): 1 % aller Signale · bei den besten 1 %
 
