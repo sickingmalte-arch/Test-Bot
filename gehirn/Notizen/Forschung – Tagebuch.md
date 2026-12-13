@@ -10,6 +10,18 @@ Hier schreibt der Forschungs-Bot jede geprüfte Idee auf, auch die, die durchfal
 > - Übernommen wird nur, was überall hilft. Ideen, die nur sortieren oder auswählen, müssen zusätzlich den Zufall schlagen (Gegenprobe), weil schon die Reihenfolge die Rendite um bis zu ±2 Punkte im Jahr verschiebt.
 > - Eingebaut wird nur per Pull Request nach deinem „Ja“.
 
+## 11.12.2026 (Freitag) · Ruhe vor dem Ausbruch: nur kaufen, wenn die Tagesspanne zuletzt kleiner war
+
+**Idee** (Freitags-Idee aus der Forschung): Toby Crabel (1990, „Day Trading with Short Term Price Patterns and Opening Range Breakout“) – nach ruhigen Tagen mit kleiner Spanne (z. B. „NR7“) folgen oft größere Bewegungen. Belege dafür gibt es vor allem bei Terminkontrakten, für Aktien sind sie dünn. Für den Bot: Ein Kauf-Signal zählt nur, wenn die mittlere Tagesspanne (Hoch minus Tief) der letzten 5 Tage kleiner war als die der letzten 20 Tage. Vorab festgelegt: 1 Variante (5 gegen 20 Tage, keine anderen Fenster); widerlegt, wenn ein Zeitraum weniger Rendite oder mehr als 1 Punkt mehr Rückgang bringt oder die Idee nicht die beste von 6 Gegenproben schlägt. Gegenprobe: gleich viele Signale zufällig auslassen.
+
+| Rendite pro Jahr / größter Rückgang | 2010–2014 | 2015–2021 | 2022–2026 |
+|---|---:|---:|---:|
+| Jetziger Bot | +11,6 % / −14 % | +12,6 % / −16 % | +8,1 % / −15 % |
+| Nur nach ruhigen Tagen kaufen | +8,8 % / −16 % | +11,5 % / −22 % | +3,8 % / −12 % |
+| Zufällig gleich viele Signale weg (6 Läufe, nur Rendite) | +5,6 bis +12,0 % | +7,7 bis +15,1 % | +3,3 bis +7,2 % |
+
+**Ergebnis:** nicht übernommen. In allen drei Zeiträumen weniger Rendite (−2,8 / −1,1 / −4,3 Punkte), 2015–2021 dazu 6 Punkte mehr Rückgang. Es fallen rund ein Fünftel bis ein Viertel der Trades weg (86–99 statt 106–128 im Jahr), die Trefferquote bleibt gleich oder sinkt (2022–2026: 54,6 statt 58,1 %). Die Idee liegt mitten im Bereich der zufälligen Auswahl: Ob es vor dem Signal ruhig war, sagt bei den Signalen des Bots nichts über den Erfolg.
+
 ## 09.12.2026 · Experimentier-Depot jetzt ohne Marktfilter
 
 **Wunsch des Besitzers** („Der Bot darf wieder handeln“, gewählt: Versuchs-Depot ohne Filter, ab heute): Das Übungsdepot kauft seit Mitte November nicht, weil der Nasdaq-100 unter seiner 200-Tage-Linie liegt. Ob der Filter hilft, ist offen – im Rückblick lag der Unterschied im Zufallsbereich. Das Übungsdepot behält den Filter (Kaufregeln eingefroren bis Ende Januar 2027), das Experimentier-Depot kauft ab dem 09.12. ohne ihn. Der Vergleich beider Depots zeigt live, was der Filter kostet oder bringt. Unter 30 Trades ist das nur eine Vermutung.
