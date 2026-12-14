@@ -3,7 +3,7 @@ tags: [lernen, forschung, uebersicht]
 ---
 # 🔬 Was der Bot schon weiß
 
-Stand: 11.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: 14.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz ändert der Bot nie. Zurück zur [[Start|Startseite]] · neue Ideen des Forschungs-Bots: [[Notizen/Forschung – Tagebuch]] · was der Bot aus den eigenen Trades lernt: [[Lehren]].
 
@@ -11,6 +11,7 @@ Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz 
 > - **3 Zeiträume** (2010–2014, 2015–2021, 2022–2026) × **2 Aktiengruppen** (Watchlist und 60 andere Aktien) = 6 Fälle.
 > - Jeder Fall läuft **16-mal** mit zufälliger Reihenfolge der Aktien, immer mit Gebühr und Spread.
 > - **Übernommen wird nur, was überall hilft oder zumindest nirgends erkennbar schadet.**
+> - **Seit 14.12.2026 zweite Stufe:** jede neue Idee zusätzlich auf 8 Zufallslisten je Zeitraum aus dem damaligen S&P 500 – bestanden nur, wenn sie auch dort besser ist und den Zufall schlägt.
 > - **Pkt** = Prozentpunkte Rendite pro Jahr im Vergleich zum Bot ohne die Idee.
 
 > [!info] 🛡️ Neue Regeln nur geprüft
@@ -129,7 +130,7 @@ pie showData
 | 52-Wochen-Hoch 1: nur kaufen ab 90 % des 52-Wochen-Hochs | −4,8 / −0,8 / −2,0 Pkt, Zufall meist besser | [[Notizen/Forschung – Tagebuch]] |
 | 52-Wochen-Hoch 2: nur kaufen ab 95 % des 52-Wochen-Hochs | −7,2 / −2,2 / −1,6 Pkt, Zufall meist besser | [[Notizen/Forschung – Tagebuch]] |
 | Sommerpause: keine neuen Käufe von Mai bis Oktober („Sell in May“) | −2,4 / −7,3 / −5,1 Pkt, halb so viele Trades bei gleicher Trefferquote, zufällige Pausen gleich gut | [[Notizen/Forschung – Tagebuch]] |
-| Ruhe vor dem Ausbruch: nur kaufen, wenn die Tagesspanne zuletzt kleiner war (Crabel, NR7) | −2,8 / −1,1 / −4,3 Pkt, 2015–21 mehr Rückgang, liegt mitten im Zufall | [[Notizen/Forschung – Tagebuch]] |
+| Ruhe vor dem Ausbruch: nur kaufen, wenn die Tagesspanne zuletzt kleiner war (Crabel, NR7) | −2,8 / −1,1 / −4,3 Pkt, 2015–21 mehr Rückgang, liegt mitten im Zufall; auf fairen S&P-500-Listen (14.12.) +0,5 / −0,9 / +1,2 Pkt, nur 5 / 2 / 5 von 8 Listen besser | [[Notizen/Forschung – Tagebuch]] |
 
 ## ℹ️ Nur zur Info – der Bot handelt nicht danach
 

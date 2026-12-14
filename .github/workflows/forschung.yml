@@ -3,8 +3,9 @@
 #    (forschung/experiment.json) – zum Vergleich mit dem Übungsdepot, auch auf der Webseite (docs/forschung.json).
 #    Haupt-Depot und Claude-Depot werden dabei nur gelesen.
 # 2) Prüfstand: Liegt eine neue Idee in forschung/ideen/, rechnet GitHub den ehrlichen Rückblick (2010–2026, echter
-#    Bot, Watchlist, mit Gebühr und Spread) und legt das Ergebnis in forschung/ergebnisse/ ab. Das Rechnen kostet
-#    kein Claude-Limit. Eingebaut wird eine Idee nur per Pull Request nach deinem „Ja“.
+#    Bot, mit Gebühr und Spread) in zwei Stufen – auf der heutigen Watchlist und auf 8 Zufallslisten aus dem damaligen
+#    S&P 500 – und legt das Ergebnis in forschung/ergebnisse/ ab. Das Rechnen kostet kein Claude-Limit. Eingebaut wird
+#    eine Idee nur per Pull Request nach deinem „Ja“.
 name: Forschungs-Bot
 
 on:

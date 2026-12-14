@@ -9,6 +9,8 @@ on:
     paths:
       - "lernen/**"
       - "swing_scanner.py"
+      - "forschung/pruefstand.py" # getestet in lernen/tests/test_pruefstand_fair.py
+      - "forschung/ideen/bot_ehrliche_aktienliste.py"
       - ".github/workflows/lernen*.yml"
   push:
     branches: [main]
@@ -18,6 +20,8 @@ on:
       - "!lernen/lernstand.json"
       - "!lernen/LERNEN.md"
       - "swing_scanner.py"
+      - "forschung/pruefstand.py"
+      - "forschung/ideen/bot_ehrliche_aktienliste.py"
       - ".github/workflows/lernen*.yml"
   workflow_dispatch:
 

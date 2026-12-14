@@ -36,7 +36,7 @@ Swing-Trading-Bot, **nur Papierhandel** (kein echtes Geld). Hauptdatei `swing_sc
 - Vor dem Test in die Idee schreiben: die Vermutung in einem Satz, ab wann sie widerlegt ist, und wie viele Varianten
   probiert werden.
 - Ideen, die nur auswählen, sortieren oder zusätzlich kaufen, brauchen eine `gegenprobe` mit Zufall.
-- Übernommen wird nur, was in **allen drei Zeiträumen besser** ist **und den Zufall schlägt** – und erst nach dem
-  „Ja“ des Besitzers.
+- Übernommen wird nur, was in **allen drei Zeiträumen besser** ist **und den Zufall schlägt** – auf der Watchlist und
+  auf den fairen Zufallslisten aus dem damaligen S&P 500 (Prüfstand, Stufe 2) – und erst nach dem „Ja“ des Besitzers.
 - Jedes Ergebnis, auch ein negatives, kommt ins Gehirn (`gehirn/Notizen/Forschung – Tagebuch.md`,
   `Was der Bot schon weiß.md`), ins README („Geprüft und nicht übernommen“) und als kurzer Kommentar in Thema #51.
