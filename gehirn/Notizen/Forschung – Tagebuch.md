@@ -7,6 +7,7 @@ Hier schreibt der Forschungs-Bot jede geprüfte Idee auf, auch die, die durchfal
 
 > [!info] So wird geprüft
 > - Echter Bot auf der Watchlist, 2010–2014, 2015–2021, 2022–2026, mit Gebühr und Spread.
+> - Seit 14.12.2026 zweite Stufe: dieselbe Idee auf 8 Zufallslisten je Zeitraum aus dem damaligen S&P 500. Bestanden nur mit beiden Stufen.
 > - Übernommen wird nur, was überall hilft. Ideen, die nur sortieren oder auswählen, müssen zusätzlich den Zufall schlagen (Gegenprobe), weil schon die Reihenfolge die Rendite um bis zu ±2 Punkte im Jahr verschiebt.
 > - Eingebaut wird nur per Pull Request nach deinem „Ja“.
 

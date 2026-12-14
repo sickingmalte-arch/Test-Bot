@@ -327,7 +327,9 @@ kauft der Bot erst, wenn der ehrliche Rückblick zeigt, dass es besser ist, und 
 
 Der Forschungs-Bot sucht jeden Tag eine neue Idee aus Fachartikeln, Forschungsarbeiten oder Trading-Büchern und testet
 sie ehrlich. Das Rechnen übernimmt GitHub (`forschung.yml`):
-- **Prüfstand:** Rückblick 2010–2026 mit dem echten Bot, mit Gegenprobe gegen Zufall.
+- **Prüfstand:** Rückblick 2010–2026 mit dem echten Bot, mit Gegenprobe gegen Zufall – seit 14.12.2026 in zwei Stufen:
+  auf der heutigen Watchlist und auf 8 Zufallslisten aus dem damaligen S&P 500 (die Watchlist ist im Nachhinein
+  gewählt und sieht im Rückblick zu gut aus). Eine Idee muss beide Stufen bestehen.
 - **Experimentier-Depot:** ein eigenes Übungsdepot mit 10.000 € Spielgeld, das nach jedem Morgen-Lauf eine Idee live
   ausprobiert. Vom 02.11. bis 09.12.2026 lief „Lernmodell: beste Punktzahl zuerst“ (archiviert in
   `forschung/experiment_archiv/`), seit dem 09.12.2026 auf Wunsch des Besitzers „Ohne Marktfilter“: Es kauft auch, wenn der

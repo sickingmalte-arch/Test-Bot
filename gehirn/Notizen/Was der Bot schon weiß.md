@@ -3,7 +3,7 @@ tags: [lernen, forschung, uebersicht]
 ---
 # 🔬 Was der Bot schon weiß
 
-Stand: 11.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: 14.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz ändert der Bot nie. Zurück zur [[Start|Startseite]] · neue Ideen des Forschungs-Bots: [[Notizen/Forschung – Tagebuch]] · was der Bot aus den eigenen Trades lernt: [[Lehren]].
 
@@ -11,6 +11,7 @@ Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz 
 > - **3 Zeiträume** (2010–2014, 2015–2021, 2022–2026) × **2 Aktiengruppen** (Watchlist und 60 andere Aktien) = 6 Fälle.
 > - Jeder Fall läuft **16-mal** mit zufälliger Reihenfolge der Aktien, immer mit Gebühr und Spread.
 > - **Übernommen wird nur, was überall hilft oder zumindest nirgends erkennbar schadet.**
+> - **Seit 14.12.2026 zweite Stufe:** jede neue Idee zusätzlich auf 8 Zufallslisten je Zeitraum aus dem damaligen S&P 500 – bestanden nur, wenn sie auch dort besser ist und den Zufall schlägt.
 > - **Pkt** = Prozentpunkte Rendite pro Jahr im Vergleich zum Bot ohne die Idee.
 
 > [!info] 🛡️ Neue Regeln nur geprüft
