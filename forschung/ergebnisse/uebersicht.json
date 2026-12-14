@@ -661,14 +661,15 @@
   ]
  },
  {
-  "datum": "2026-12-11",
+  "datum": "2026-12-14",
   "datei": "ruhe_vor_ausbruch",
   "name": "Ruhe vor dem Ausbruch: nur kaufen, wenn die Tagesspanne zuletzt kleiner war",
-  "urteil": "nicht überall besser",
+  "urteil": "nicht überall besser · faire Listen: nicht besser",
   "plus": [
    -2.8,
    -1.1,
-   -4.3
-  ]
+   -4.1
+  ],
+  "besteht": false
  }
 ]
