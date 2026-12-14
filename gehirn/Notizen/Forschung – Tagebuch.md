@@ -11,6 +11,21 @@ Hier schreibt der Forschungs-Bot jede geprüfte Idee auf, auch die, die durchfal
 > - Übernommen wird nur, was überall hilft. Ideen, die nur sortieren oder auswählen, müssen zusätzlich den Zufall schlagen (Gegenprobe), weil schon die Reihenfolge die Rendite um bis zu ±2 Punkte im Jahr verschiebt.
 > - Eingebaut wird nur per Pull Request nach deinem „Ja“.
 
+## 14.12.2026 · Prüfstand jetzt mit zwei Stufen: auch auf fairen Aktienlisten
+
+**Wunsch des Besitzers.** Bisher rechnete der Prüfstand jede Idee nur mit der heutigen Watchlist. Die ist mit dem Wissen von heute gewählt (oft, weil die Aktien stark gestiegen sind) und sieht im Rückblick zu gut aus – mit zufälligen Aktien aus dem damaligen S&P 500 brachte der Bot am 06.11. nur +11,6 / +3,2 / +3,3 % im Jahr statt +13,3 / +11,9 / +8,1 %. Neu rechnet der Prüfstand jede Idee zusätzlich auf je 8 Zufallslisten pro Zeitraum mit 24 Aktien, die am Abend vor dem Start im S&P 500 waren (dieselben Listen wie am 06.11.). Vor dem Rechnen festgelegt: Stufe 2 besteht nur, wenn die Idee in jedem Zeitraum im Mittel mehr Rendite bringt, in mindestens 6 von 8 Listen besser ist, der größte Rückgang im Mittel höchstens 1 Punkt größer wird und sie (mit Gegenprobe) die beste von 6 Zufalls-Varianten schlägt. Übernommen werden kann nur, was beide Stufen besteht. An den Kaufregeln ändert sich nichts.
+
+**Probe mit „Ruhe vor dem Ausbruch“** (neu gerechnet, Kurse bis 11.12.; Stufe 1 deshalb im letzten Zeitraum leicht anders: −2,8 / −1,1 / −4,1 Punkte statt −4,3):
+
+| Mitte aus 8 fairen Listen: Rendite pro Jahr / größter Rückgang | 2010–2014 | 2015–2021 | 2022–2026 |
+|---|---:|---:|---:|
+| Jetziger Bot | +10,3 % / −17 % | +5,2 % / −21 % | +2,6 % / −15 % |
+| Ruhe vor dem Ausbruch | +11,5 % / −12 % | +1,9 % / −21 % | +2,9 % / −15 % |
+| Unterschied je Liste (Mitte) | +0,5 Pkt | −0,9 Pkt | +1,2 Pkt |
+| Listen mit mehr Rendite | 5 von 8 | 2 von 8 | 5 von 8 |
+
+**Ergebnis:** Auch auf den fairen Listen nicht besser – 2015–2021 klar schlechter, in den anderen Zeiträumen nur knapp und nicht in genug Listen. Nebenbei sichtbar: Auf fairen Listen bringt der jetzige Bot deutlich weniger als auf der Watchlist (+10,3 / +5,2 / +2,6 statt +11,6 / +12,6 / +8,4 % im Jahr). Rechenzeit für beide Stufen rund 5 Minuten bei GitHub.
+
 ## 11.12.2026 (Freitag) · Ruhe vor dem Ausbruch: nur kaufen, wenn die Tagesspanne zuletzt kleiner war
 
 **Idee** (Freitags-Idee aus der Forschung): Toby Crabel (1990, „Day Trading with Short Term Price Patterns and Opening Range Breakout“) – nach ruhigen Tagen mit kleiner Spanne (z. B. „NR7“) folgen oft größere Bewegungen. Belege dafür gibt es vor allem bei Terminkontrakten, für Aktien sind sie dünn. Für den Bot: Ein Kauf-Signal zählt nur, wenn die mittlere Tagesspanne (Hoch minus Tief) der letzten 5 Tage kleiner war als die der letzten 20 Tage. Vorab festgelegt: 1 Variante (5 gegen 20 Tage, keine anderen Fenster); widerlegt, wenn ein Zeitraum weniger Rendite oder mehr als 1 Punkt mehr Rückgang bringt oder die Idee nicht die beste von 6 Gegenproben schlägt. Gegenprobe: gleich viele Signale zufällig auslassen.
