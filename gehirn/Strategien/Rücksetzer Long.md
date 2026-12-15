@@ -7,22 +7,22 @@ tags:
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # Rücksetzer ↑
 
-**Status:** ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,10 R)
+**Status:** ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,11 R)
 
 **Regel:** Kurs bis 0,5 ATR über der EMA 20, RSI(14) unter 60, über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR
 
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
-- Letzte 60 Trades: Ø -0,10 R · Treffer 43 % · ± Zufall 0,21 R
-- Ganze Geschichte: 557 Trades · Ø +0,04 R · Treffer 52 %
+- Letzte 60 Trades: Ø -0,11 R · Treffer 43 % · ± Zufall 0,21 R
+- Ganze Geschichte: 559 Trades · Ø +0,04 R · Treffer 52 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
 - Ziel: 152× (27 %), Ø +0,96 R
-- Zeitstopp: 142× (25 %), Ø -0,04 R
-- vor Quartalszahlen: 111× (20 %), Ø -0,06 R
-- Stop: 109× (20 %), Ø -0,98 R
+- Zeitstopp: 143× (26 %), Ø -0,04 R
+- vor Quartalszahlen: 112× (20 %), Ø -0,06 R
+- Stop: 109× (19 %), Ø -0,98 R
 - Stop (Kurslücke): 23× (4 %), Ø -1,11 R
 - Ziel (Kurslücke): 20× (4 %), Ø +1,12 R
 
