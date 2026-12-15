@@ -1,6 +1,6 @@
 # 🔮 Kronos-Versuch (nach vorne)
 
-Stand 13.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Varianten: small-256 (Kronos-small, Rückblick 256, Temperatur 1,0); small-64 (Kronos-small, Rückblick 64, Temperatur 1,0); small-64-T15 (Kronos-small, Rückblick 64, Temperatur 1,5); base-256 (Kronos-base, Rückblick 256, Temperatur 1,0, nur 3 Signale am Tag). Dazu abgeleitet: Mittel aller Varianten, Mittel ½ + Zufall ½, Mittel geeicht (Schwankung). Nur eine Messung – der Bot kauft nicht danach.
+Stand 15.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Varianten: small-256 (Kronos-small, Rückblick 256, Temperatur 1,0); small-64 (Kronos-small, Rückblick 64, Temperatur 1,0); small-64-T15 (Kronos-small, Rückblick 64, Temperatur 1,5); base-256 (Kronos-base, Rückblick 256, Temperatur 1,0, nur 3 Signale am Tag). Dazu abgeleitet: Mittel aller Varianten, Mittel ½ + Zufall ½, Mittel geeicht (Schwankung). Nur eine Messung – der Bot kauft nicht danach.
 
 **Fragen:** (1) Sagt Kronos besser voraus, ob zuerst das Ziel oder zuerst der Stop kommt, als ein Zufallsweg ohne Richtung – und als die Ziel-Chance, die der Bot schon anzeigt? (2) Sagt Kronos die Schwankung der nächsten 20 Tage besser voraus, als einfach die letzten 20 Tage fortzuschreiben?
 
@@ -10,34 +10,53 @@ Stand 13.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Variant
 
 ## 1. Kauf-Signale des Bots
 
-Noch keine Signale ausgewertet (das geht frühestens 20 Handelstage nach dem Signal).
-
-## 2. Alle Aktien der Watchlist täglich (small-64, small-64-T15, Stop −2 ATR, Ziel +2 ATR)
-
-Gerechnet: 600 an 25 Tagen · ausgewertet: 96 an 4 Tagen · offen: 504. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
-
 **Richtung: Ziel oder Stop zuerst?** (Fehler = Brier-Wert, kleiner ist besser)
 
-| Vorhersage | Anzahl | Brier Kronos | Brier Zufallsweg | Unterschied (98-%-Intervall) | Ø Chance Kronos | wirklich Ziel zuerst | Urteil gegen Zufallsweg |
-|---|---:|---:|---:|---|---:|---:|---|
-| small-64 | 96 | 0,482 | 0,212 | +0,270 (+0,211 bis +0,308) | 55% | 17% | noch zu wenig Tage (4 von 15) |
-| small-64-T15 | 96 | 0,441 | 0,212 | +0,228 (+0,162 bis +0,271) | 54% | 17% | noch zu wenig Tage (4 von 15) |
-| Mittel aller Varianten | 96 | 0,455 | 0,212 | +0,243 (+0,181 bis +0,284) | 55% | 17% | noch zu wenig Tage (4 von 15) |
-| Mittel ½ + Zufall ½ | 96 | 0,295 | 0,212 | +0,082 (+0,055 bis +0,099) | 49% | 17% | noch zu wenig Tage (4 von 15) |
+| Vorhersage | Anzahl | Brier Kronos | Brier Zufallsweg | Unterschied (98-%-Intervall) | Ø Chance Kronos | wirklich Ziel zuerst | Urteil gegen Zufallsweg | Brier Bot-Formel | Urteil gegen Bot-Formel |
+|---|---:|---:|---:|---|---:|---:|---|---:|---|
+| small-256 | 2 | 0,031 | 0,185 | -0,154 (-0,167 bis -0,140) | 17% | 0% | noch zu wenig Signale (2 von 30) | 0,102 (Kronos 0,031, 2) | noch zu wenig Signale (2 von 30) |
+| small-64 | 2 | 0,138 | 0,185 | -0,047 (-0,066 bis -0,028) | 37% | 0% | noch zu wenig Signale (2 von 30) | 0,102 (Kronos 0,138, 2) | noch zu wenig Signale (2 von 30) |
+| small-64-T15 | 2 | 0,090 | 0,185 | -0,095 (-0,098 bis -0,091) | 30% | 0% | noch zu wenig Signale (2 von 30) | 0,102 (Kronos 0,090, 2) | noch zu wenig Signale (2 von 30) |
+| base-256 | 2 | 0,047 | 0,185 | -0,138 (-0,156 bis -0,121) | 21% | 0% | noch zu wenig Signale (2 von 30) | 0,102 (Kronos 0,047, 2) | noch zu wenig Signale (2 von 30) |
+| Mittel aller Varianten | 2 | 0,070 | 0,185 | -0,115 (-0,129 bis -0,101) | 26% | 0% | noch zu wenig Signale (2 von 30) | 0,102 (Kronos 0,070, 2) | noch zu wenig Signale (2 von 30) |
+| Mittel ½ + Zufall ½ | 2 | 0,120 | 0,185 | -0,065 (-0,074 bis -0,056) | 35% | 0% | noch zu wenig Signale (2 von 30) | 0,102 (Kronos 0,120, 2) | noch zu wenig Signale (2 von 30) |
 
 **Schwankung: mittlere Tagesspanne der nächsten 20 Tage** (Fehler = mittlere Abweichung; „Rangfolge“ = Spearman-Korrelation mit der echten Spanne, ohne Urteil)
 
 | Vorhersage | Anzahl | Fehler Kronos | Fehler „letzte 20 Tage“ | Unterschied (98-%-Intervall) | Ø Kronos | Ø echt | Rangfolge Kronos / letzte 20 T. | Urteil |
 |---|---:|---:|---:|---|---:|---:|---:|---|
-| small-64 | 96 | 0,80 % | 0,67 % | +0,13 (-0,01 bis +0,25) | 4,80 % | 4,84 % | +0,90 / +0,92 | noch zu wenig Tage (4 von 15) |
-| small-64-T15 | 96 | 3,06 % | 0,67 % | +2,40 (+2,20 bis +2,55) | 7,86 % | 4,84 % | +0,87 / +0,92 | noch zu wenig Tage (4 von 15) |
-| Mittel aller Varianten | 96 | 1,66 % | 0,67 % | +0,99 (+0,84 bis +1,13) | 6,33 % | 4,84 % | +0,88 / +0,92 | noch zu wenig Tage (4 von 15) |
+| small-256 | 2 | 0,71 % | 0,82 % | -0,11 (-0,16 bis -0,06) | 5,07 % | 4,36 % | – / – | noch zu wenig Signale (2 von 30) |
+| small-64 | 2 | 0,38 % | 0,82 % | -0,44 (-0,53 bis -0,35) | 3,99 % | 4,36 % | – / – | noch zu wenig Signale (2 von 30) |
+| small-64-T15 | 2 | 2,37 % | 0,82 % | +1,55 (+1,49 bis +1,62) | 6,73 % | 4,36 % | – / – | noch zu wenig Signale (2 von 30) |
+| base-256 | 2 | 4,42 % | 0,82 % | +3,61 (+3,21 bis +4,01) | 8,79 % | 4,36 % | – / – | noch zu wenig Signale (2 von 30) |
+| Mittel aller Varianten | 2 | 1,78 % | 0,82 % | +0,96 (+0,80 bis +1,12) | 6,14 % | 4,36 % | – / – | noch zu wenig Signale (2 von 30) |
+
+## 2. Alle Aktien der Watchlist täglich (small-64, small-64-T15, Stop −2 ATR, Ziel +2 ATR)
+
+Gerechnet: 624 an 26 Tagen · ausgewertet: 144 an 6 Tagen · offen: 480. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
+
+**Richtung: Ziel oder Stop zuerst?** (Fehler = Brier-Wert, kleiner ist besser)
+
+| Vorhersage | Anzahl | Brier Kronos | Brier Zufallsweg | Unterschied (98-%-Intervall) | Ø Chance Kronos | wirklich Ziel zuerst | Urteil gegen Zufallsweg |
+|---|---:|---:|---:|---|---:|---:|---|
+| small-64 | 144 | 0,467 | 0,203 | +0,264 (+0,220 bis +0,298) | 54% | 11% | noch zu wenig Tage (6 von 15) |
+| small-64-T15 | 144 | 0,418 | 0,203 | +0,216 (+0,168 bis +0,258) | 53% | 11% | noch zu wenig Tage (6 von 15) |
+| Mittel aller Varianten | 144 | 0,435 | 0,203 | +0,233 (+0,185 bis +0,270) | 54% | 11% | noch zu wenig Tage (6 von 15) |
+| Mittel ½ + Zufall ½ | 144 | 0,280 | 0,203 | +0,077 (+0,056 bis +0,095) | 48% | 11% | noch zu wenig Tage (6 von 15) |
+
+**Schwankung: mittlere Tagesspanne der nächsten 20 Tage** (Fehler = mittlere Abweichung; „Rangfolge“ = Spearman-Korrelation mit der echten Spanne, ohne Urteil)
+
+| Vorhersage | Anzahl | Fehler Kronos | Fehler „letzte 20 Tage“ | Unterschied (98-%-Intervall) | Ø Kronos | Ø echt | Rangfolge Kronos / letzte 20 T. | Urteil |
+|---|---:|---:|---:|---|---:|---:|---:|---|
+| small-64 | 144 | 0,81 % | 0,64 % | +0,17 (+0,05 bis +0,26) | 4,88 % | 4,85 % | +0,91 / +0,92 | noch zu wenig Tage (6 von 15) |
+| small-64-T15 | 144 | 3,18 % | 0,64 % | +2,54 (+2,31 bis +2,78) | 8,00 % | 4,85 % | +0,88 / +0,92 | noch zu wenig Tage (6 von 15) |
+| Mittel aller Varianten | 144 | 1,73 % | 0,64 % | +1,09 (+0,92 bis +1,23) | 6,44 % | 4,85 % | +0,90 / +0,92 | noch zu wenig Tage (6 von 15) |
 
 ## Alle Kauf-Signale
 
 | Signaltag | Aktie | Stop / Ziel | small-256: Ziel / Stop · Mitte 20 T. | small-64: Ziel / Stop · Mitte 20 T. | small-64-T15: Ziel / Stop · Mitte 20 T. | base-256: Ziel / Stop · Mitte 20 T. | Zufallsweg Ziel | Bot-Formel | Ergebnis |
 |---|---|---|---|---|---|---|---:|---:|---|
-| 2026-11-13 | INTU | -11,0 / +11,0 % | 22% / 64% · -7,3 % | 40% / 26% · -3,0 % | 30% / 66% · -4,9 % | 26% / 72% · -9,2 % | 43% | 33 % | offen |
-| 2026-11-12 | INTU | -11,5 / +11,5 % | 12% / 72% · -11,7 % | 34% / 22% · -1,8 % | 30% / 62% · -4,6 % | 16% / 84% · -3,7 % | 43% | 31 % | offen |
+| 2026-11-13 | INTU | -11,0 / +11,0 % | 22% / 64% · -7,3 % | 40% / 26% · -3,0 % | 30% / 66% · -4,9 % | 26% / 72% · -9,2 % | 43% | 33 % | stop |
+| 2026-11-12 | INTU | -11,5 / +11,5 % | 12% / 72% · -11,7 % | 34% / 22% · -1,8 % | 30% / 62% · -4,6 % | 16% / 84% · -3,7 % | 43% | 31 % | stop |
 
-Offen: 2 Signale warten auf ihre 20 Handelstage. Watchlist-Einzelwerte: `forschung/kronos_liste_log.json`. Kronos-Code: `forschung/kronos_modell/` (MIT-Lizenz). Hintergrund: `gehirn/Notizen/Wissen – Kronos (KI-Zukunftsfächer).md`. Simulation, keine Anlageberatung.
+Offen: 0 Signale warten auf ihre 20 Handelstage. Watchlist-Einzelwerte: `forschung/kronos_liste_log.json`. Kronos-Code: `forschung/kronos_modell/` (MIT-Lizenz). Hintergrund: `gehirn/Notizen/Wissen – Kronos (KI-Zukunftsfächer).md`. Simulation, keine Anlageberatung.
