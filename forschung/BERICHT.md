@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Mi 16.12.2026 05:23 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Mi 16.12.2026 06:05 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 14.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0745 $
+## 📈 SWING-SCANNER · Daten bis 14.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0743 $
 
 1× 🟢 KAUFEN · 1× ⏸ WARTEN · 22× BEOBACHTEN  
 ⚠️ Die Kurse vom Di 15.12. fehlen noch: Yahoo hat diesen US-Handelstag noch nicht geliefert (oder die Börse war an dem Tag geschlossen). Die Signale unten beruhen deshalb auf älteren Kursen, und der Kauftag im Handelsplan ist schon vorbei – nicht danach handeln. Der nächste Lauf holt den Tag nach, auch im Übungsdepot.  
