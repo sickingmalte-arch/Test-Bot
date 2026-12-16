@@ -1,0 +1,52 @@
+# VORÜBERGEHEND (wird vor dem Pull Request wieder gelöscht): vergleicht, welche Tageskerzen Yahoo bei den
+# verschiedenen Abfragearten liefert – der Bot fragt "die letzten 5 Jahre" (range=5y), der Lern-Lauf mit Startdatum.
+name: Diagnose Kurse (vorübergehend)
+
+on:
+  push:
+    branches: [claude/new-session-hbq1tg]
+    paths: [.github/workflows/diagnose-kurse.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  vergleich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install --require-hashes -r requirements-bot.txt
+      - name: Vergleich
+        run: |
+          python - <<'EOF'
+          import pandas as pd
+          import yfinance as yf
+          print("yfinance", yf.__version__, "· jetzt", pd.Timestamp.now(tz="UTC"))
+          T = ["AAPL", "MSFT", "QQQ", "JPM", "XOM"]
+          start5 = (pd.Timestamp.today() - pd.DateOffset(years=5)).strftime("%Y-%m-%d")
+          arten = {
+              "period=5y adj (Bot)": dict(period="5y", auto_adjust=True),
+              "start=-5y adj": dict(start=start5, auto_adjust=True),
+              "period=5y roh": dict(period="5y", auto_adjust=False),
+              "start=-10d roh (Lernen)": dict(start=(pd.Timestamp.today() - pd.Timedelta(days=10)).strftime("%Y-%m-%d"),
+                                              auto_adjust=False),
+              "period=1mo adj": dict(period="1mo", auto_adjust=True),
+              "period=3mo adj": dict(period="3mo", auto_adjust=True),
+          }
+          for name, kw in arten.items():
+              roh = yf.download(T, interval="1d", group_by="ticker", progress=False, threads=True, **kw)
+              print(f"\n== {name}")
+              for t in T:
+                  try:
+                      df = roh[t]
+                  except Exception as e:
+                      print(" ", t, "fehlt:", e)
+                      continue
+                  spalten = [s for s in ("Open", "High", "Low", "Close", "Adj Close") if s in df]
+                  print(" ", t, "Zeilen", len(df))
+                  print(df[spalten].tail(3).round(2).to_string())
+          EOF
