@@ -7,23 +7,23 @@ tags:
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # ATR-Ausbruch ↑
 
-**Status:** ✅ aktiv (Ø -0,07 R über die letzten 60 Trades)
+**Status:** ✅ aktiv (Ø -0,08 R über die letzten 60 Trades)
 
 **Regel:** Schluss erstmals mehr als 2 ATR über der EMA 20 (Keltner-Kanal – Bewegung größer als das normale Schwanken), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR
 
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
-- Letzte 60 Trades: Ø -0,07 R · Treffer 52 % · ± Zufall 0,21 R
-- Ganze Geschichte: 458 Trades · Ø +0,11 R · Treffer 56 %
+- Letzte 60 Trades: Ø -0,08 R · Treffer 50 % · ± Zufall 0,21 R
+- Ganze Geschichte: 457 Trades · Ø +0,12 R · Treffer 55 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
 - Ziel: 136× (30 %), Ø +0,97 R
-- Zeitstopp: 114× (25 %), Ø +0,06 R
+- Zeitstopp: 117× (26 %), Ø +0,05 R
 - Stop: 87× (19 %), Ø -0,98 R
-- vor Quartalszahlen: 79× (17 %), Ø -0,02 R
-- Ziel (Kurslücke): 22× (5 %), Ø +1,10 R
+- vor Quartalszahlen: 73× (16 %), Ø -0,04 R
+- Ziel (Kurslücke): 24× (5 %), Ø +1,14 R
 - Stop (Kurslücke): 20× (4 %), Ø -1,12 R
 
 ### Rangliste der Aktien (ab 5 Trades, nach Ø R)

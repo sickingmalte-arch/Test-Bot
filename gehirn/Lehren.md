@@ -10,13 +10,13 @@ Hier sammelt der Bot, was er aus seinen Fehlern und Erfolgen zieht. **Automatisc
 
 Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 0,1 R je Trade verliert, und nimmt sie wieder, sobald der Schnitt im Plus ist. Ab 50 Trades muss sie über ihre ganze Geschichte im Plus sein.
 
-- [[Strategien/Ausbruch Long|Ausbruch ↑]]: ✅ aktiv (Ø -0,09 R über die letzten 60 Trades)
+- [[Strategien/Ausbruch Long|Ausbruch ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,10 R)
 - [[Strategien/Abbruch Short|Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: ✅ aktiv (Ø -0,05 R über die letzten 60 Trades)
 - [[Strategien/RSI-2-Übertreibung Short|RSI-2-Übertreibung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: ✅ aktiv (Ø +0,13 R über die letzten 60 Trades)
+- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: ✅ aktiv (Ø +0,12 R über die letzten 60 Trades)
 - [[Strategien/Rückfall Short|Rückfall ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,12 R)
+- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,14 R)
 - [[Strategien/MACD-Wende Short|MACD-Wende ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,11 R)
 - [[Strategien/Erholung Short|Erholung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
@@ -24,24 +24,25 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 - [[Strategien/Squeeze-Abbruch Short|Squeeze-Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: ✅ aktiv (Ø -0,09 R über die letzten 60 Trades)
 - [[Strategien/EMA-Kreuz Short|EMA-Kreuz ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: ✅ aktiv (Ø -0,07 R über die letzten 60 Trades)
+- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: ✅ aktiv (Ø -0,08 R über die letzten 60 Trades)
 - [[Strategien/ATR-Abbruch Short|ATR-Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: ✅ aktiv (Ø -0,08 R über die letzten 60 Trades)
 
 ### Änderungen der letzten 30 Tage
 
-- Fr 04.12.: [[Strategien/Rücksetzer Long|Rücksetzer ↑]] ⏸ pausiert/aus
+- Fr 20.11.: [[Strategien/Ausbruch Long|Ausbruch ↑]] ⏸ pausiert/aus
+- Fr 20.11.: [[Strategien/Rücksetzer Long|Rücksetzer ↑]] ⏸ pausiert/aus
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3100 Trades · Ø +0,11 R · Treffer 57 %
-- Ziel: 1005× (32 %), Ø +0,91 R
-- Zeitstopp: 730× (24 %), Ø +0,03 R
-- Stop: 609× (20 %), Ø -0,99 R
-- vor Quartalszahlen: 511× (16 %), Ø -0,03 R
-- Ziel (Kurslücke): 135× (4 %), Ø +1,09 R
-- Stop (Kurslücke): 110× (4 %), Ø -1,13 R
-- Long: 3100 Trades · Ø +0,11 R · Treffer 57 %
+- Insgesamt: 3103 Trades · Ø +0,11 R · Treffer 56 %
+- Ziel: 1008× (32 %), Ø +0,91 R
+- Zeitstopp: 739× (24 %), Ø +0,02 R
+- Stop: 616× (20 %), Ø -0,99 R
+- vor Quartalszahlen: 486× (16 %), Ø -0,04 R
+- Ziel (Kurslücke): 143× (5 %), Ø +1,10 R
+- Stop (Kurslücke): 111× (4 %), Ø -1,13 R
+- Long: 3103 Trades · Ø +0,11 R · Treffer 56 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -56,8 +57,8 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ### Trefferquote je Aktie (Ziel: über 50 %)
 
-- 19 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
-- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 44 % (132 Trades, Ø -0,06 R), [[Aktien/CRWV|CRWV]] 45 % (29 Trades, Ø -0,23 R), [[Aktien/SOFI|SOFI]] 48 % (117 Trades, Ø -0,04 R), [[Aktien/MELI|MELI]] 48 % (127 Trades, Ø -0,06 R), [[Aktien/LLY|LLY]] 50 % (144 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
+- 18 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
+- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 44 % (132 Trades, Ø -0,06 R), [[Aktien/CRWV|CRWV]] 45 % (29 Trades, Ø -0,23 R), [[Aktien/SOFI|SOFI]] 48 % (117 Trades, Ø -0,04 R), [[Aktien/MELI|MELI]] 48 % (127 Trades, Ø -0,06 R), [[Aktien/HIMS|HIMS]] 49 % (140 Trades, Ø +0,06 R), [[Aktien/LLY|LLY]] 50 % (144 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
 
 ## 📐 Selbstkontrolle: Ziel-Chance nach Black-Scholes
 
@@ -65,13 +66,13 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
-| unter 30 % | 591 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1153 | 35 % | 41 % | 56 % | +0,09 R |
-| 40–50 % | 884 | 45 % | 48 % | 56 % | +0,11 R |
-| ab 50 % | 472 | 55 % | 51 % | 57 % | +0,14 R |
+| unter 30 % | 589 | 26 % | 42 % | 59 % | +0,12 R |
+| 30–40 % | 1153 | 35 % | 41 % | 55 % | +0,09 R |
+| 40–50 % | 888 | 44 % | 48 % | 56 % | +0,11 R |
+| ab 50 % | 473 | 55 % | 51 % | 58 % | +0,14 R |
 
-- Zusammen: 3100 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
-- Trades im Plus je Gruppe: 56 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
+- Zusammen: 3103 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Trades im Plus je Gruppe: 55 bis 59 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
 
@@ -79,9 +80,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1005 | 56 % | +0,10 R |
-| bärisches Kerzenmuster am Signaltag | 543 | 58 % | +0,12 R |
-| kein Kerzenmuster | 1552 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1007 | 55 % | +0,09 R |
+| bärisches Kerzenmuster am Signaltag | 541 | 58 % | +0,13 R |
+| kein Kerzenmuster | 1555 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
