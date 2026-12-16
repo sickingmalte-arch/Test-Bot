@@ -7,22 +7,22 @@ tags:
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # MACD-Wende ↑
 
-**Status:** ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,14 R)
+**Status:** ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,12 R)
 
 **Regel:** MACD kreuzt heute seine Signallinie nach oben, über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR
 
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
-- Letzte 60 Trades: Ø -0,14 R · Treffer 43 % · ± Zufall 0,20 R
+- Letzte 60 Trades: Ø -0,12 R · Treffer 45 % · ± Zufall 0,20 R
 - Ganze Geschichte: 390 Trades · Ø +0,09 R · Treffer 54 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
-- Ziel: 112× (29 %), Ø +0,97 R
+- Ziel: 111× (28 %), Ø +0,97 R
 - Zeitstopp: 102× (26 %), Ø +0,03 R
-- Stop: 76× (19 %), Ø -0,98 R
-- vor Quartalszahlen: 73× (19 %), Ø -0,02 R
+- Stop: 75× (19 %), Ø -0,98 R
+- vor Quartalszahlen: 75× (19 %), Ø -0,03 R
 - Ziel (Kurslücke): 14× (4 %), Ø +1,05 R
 - Stop (Kurslücke): 13× (3 %), Ø -1,09 R
 

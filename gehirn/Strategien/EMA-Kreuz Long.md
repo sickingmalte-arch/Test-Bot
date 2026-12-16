@@ -21,8 +21,8 @@ tags:
 
 - Zeitstopp: 93× (30 %), Ø +0,02 R
 - Ziel: 76× (24 %), Ø +0,97 R
-- Stop: 62× (20 %), Ø -1,01 R
-- vor Quartalszahlen: 59× (19 %), Ø +0,05 R
+- Stop: 61× (20 %), Ø -1,01 R
+- vor Quartalszahlen: 60× (19 %), Ø +0,06 R
 - Ziel (Kurslücke): 11× (4 %), Ø +1,08 R
 - Stop (Kurslücke): 10× (3 %), Ø -1,24 R
 
@@ -39,7 +39,8 @@ tags:
 
 ### Lernverlauf (letzte 12 Monate)
 
-- Mi 15.07. 2026: ✅ wieder aktiv
+- Do 12.02. 2026: ⏸ pausiert/aus
+- Di 26.05. 2026: ✅ wieder aktiv
 
 ## Trades im Übungsdepot (Papier-Depot)
 

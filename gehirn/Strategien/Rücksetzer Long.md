@@ -13,24 +13,24 @@ tags:
 
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
-- Letzte 60 Trades: Ø -0,11 R · Treffer 42 % · ± Zufall 0,21 R
-- Ganze Geschichte: 560 Trades · Ø +0,04 R · Treffer 52 %
+- Letzte 60 Trades: Ø -0,11 R · Treffer 43 % · ± Zufall 0,21 R
+- Ganze Geschichte: 559 Trades · Ø +0,04 R · Treffer 52 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
 - Ziel: 152× (27 %), Ø +0,96 R
-- Zeitstopp: 145× (26 %), Ø -0,05 R
-- Stop: 110× (20 %), Ø -0,98 R
-- vor Quartalszahlen: 109× (19 %), Ø -0,07 R
+- Zeitstopp: 143× (26 %), Ø -0,04 R
+- vor Quartalszahlen: 112× (20 %), Ø -0,06 R
+- Stop: 109× (19 %), Ø -0,98 R
 - Stop (Kurslücke): 23× (4 %), Ø -1,11 R
-- Ziel (Kurslücke): 21× (4 %), Ø +1,18 R
+- Ziel (Kurslücke): 20× (4 %), Ø +1,12 R
 
 ### Rangliste der Aktien (ab 5 Trades, nach Ø R)
 
 1. [[Aktien/NBIS|NBIS]]: 12 Trades · Ø +0,28 R · Treffer 58 %
 2. [[Aktien/SOFI|SOFI]]: 21 Trades · Ø +0,22 R · Treffer 62 %
-3. [[Aktien/XOM|XOM]]: 28 Trades · Ø +0,17 R · Treffer 61 %
+3. [[Aktien/HIMS|HIMS]]: 22 Trades · Ø +0,18 R · Treffer 64 %
 …
 22. [[Aktien/NVDA|NVDA]]: 28 Trades · Ø -0,13 R · Treffer 43 %
 23. [[Aktien/INTU|INTU]]: 24 Trades · Ø -0,16 R · Treffer 42 %
@@ -40,8 +40,8 @@ tags:
 ### Lernverlauf (letzte 12 Monate)
 
 - Do 05.02. 2026: ⏸ pausiert/aus
-- Mo 10.08. 2026: ✅ wieder aktiv
-- Fr 20.11. 2026: ⏸ pausiert/aus
+- Fr 07.08. 2026: ✅ wieder aktiv
+- Fr 04.12. 2026: ⏸ pausiert/aus
 
 ## Trades im Übungsdepot (Papier-Depot)
 
