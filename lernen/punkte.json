@@ -1,5 +1,5 @@
 {
- "stand": "16.12.2026 11:21 Uhr",
+ "stand": "16.12.2026 16:27 Uhr",
  "tag": "2026-12-15",
  "monat": "2026-12",
  "anteil": 0.3,
@@ -3374,7 +3374,7 @@
    },
    "HCA": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.4562,
+    "punkte": 0.4553,
     "rang": 9,
     "beste": false,
     "watchlist": false
@@ -4069,7 +4069,7 @@
    },
    "BBY": {
     "strategie": "rsi2_long",
-    "punkte": 0.3794,
+    "punkte": 0.3805,
     "rang": 2,
     "beste": false,
     "watchlist": false
@@ -4215,7 +4215,7 @@
     "watchlist": true
    },
    "CCI": {
-    "strategie": "ruecksetzer_long",
+    "strategie": "trendlinie_long",
     "punkte": 0.3836,
     "rang": 2,
     "beste": false,
@@ -4225,13 +4225,6 @@
     "strategie": "ruecksetzer_long",
     "punkte": 0.4539,
     "rang": 8,
-    "beste": false,
-    "watchlist": false
-   },
-   "DPZ": {
-    "strategie": "ruecksetzer_long",
-    "punkte": 0.4666,
-    "rang": 11,
     "beste": false,
     "watchlist": false
    },
@@ -4349,7 +4342,7 @@
    },
    "GILD": {
     "strategie": "rsi2_long",
-    "punkte": 0.3982,
+    "punkte": 0.4005,
     "rang": 3,
     "beste": false,
     "watchlist": false
@@ -4461,7 +4454,7 @@
    },
    "LDOS": {
     "strategie": "rsi2_long",
-    "punkte": 0.4145,
+    "punkte": 0.4127,
     "rang": 4,
     "beste": false,
     "watchlist": false
@@ -4496,7 +4489,7 @@
    },
    "MLM": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.348,
+    "punkte": 0.3472,
     "rang": 1,
     "beste": false,
     "watchlist": false
@@ -4554,6 +4547,13 @@
     "strategie": "ruecksetzer_long",
     "punkte": 0.4103,
     "rang": 3,
+    "beste": false,
+    "watchlist": false
+   },
+   "MSI": {
+    "strategie": "ruecksetzer_long",
+    "punkte": 0.439,
+    "rang": 6,
     "beste": false,
     "watchlist": false
    },
@@ -4650,7 +4650,7 @@
    },
    "PSA": {
     "strategie": "rsi2_long",
-    "punkte": 0.3666,
+    "punkte": 0.3636,
     "rang": 2,
     "beste": false,
     "watchlist": false
@@ -4825,7 +4825,7 @@
    },
    "VRSK": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.4163,
+    "punkte": 0.4128,
     "rang": 4,
     "beste": false,
     "watchlist": false
