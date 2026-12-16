@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Mi 16.12.2026 06:05 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Mi 16.12.2026 13:34 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 14.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0743 $
+## 📈 SWING-SCANNER · Daten bis 14.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0704 $
 
 1× 🟢 KAUFEN · 1× ⏸ WARTEN · 22× BEOBACHTEN  
 ⚠️ Die Kurse vom Di 15.12. fehlen noch: Yahoo hat diesen US-Handelstag noch nicht geliefert (oder die Börse war an dem Tag geschlossen). Die Signale unten beruhen deshalb auf älteren Kursen, und der Kauftag im Handelsplan ist schon vorbei – nicht danach handeln. Der nächste Lauf holt den Tag nach, auch im Übungsdepot.  
@@ -38,10 +38,10 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 
 🟢 1. AAPL · Gegenbewegung ↑: Am Di 15.12. ab 15:30 Uhr (US-Börsenstart) 5 Stück kaufen, Limit 311,93 € (höchster Kaufkurs). Sofort Stop 291,12 € setzen, Ziel 322,33 €. Greift der Stop, verlierst du ca. 87 € (bei Einstieg zum Limit bis 104 €, bei Kurslücken mehr). Spätestens Mi 13.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three Black Crows (bärisch) – gedachte Trades mit so einem Muster bisher 58 % im Plus. Boden 301,42 € (2,3 % unter dem Kurs, 1,0 ATR, 2-mal gedreht, über der 200-Tage-Linie; Stop darunter). Unterstützung darunter: 307,83 € (−0,2 %: viel Handel) · 301,87 € (−2,3 %: großes Wendetief 2×) · 296,74 € (−4,1 %: altes Hoch, Wendetief). Widerstand darüber: 333,34 € (+8,1 %, 3,6 ATR). Fallende Trendlinie seit 13.11.: heute bei 331,83 €, Kurs darunter (nur Info).  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+AAPL: OpenAI's Skydive kicks off a new era of self-driving computers (Yahoo Finance, 16.12. 12:00)  
 AAPL: OpenAI impresses with release of "SkyDive", AI build-out spending not over for Oracle (Yahoo Finance Video, 15.12. 23:12)  
-AAPL: Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive (Yahoo Finance Video, 15.12. 22:33)  
-COST: Agentic shopping gets another early victory at Costco (Yahoo Finance, 15.12. 12:00)  
-COST: Costco reveals what drives nearly 78% of its sales (TheStreet, 16.12. 02:03)  
+COST: Prediction: These Dividend Stocks May Be the Gift That Keeps on Giving in 2027 (Motley Fool, 16.12. 11:30)  
+COST: Opinion: Walmart, Costco and Starbucks Multiples Are “Frankly Indefensible,” per Ed Elson. Who Falls First? (TIKR, 16.12. 11:11)  
 Gegenbewegung ↑: RSI(14) unter 32 oder am unteren Bollinger-Band, über der 200-Tage-Linie, EMA 20 mindestens 1,2 ATR über dem Kurs. Stop −2,5 ATR, Ziel +2 ATR  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
