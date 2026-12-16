@@ -419,14 +419,18 @@ def tabelle_fuer(roh, ticker):
     return df if not df.empty else None
 
 def lade_kurse(ticker_liste, sammler):
-    """Lädt 5 Jahre Tageskerzen aller Ticker in einem Rutsch; leere Ticker werden einmal nachgeladen."""
+    """Lädt 5 Jahre Tageskerzen aller Ticker in einem Rutsch; leere Ticker werden einmal nachgeladen.
+    Mit Startdatum statt period="5y": yfinance fragt Yahoo dann nach einem festen Zeitraum statt nach „range=5y“.
+    Am 16.12.2026 fehlte bei „range=5y“ die Kerze vom 15.12. noch um 13:33 Uhr, während der Lern-Lauf (Abfrage mit
+    Startdatum) sie schon um 11:13 Uhr hatte. Sonst liefern beide Arten dieselben Kerzen."""
+    start = f"{pd.Timestamp.now(tz=NY).tz_localize(None).normalize() - pd.DateOffset(years=5):%Y-%m-%d}"
     daten, fehlend = {}, list(ticker_liste)
     for versuch in range(2):
         if not fehlend:
             break
         if versuch:
             time.sleep(3)
-        roh = yf.download(fehlend, period="5y", interval="1d", auto_adjust=True,
+        roh = yf.download(fehlend, start=start, interval="1d", auto_adjust=True,
                           group_by="ticker", progress=False, threads=True)
         rest = []
         for ticker in fehlend:
