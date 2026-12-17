@@ -1,6 +1,6 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 16.12.2026 16:27 Uhr · Kurse bis 15.12.2026 · 523 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 17.12.2026 04:24 Uhr · Kurse bis 16.12.2026 · 523 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
@@ -8,7 +8,7 @@ Stand: 16.12.2026 16:27 Uhr · Kurse bis 15.12.2026 · 523 Aktien (S&P 500, Nasd
 
 - ✅ Alle Kurse, Termine und Bilanzen sind da.
 
-## 📋 Kauf-Signale vom 15.12.2026 mit Punktzahl
+## 📋 Kauf-Signale vom 16.12.2026 mit Punktzahl
 
 Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = besser als so viel Prozent der Signale der 12 Monate davor. ✅ = unter den besten 30 % (Kauf-Schwelle diesen Monat: 57 %).
 
@@ -16,43 +16,44 @@ Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = 
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| AAPL | RSI-2-Rücksetzer | 42 % | 4 | – |
-| COST | RSI-2-Rücksetzer | 41 % | 3 | – |
-| LLY | RSI-2-Rücksetzer | 37 % | 2 | – |
+| AMD | Trendlinien-Ausbruch | 45 % | 7 | – |
+| COST | RSI-2-Rücksetzer | 43 % | 5 | – |
+| AAPL | RSI-2-Rücksetzer | 36 % | 2 | – |
+| LLY | RSI-2-Rücksetzer | 36 % | 2 | – |
 
-**Ganzer Markt – die 15 besten von 138 Signalen** (nur zum Lernen und Vergleichen):
+**Ganzer Markt – die 15 besten von 106 Signalen** (nur zum Lernen und Vergleichen):
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| MPC | RSI-2-Rücksetzer | 48 % | 14 | – |
-| DUK | RSI-2-Rücksetzer | 48 % | 14 | – |
-| OKTA | Rücksetzer | 47 % | 14 | – |
-| BRK-B | RSI-2-Rücksetzer | 47 % | 14 | – |
-| PG | RSI-2-Rücksetzer | 47 % | 12 | – |
-| TGT | RSI-2-Rücksetzer | 47 % | 12 | – |
-| UAL | Rücksetzer | 47 % | 11 | – |
-| WEC | RSI-2-Rücksetzer | 46 % | 11 | – |
-| BR | Rücksetzer | 46 % | 9 | – |
-| SOLV | Rücksetzer | 46 % | 9 | – |
-| VLO | RSI-2-Rücksetzer | 45 % | 9 | – |
-| DG | Rücksetzer | 45 % | 8 | – |
-| MRNA | RSI-2-Rücksetzer | 45 % | 7 | – |
-| PGR | RSI-2-Rücksetzer | 45 % | 7 | – |
-| CMCSA | Rücksetzer | 45 % | 7 | – |
+| DUK | RSI-2-Rücksetzer | 52 % | 40 | – |
+| WEC | RSI-2-Rücksetzer | 51 % | 33 | – |
+| PG | Rücksetzer | 48 % | 16 | – |
+| KIM | RSI-2-Rücksetzer | 47 % | 11 | – |
+| ED | RSI-2-Rücksetzer | 47 % | 11 | – |
+| MAA | Rücksetzer | 45 % | 7 | – |
+| AMD | Trendlinien-Ausbruch | 45 % | 7 | – |
+| UDR | MACD-Wende | 44 % | 7 | – |
+| CMCSA | RSI-2-Rücksetzer | 43 % | 5 | – |
+| COST | RSI-2-Rücksetzer | 43 % | 5 | – |
+| MDLZ | Gegenbewegung | 43 % | 5 | – |
+| CLX | RSI-2-Rücksetzer | 42 % | 4 | – |
+| AWK | RSI-2-Rücksetzer | 42 % | 4 | – |
+| CL | RSI-2-Rücksetzer | 42 % | 4 | – |
+| DG | Rücksetzer | 42 % | 4 | – |
 
 ## 🧠 Was das Modell gelernt hat
 
 Modell für 2026-12: trainiert am Monatsanfang mit **482.625 abgeschlossenen gedachten Trades** (alle Kauf-Signale aller Aktien seit 2008, Ergebnis bekannt bis 2026-11-30).
 
-**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23613 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
+**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23734 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
 
 | Punktzahl | Trefferquote | Ø Ergebnis |
 |---|---:|---:|
 | bestes Fünftel | 52 % | -0,01 R |
 | 2. Fünftel | 51 % | -0,02 R |
-| Mitte | 51 % | -0,00 R |
+| Mitte | 51 % | -0,01 R |
 | 4. Fünftel | 52 % | +0,02 R |
-| schlechtestes Fünftel | 49 % | -0,03 R |
+| schlechtestes Fünftel | 48 % | -0,04 R |
 
 Trennschärfe (AUC): 0,51 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Börsenkurse brauchbar.
 
@@ -75,15 +76,15 @@ Trennschärfe (AUC): 0,51 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Bö
 
 ## 🔎 Häufigste Fehler
 
-Alle gedachten Trades der letzten 12 Monate: 24646 Signale, davon verloren 49 %. Von den 7172 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
+Alle gedachten Trades der letzten 12 Monate: 24767 Signale, davon verloren 49 %. Von den 7177 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
 
 | Warum verloren? | bei allen Signalen | bei ✅ |
 |---|---:|---:|
 | Branche schwach | 14 % | 16 % |
 | Zeitstopp ohne Schwung | 13 % | 14 % |
 | Quartalszahlen | 10 % | 6 % ↓ |
-| Normales Auf und Ab (kein besonderer Grund) | 9 % | 11 % |
 | Absturz des Gesamtmarkts | 9 % | 8 % |
+| Normales Auf und Ab (kein besonderer Grund) | 9 % | 11 % |
 | Stop zu eng (Kurs war danach schnell wieder über dem Einstieg) | 4 % | 5 % ↑ |
 | Signal zu spät (Aktie war schon weit gelaufen) | 4 % | 2 % ↓ |
 | Kurslücke unter den Stop (über Nacht) | 3 % | 4 % ↑ |
