@@ -4,7 +4,7 @@ typ: "start"
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # 🧠 Gehirn des Swing-Bots
 
-Stand: Kurse bis Mi 16.12.2026 (vorläufig) · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: Kurse bis Mi 16.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 ```mermaid
 flowchart TB
@@ -28,9 +28,9 @@ flowchart TB
     s2 ~~~ s7
     s3 ~~~ s8
   end
-  tb["📓 Tagebuch<br/>3.100 gedachte Trades"]
-  sig["🎯 Signale heute<br/>0 kaufen · 3 warten"]
-  depot["📒 Übungsdepot<br/>9.821 € (-1,8 %)<br/>0 offen"]
+  tb["📓 Tagebuch<br/>3.103 gedachte Trades"]
+  sig["🎯 Signale heute<br/>0 kaufen · 4 warten"]
+  depot["📒 Übungsdepot<br/>9.822 € (-1,8 %)<br/>0 offen"]
   lehren["🎓 Lehren<br/>13 abgeschlossene Trades"]
   kurse --> KERN
   termine -->|Sperre| KERN
@@ -70,9 +70,9 @@ flowchart TB
 
 ## Übungsdepot
 
-- 9.821,22 € (-1,8 % seit 2026-10-20) · 0 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
+- 9.821,75 € (-1,8 % seit 2026-10-20) · 0 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
 - Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
-- Rückblick 12 Monate: +0,5 % (alle Aktien kaufen und halten: -7,6 %)
+- Rückblick 12 Monate: +0,6 % (alle Aktien kaufen und halten: -7,0 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 

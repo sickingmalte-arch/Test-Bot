@@ -10,7 +10,7 @@ Branche: Basiskonsum (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=COST)
 
-**Stand Mi 16.12. 2026:** ⏸ WARTEN – Gegenbewegung ↑ – Marktfilter (kein Long im Abwärtsmarkt)
+**Stand Mi 16.12. 2026:** ⏸ WARTEN – RSI-2-Rücksetzer ↑ – Marktfilter (kein Long im Abwärtsmarkt)
 **Nächste Quartalszahlen:** Do 04.03.
 
 ## Übungsdepot
