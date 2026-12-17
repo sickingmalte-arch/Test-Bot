@@ -1,48 +1,54 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Do 17.12.2026 16:51 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Do 17.12.2026 18:15 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 17.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0708 $
+## 📈 SWING-SCANNER · Daten bis 17.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0718 $
 
-3× ⏸ WARTEN · 21× BEOBACHTEN  
+1× 🟢 KAUFEN · 4× ⏸ WARTEN · 19× BEOBACHTEN  
 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mi 16.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).  
 Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche und zusammen höchstens 5 % = 500 € Risiko – bei mehr Signalen die oberen nehmen.  
 ⏳ Die heutige Tageskerze ist noch nicht fertig (Börse noch offen bzw. Krypto-Tag läuft). Signale sind vorläufig – vor allem Ausbruch/Abbruch (Volumen) und MACD-Wende sind erst nach Börsenschluss sicher. Mit --nur-schluss nur fertige Tage bewerten.  
 
 | Ticker | Signal | Strategie | Kurs | Limit | Stop | Ziel | CRV | Stück | Einsatz | Risiko | Zahlen | News |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 305,15 | – | – | – | – | – | – | – | Do 28.01. |  |
-| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 241,32 | – | – | – | – | – | – | – | Do 04.02. |  |
-| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 1.232,74 | – | – | – | – | – | – | – | Mi 03.02. |  |
-| [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 67,10 | – | – | – | – | – | – | – | Di 02.03. |  |
-| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 12,02 | – | – | – | – | – | – | – | Mo 01.03. |  |
-| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 71,86 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | BEOBACHTEN |  | 256,09 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [CRWV](https://www.tradingview.com/chart/?symbol=CRWV) | BEOBACHTEN |  | 48,46 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [NBIS](https://www.tradingview.com/chart/?symbol=NBIS) | BEOBACHTEN |  | 96,13 | – | – | – | – | – | – | – | Do 11.02. |  |
-| [MELI](https://www.tradingview.com/chart/?symbol=MELI) | BEOBACHTEN |  | 1.338,29 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [IREN](https://www.tradingview.com/chart/?symbol=IREN) | BEOBACHTEN |  | 12,84 | – | – | – | – | – | – | – | Do 04.02. |  |
-| [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | BEOBACHTEN |  | 55,43 | – | – | – | – | – | – | – | Do 21.01. |  |
-| [ASTS](https://www.tradingview.com/chart/?symbol=ASTS) | BEOBACHTEN |  | 24,01 | – | – | – | – | – | – | – | Mo 01.03. |  |
+| [META](https://www.tradingview.com/chart/?symbol=META) | 🟢 KAUFEN | ATR-Ausbruch ↑ (vorläufig) | 659,38 | 671,78 | 584,98 | 733,78 | 1,0 | 1 | 659 | 74 | Mi 27.01. |  |
+| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 241,50 | – | – | – | – | – | – | – | Do 04.02. |  |
+| [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | ⏸ WARTEN | Trendlinien-Ausbruch ↑ pausiert | 178,61 | – | – | – | – | – | – | – | Mo 01.02. |  |
+| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 1.232,87 | – | – | – | – | – | – | – | Mi 03.02. |  |
+| [COST](https://www.tradingview.com/chart/?symbol=COST) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 945,59 | – | – | – | – | – | – | – | Do 04.03. |  |
+| [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 67,24 | – | – | – | – | – | – | – | Di 02.03. |  |
+| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 11,98 | – | – | – | – | – | – | – | Mo 01.03. |  |
+| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 72,46 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | BEOBACHTEN |  | 257,35 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [CRWV](https://www.tradingview.com/chart/?symbol=CRWV) | BEOBACHTEN |  | 47,90 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [NBIS](https://www.tradingview.com/chart/?symbol=NBIS) | BEOBACHTEN |  | 95,35 | – | – | – | – | – | – | – | Do 11.02. |  |
+| [MELI](https://www.tradingview.com/chart/?symbol=MELI) | BEOBACHTEN |  | 1.354,85 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [IREN](https://www.tradingview.com/chart/?symbol=IREN) | BEOBACHTEN |  | 12,68 | – | – | – | – | – | – | – | Do 04.02. |  |
+| [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | BEOBACHTEN |  | 55,71 | – | – | – | – | – | – | – | Do 21.01. |  |
+| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | BEOBACHTEN |  | 307,09 | – | – | – | – | – | – | – | Do 28.01. |  |
+| [ASTS](https://www.tradingview.com/chart/?symbol=ASTS) | BEOBACHTEN |  | 23,92 | – | – | – | – | – | – | – | Mo 01.03. |  |
 | [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | BEOBACHTEN |  | 11,76 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [NVDA](https://www.tradingview.com/chart/?symbol=NVDA) | BEOBACHTEN |  | 125,38 | – | – | – | – | – | – | – | Mi 24.02. |  |
-| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | BEOBACHTEN |  | 409,64 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [META](https://www.tradingview.com/chart/?symbol=META) | BEOBACHTEN |  | 653,66 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | BEOBACHTEN |  | 259,08 | – | – | – | – | – | – | – | Mi 03.02. |  |
-| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | BEOBACHTEN |  | 352,07 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [AMD](https://www.tradingview.com/chart/?symbol=AMD) | BEOBACHTEN |  | 456,55 | – | – | – | – | – | – | – | Di 02.02. |  |
-| [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | BEOBACHTEN |  | 177,09 | – | – | – | – | – | – | – | Mo 01.02. |  |
-| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | BEOBACHTEN |  | 278,94 | – | – | – | – | – | – | – | Do 14.01. |  |
-| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 139,85 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 949,16 | – | – | – | – | – | – | – | Do 04.03. |  |
+| [NVDA](https://www.tradingview.com/chart/?symbol=NVDA) | BEOBACHTEN |  | 126,65 | – | – | – | – | – | – | – | Mi 24.02. |  |
+| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | BEOBACHTEN |  | 410,93 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | BEOBACHTEN |  | 259,47 | – | – | – | – | – | – | – | Mi 03.02. |  |
+| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | BEOBACHTEN |  | 351,04 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [AMD](https://www.tradingview.com/chart/?symbol=AMD) | BEOBACHTEN |  | 460,94 | – | – | – | – | – | – | – | Di 02.02. |  |
+| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | BEOBACHTEN |  | 279,54 | – | – | – | – | – | – | – | Do 14.01. |  |
+| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 139,96 | – | – | – | – | – | – | – | Fr 29.01. |  |
 
+🟢 1. META · ATR-Ausbruch ↑ (vorläufig): Am Fr 18.12. ab 15:30 Uhr (US-Börsenstart) 1 Stück kaufen, Limit 671,78 € (höchster Kaufkurs). Sofort Stop 584,98 € setzen, Ziel 733,78 €. Greift der Stop, verlierst du ca. 74 € (bei Einstieg zum Limit bis 87 €, bei Kurslücken mehr). Spätestens Di 19.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 45 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Musterziel 771,63 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 733,78 €). Boden 520,85 € (26,6 % unter dem Kurs, 5,6 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 653,10 € (−1,0 %: runde Zahl 700 $) · 641,44 € (−3,0 %: Kurslücke, altes Hoch) · 617,25 € (−6,8 %: viel Handel). Widerstand darüber: 719,05 € (+9,0 %, 2,4 ATR). Fallende Trendlinie seit 13.10.: heute bei 468,23 €, Kurs darüber (gebrochen) (nur Info).  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
-AAPL: Apple stock could be in serious trouble in 2027 as these risks loom (Yahoo Finance, 17.12. 12:57)  
-AAPL: Micron stock gains after unveiling $25 billion investment in New York manufacturing (Yahoo Finance, 17.12. 16:19)  
+META: Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman (Yahoo Finance Video, 17.12. 12:00)  
+META: OpenAI Is using AI to build its own Nvidia rival (Yahoo Finance Video, 17.12. 17:47)  
 AMZN: Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes (Yahoo Finance, 15.12. 23:17)  
-AMZN: Oracle Promises Free Cash Flow of “$30 Billion Plus” in Fiscal 2029. Can It Get There? (TIKR, 17.12. 16:30)  
+AMZN: Amazon Is Building Its Own AI Models. Is It Too Late for the Tech Giant to Catch Up? (Motley Fool, 17.12. 17:55)  
+PLTR: Founder-Led Giants Leading the Next Wave of Market Innovation (Zacks, 17.12. 15:56)  
+PLTR: Michael Burry Calls Palantir ‘a Bubble Stock With a Cult Following’ and Is Betting Against It. Shares Have Climbed 44% in Six Months (24/7 Wall St., 17.12. 15:47)  
+LLY: Pfizer Down 9% After Issuing Dull 2027 Outlook: How to Play the Stock (Zacks, 17.12. 16:10)  
 LLY: Your Dividend Fund Isn’t the Hiding Place You Think: Two of Its Top Four Stocks Are in Bear Markets (24/7 Wall St., 17.12. 13:44)  
-LLY: LLY Secures EU Approval for Foundayo in Obesity and Type 2 Diabetes (Zacks, 17.12. 12:08)  
+COST: Costco has a quiet plan that helps members (TheStreet, 17.12. 17:17)  
+COST: Costco added nearly 80M trips over the past year (Grocery Dive, 17.12. 16:44)  
+ATR-Ausbruch ↑: Schluss erstmals mehr als 2 ATR über der EMA 20 (Keltner-Kanal – Bewegung größer als das normale Schwanken), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
 📰 Schlagzeilen: Spricht eine erkannte Meldung der letzten Tage gegen ein Signal (⚠️, z. B. Herabstufung, Kapitalerhöhung, Ermittlungen, Übernahme), wartet der Bot (⏸ WARTEN – Nachricht) und kauft auch im Papier-Depot nicht. Die Wortsuche versteht keinen Zusammenhang – vor dem Kauf selbst lesen. Rückwirkend lässt sich diese Regel nicht testen; im Rückblick gilt sie nur für den letzten Tag.  
