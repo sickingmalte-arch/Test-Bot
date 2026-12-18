@@ -225,7 +225,7 @@ Der Indikator kennt nur den einen Chart: Lernregel über die ganze Watchlist, Qu
 - Die 8 Gegenstücke für fallende Kurse (Short) sind ausgeschaltet: Im Test mit echten Kursen von 2010 bis 2026 hat jede von ihnen zusammengerechnet Geld verloren. Nur im langen Abwärtsjahr 2022 lagen die meisten knapp im Plus; bei kurzen Rücksetzern (z. B. 2011, 2016, 2020, 2023 und 2026) brachten sie deutliche Verluste – und vorher weiß niemand, welche Art Abwärtsphase kommt. Wer sie trotzdem will: `--mit-short`.
 - Stop und Ziel: Trend-Strategien Stop 3 ATR und Ziel 3 ATR vom Schlusskurs, Gegenbewegungen (RSI-2, Gegenbewegung) Stop 2,5 ATR und Ziel 2 ATR. Das Ziel liegt absichtlich nicht weiter weg als der Stop: So trifft der Bot öfter (gut 55 % statt gut 45 %), gewinnt je Treffer aber weniger (siehe Test unten).
 - Watchlist (`TICKER_LISTE` im Skript): SE, HIMS, NOW, INTU, CRWV, NBIS, MELI, IREN, NFLX, AAPL, ASTS, SOFI sowie NVDA, MSFT, AMZN, META, GOOGL, TSLA, AMD, PLTR, JPM, LLY, XOM, COST – keine Empfehlung, nur liquide Werte aus mehreren Branchen. Eigene Liste mit `--ticker`.
-- Marktfilter: Der Bot kauft nur, wenn der Nasdaq-100 (QQQ) am Vortag über seiner 200-Tage-Linie schloss; darunter wartet er (mit `--mit-short` zählen dann nur Short-Signale) – die meisten Aktien laufen mit dem Gesamtmarkt. Der Rückblick zeigt zum Vergleich, wie es mit deinen Kursen ohne Marktfilter gelaufen wäre (`--ohne-marktfilter` schaltet ihn ab).
+- Marktfilter: Der Bot kauft nur, wenn der Nasdaq-100 (QQQ) am Vortag über seiner 200-Tage-Linie schloss; darunter wartet er (mit `--mit-short` zählen dann nur Short-Signale) – die meisten Aktien laufen mit dem Gesamtmarkt. Der Rückblick zeigt zum Vergleich, wie es mit deinen Kursen ohne Marktfilter gelaufen wäre (`--ohne-marktfilter` schaltet ihn ab). **Ausnahme auf Wunsch des Besitzers (18.12.2026):** Die Morgen-Läufe bis einschließlich Fr 01.01.2027 (deutsche Zeit, letzter Signaltag 31.12.2026) rechnen Übungs- und Claude-Depot ohne Marktfilter, danach ist er von selbst wieder an (`swing-bot.yml`). Aufträge vom 31.12. werden am 04.01. noch ausgeführt. So lange rechnet auch der 12-Monats-Rückblick im Bericht ohne Filter, die Vergleichszeile „Ohne Marktfilter“ fehlt dann.
 - Trendregel: Trendstrategien nur in Richtung der 50-Tage-Linie, Gegenbewegungen nur in Richtung der 200-Tage-Linie; widersprechen sich Signale, wartet der Bot.
 - Quartalszahlen: kein Einstieg in den 3 Handelstagen davor, offene Positionen am Abend vorher schließen, kurz danach keine Gegenbewegungs-Trades.
 - Einstieg am nächsten Handelstag nur bis zum Limit; Ausstieg an Stop, Ziel, vor Quartalszahlen oder spätestens nach 20 Handelstagen.
@@ -333,7 +333,9 @@ sie ehrlich. Das Rechnen übernimmt GitHub (`forschung.yml`):
 - **Experimentier-Depot:** ein eigenes Übungsdepot mit 10.000 € Spielgeld, das nach jedem Morgen-Lauf eine Idee live
   ausprobiert. Vom 02.11. bis 09.12.2026 lief „Lernmodell: beste Punktzahl zuerst“ (archiviert in
   `forschung/experiment_archiv/`), seit dem 09.12.2026 auf Wunsch des Besitzers „Ohne Marktfilter“: Es kauft auch, wenn der
-  Nasdaq-100 unter seiner 200-Tage-Linie liegt. Das Übungsdepot behält den Filter (Kaufregeln eingefroren). Wechselt die
+  Nasdaq-100 unter seiner 200-Tage-Linie liegt. Das Übungsdepot behält den Filter (Kaufregeln eingefroren) – nur bis
+  einschließlich 01.01.2027 ist er auf Wunsch des Besitzers auch dort aus (siehe Marktfilter); so lange kaufen beide
+  Depots nach derselben Regel, ihr Vergleich sagt in diesen zwei Wochen wenig. Wechselt die
   Idee in `forschung/experiment.json`, legt der nächste Lauf das alte Depot ins Archiv und beginnt neu mit 10.000 €.
 - **Optionen-Vorwärts-Test** (`optionen-vorwaerts.yml`, werktags während der US-Börsenzeit, angestoßen von der
   Live-Kette gegen 16:15 Uhr deutscher Zeit = 10:15 Uhr New York):
