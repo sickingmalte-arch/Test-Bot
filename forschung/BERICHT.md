@@ -1,58 +1,56 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Fr 18.12.2026 16:48 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Fr 18.12.2026 17:50 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 18.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0679 $
+## 📈 SWING-SCANNER · Daten bis 18.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0692 $
 
-5× 🟢 KAUFEN · 19× BEOBACHTEN  
+4× 🟢 KAUFEN · 1× ⏸ WARTEN · 19× BEOBACHTEN  
 🔴 Markt: Nasdaq-100 (QQQ) schloss am Do 17.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).  
 Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche und zusammen höchstens 5 % = 500 € Risiko – bei mehr Signalen die oberen nehmen.  
 ⏳ Die heutige Tageskerze ist noch nicht fertig (Börse noch offen bzw. Krypto-Tag läuft). Signale sind vorläufig – vor allem Ausbruch/Abbruch (Volumen) und MACD-Wende sind erst nach Börsenschluss sicher. Mit --nur-schluss nur fertige Tage bewerten.  
 
 | Ticker | Signal | Strategie | Kurs | Limit | Stop | Ziel | CRV | Stück | Einsatz | Risiko | Zahlen | News |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | 🟢 KAUFEN | EMA-Kreuz ↑ (vorläufig) | 248,04 | 251,93 | 224,75 | 271,34 | 1,0 | 4 | 992 | 93 | Do 04.02. |  |
-| [META](https://www.tradingview.com/chart/?symbol=META) | 🟢 KAUFEN | ATR-Ausbruch ↑ (vorläufig) | 668,40 | 680,38 | 596,54 | 740,26 | 1,0 | 1 | 668 | 72 | Mi 27.01. |  |
-| [AMD](https://www.tradingview.com/chart/?symbol=AMD) | 🟢 KAUFEN | EMA-Kreuz ↑ (Konto zu klein) (vorläufig) | 472,36 | 489,24 | 371,10 | 573,63 | 1,0 | 0 | 0 | 0 | Di 02.02. |  |
-| [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | 🟢 KAUFEN | ATR-Ausbruch ↑ (vorläufig) | 192,02 | 196,25 | 166,65 | 217,39 | 1,0 | 3 | 576 | 76 | Mo 01.02. |  |
-| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | 🟢 KAUFEN | Gegenbewegung ↑ (vorläufig) | 1.218,50 | 1.235,06 | 1.135,70 | 1.284,74 | 0,8 | 1 | 1.219 | 83 | Mi 03.02. |  |
-| [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 68,73 | – | – | – | – | – | – | – | Di 02.03. |  |
-| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 12,15 | – | – | – | – | – | – | – | Mo 01.03. |  |
-| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 74,10 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | BEOBACHTEN |  | 258,18 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [CRWV](https://www.tradingview.com/chart/?symbol=CRWV) | BEOBACHTEN |  | 50,66 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [NBIS](https://www.tradingview.com/chart/?symbol=NBIS) | BEOBACHTEN |  | 98,33 | – | – | – | – | – | – | – | Do 11.02. |  |
-| [MELI](https://www.tradingview.com/chart/?symbol=MELI) | BEOBACHTEN |  | 1.368,83 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [IREN](https://www.tradingview.com/chart/?symbol=IREN) | BEOBACHTEN |  | 12,64 | – | – | – | – | – | – | – | Do 04.02. |  |
-| [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | BEOBACHTEN |  | 57,43 | – | – | – | – | – | – | – | Do 21.01. |  |
-| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | BEOBACHTEN |  | 314,01 | – | – | – | – | – | – | – | Do 28.01. |  |
-| [ASTS](https://www.tradingview.com/chart/?symbol=ASTS) | BEOBACHTEN |  | 24,06 | – | – | – | – | – | – | – | Mo 01.03. |  |
-| [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | BEOBACHTEN |  | 12,08 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [NVDA](https://www.tradingview.com/chart/?symbol=NVDA) | BEOBACHTEN |  | 128,00 | – | – | – | – | – | – | – | Mi 24.02. |  |
-| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | BEOBACHTEN |  | 419,76 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | BEOBACHTEN |  | 262,57 | – | – | – | – | – | – | – | Mi 03.02. |  |
-| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | BEOBACHTEN |  | 364,02 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | BEOBACHTEN |  | 285,02 | – | – | – | – | – | – | – | Do 14.01. |  |
-| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 143,16 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 968,49 | – | – | – | – | – | – | – | Do 04.03. |  |
+| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | 🟢 KAUFEN | EMA-Kreuz ↑ (vorläufig) | 248,98 | 252,89 | 225,48 | 272,48 | 1,0 | 4 | 996 | 94 | Do 04.02. |  |
+| [META](https://www.tradingview.com/chart/?symbol=META) | 🟢 KAUFEN | ATR-Ausbruch ↑ (vorläufig) | 667,17 | 679,14 | 595,40 | 738,95 | 1,0 | 1 | 667 | 72 | Mi 27.01. |  |
+| [AMD](https://www.tradingview.com/chart/?symbol=AMD) | 🟢 KAUFEN | EMA-Kreuz ↑ (Konto zu klein) (vorläufig) | 475,80 | 492,71 | 374,35 | 577,26 | 1,0 | 0 | 0 | 0 | Di 02.02. |  |
+| [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | 🟢 KAUFEN | ATR-Ausbruch ↑ (vorläufig) | 191,70 | 195,93 | 166,37 | 217,04 | 1,0 | 3 | 575 | 76 | Mo 01.02. |  |
+| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 1.230,12 | – | – | – | – | – | – | – | Mi 03.02. |  |
+| [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 69,03 | – | – | – | – | – | – | – | Di 02.03. |  |
+| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 12,37 | – | – | – | – | – | – | – | Mo 01.03. |  |
+| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 74,27 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | BEOBACHTEN |  | 260,68 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [CRWV](https://www.tradingview.com/chart/?symbol=CRWV) | BEOBACHTEN |  | 50,51 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [NBIS](https://www.tradingview.com/chart/?symbol=NBIS) | BEOBACHTEN |  | 99,02 | – | – | – | – | – | – | – | Do 11.02. |  |
+| [MELI](https://www.tradingview.com/chart/?symbol=MELI) | BEOBACHTEN |  | 1.365,91 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [IREN](https://www.tradingview.com/chart/?symbol=IREN) | BEOBACHTEN |  | 12,82 | – | – | – | – | – | – | – | Do 04.02. |  |
+| [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | BEOBACHTEN |  | 58,15 | – | – | – | – | – | – | – | Do 21.01. |  |
+| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | BEOBACHTEN |  | 316,42 | – | – | – | – | – | – | – | Do 28.01. |  |
+| [ASTS](https://www.tradingview.com/chart/?symbol=ASTS) | BEOBACHTEN |  | 24,43 | – | – | – | – | – | – | – | Mo 01.03. |  |
+| [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | BEOBACHTEN |  | 12,22 | – | – | – | – | – | – | – | Fr 29.01. |  |
+| [NVDA](https://www.tradingview.com/chart/?symbol=NVDA) | BEOBACHTEN |  | 129,37 | – | – | – | – | – | – | – | Mi 24.02. |  |
+| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | BEOBACHTEN |  | 420,74 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | BEOBACHTEN |  | 263,79 | – | – | – | – | – | – | – | Mi 03.02. |  |
+| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | BEOBACHTEN |  | 366,01 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | BEOBACHTEN |  | 286,42 | – | – | – | – | – | – | – | Do 14.01. |  |
+| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 144,17 | – | – | – | – | – | – | – | Fr 29.01. |  |
+| [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 974,38 | – | – | – | – | – | – | – | Do 04.03. |  |
 
-🟢 1. AMZN · EMA-Kreuz ↑ (vorläufig): Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 4 Stück kaufen, Limit 251,93 € (höchster Kaufkurs). Sofort Stop 224,75 € setzen, Ziel 271,34 €. Greift der Stop, verlierst du ca. 93 € (bei Einstieg zum Limit bis 109 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 36 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 41 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Morning Star (bullisch), Three White Soldiers (bullisch) – gedachte Trades mit so einem Muster bisher 56 % im Plus. Boden 220,95 € (12,3 % unter dem Kurs, 3,5 ATR, 1-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 241,67–243,57 € (−2,2 %: viel Handel, altes Hoch 2×) · 238,20 € (−4,2 %: viel Handel, Kurslücke) · 234,62 € (−5,9 %: viel Handel, runde Zahl 250 $, altes Hoch). Widerstand darüber: 250,02 € (+0,8 %, 0,3 ATR). Fallende Trendlinie seit 19.11.: heute bei 240,19 €, Kurs darüber (gebrochen) (nur Info).  
-🟢 2. META · ATR-Ausbruch ↑ (vorläufig): Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 1 Stück kaufen, Limit 680,38 € (höchster Kaufkurs). Sofort Stop 596,54 € setzen, Ziel 740,26 €. Greift der Stop, verlierst du ca. 72 € (bei Einstieg zum Limit bis 84 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 45 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three White Soldiers (bullisch) – gedachte Trades mit so einem Muster bisher 56 % im Plus. Musterziel 811,53 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 740,26 €). Boden 522,75 € (27,9 % unter dem Kurs, 6,1 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 665,91 € (−0,4 %: Wendetief) · 655,48 € (−2,0 %: runde Zahl 700 $) · 643,77 € (−4,0 %: Kurslücke, altes Hoch). Widerstand darüber: 721,67 € (+8,0 %, 2,2 ATR). Fallende Trendlinie seit 13.10.: heute bei 464,46 €, Kurs darüber (gebrochen) (nur Info).  
-🟢 3. PLTR · ATR-Ausbruch ↑ (vorläufig): Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 196,25 € (höchster Kaufkurs). Sofort Stop 166,65 € setzen, Ziel 217,39 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 89 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 47 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three White Soldiers (bullisch) – gedachte Trades mit so einem Muster bisher 56 % im Plus. Musterziel 233,74 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 217,39 €). Boden 162,10 € (18,5 % unter dem Kurs, 3,5 ATR, 1-mal gedreht, über der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 187,28 € (−2,5 %: runde Zahl 200 $) · 182,30 € (−5,3 %: altes Hoch) · 174,86–176,39 € (−9,3 %: altes Hoch, Kurslücke). Widerstand darüber: 199,40 € (+3,8 %, 0,9 ATR) (nur Info).  
-🟢 4. LLY · Gegenbewegung ↑ (vorläufig): Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 1 Stück kaufen, Limit 1.235,06 € (höchster Kaufkurs). Sofort Stop 1.135,70 € setzen, Ziel 1.284,74 €. Greift der Stop, verlierst du ca. 83 € (bei Einstieg zum Limit bis 99 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Boden 1.057,98 € (15,2 % unter dem Kurs, 4,8 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 1.208,97–1.217,32 € (−0,4 %: runde Zahl 1300 $, altes Hoch) · 1.166,89 € (−4,4 %: altes Hoch) · 1.150,99 € (−5,9 %: Kurslücke, altes Hoch). Widerstand darüber: 1.358,96 € (+11,5 %, 4,2 ATR). Fallende Trendlinie seit 16.11.: heute bei 1.346,98 €, Kurs darunter (nur Info).  
+🟢 1. AMZN · EMA-Kreuz ↑ (vorläufig): Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 4 Stück kaufen, Limit 252,89 € (höchster Kaufkurs). Sofort Stop 225,48 € setzen, Ziel 272,48 €. Greift der Stop, verlierst du ca. 94 € (bei Einstieg zum Limit bis 110 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 36 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 41 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Morning Star (bullisch), Three White Soldiers (bullisch) – gedachte Trades mit so einem Muster bisher 56 % im Plus. Boden 220,69 € (12,8 % unter dem Kurs, 3,6 ATR, 1-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 248,65 € (−0,2 %: viel Handel, altes Hoch) · 241,38–243,29 € (−2,7 %: viel Handel, altes Hoch 2×) · 237,92 € (−4,8 %: viel Handel, Kurslücke). Widerstand darüber: 249,73 € (+0,3 %, 0,1 ATR). Fallende Trendlinie seit 19.11.: heute bei 239,90 €, Kurs darüber (gebrochen) (nur Info).  
+🟢 2. META · ATR-Ausbruch ↑ (vorläufig): Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 1 Stück kaufen, Limit 679,14 € (höchster Kaufkurs). Sofort Stop 595,40 € setzen, Ziel 738,95 €. Greift der Stop, verlierst du ca. 72 € (bei Einstieg zum Limit bis 84 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 45 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three White Soldiers (bullisch) – gedachte Trades mit so einem Muster bisher 56 % im Plus. Musterziel 810,57 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 738,95 €). Boden 522,13 € (27,8 % unter dem Kurs, 6,1 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 665,13 € (−0,3 %: Wendetief) · 654,71 € (−1,9 %: runde Zahl 700 $) · 643,02 € (−3,9 %: Kurslücke, altes Hoch). Widerstand darüber: 720,82 € (+8,0 %, 2,2 ATR). Fallende Trendlinie seit 13.10.: heute bei 463,92 €, Kurs darüber (gebrochen) (nur Info).  
+🟢 3. PLTR · ATR-Ausbruch ↑ (vorläufig): Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 195,93 € (höchster Kaufkurs). Sofort Stop 166,37 € setzen, Ziel 217,04 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 89 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 47 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three White Soldiers (bullisch) – gedachte Trades mit so einem Muster bisher 56 % im Plus. Musterziel 233,47 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 217,04 €). Boden 161,91 € (18,4 % unter dem Kurs, 3,5 ATR, 1-mal gedreht, über der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 187,06 € (−2,5 %: runde Zahl 200 $) · 182,08 € (−5,3 %: altes Hoch) · 174,66–176,18 € (−9,3 %: altes Hoch, Kurslücke). Widerstand darüber: 199,16 € (+3,9 %, 0,9 ATR) (nur Info).  
 Für AMD ist mit deinem Konto nicht einmal 1 Stück möglich (Risiko je Trade bzw. höchstens 25 % des Kontos je Position) – auslassen oder --bruchstuecke nutzen.  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+AMZN: Is the stock market rally a trap for investors? Is the Nike turnaround an illusion? (Yahoo Finance Video, 18.12. 16:08)  
 AMZN: Will NYC's new delivery rules drive up Amazon prices? (Yahoo Finance Video, 18.12. 15:54)  
-AMZN: NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city (Yahoo Finance, 17.12. 22:21)  
-META: Oracle Stock Has Risen for 5 Straight Days. Buy or Take Profits? (24/7 Wall St., 18.12. 16:08)  
-META: Meta’s 2027 AI Plan Leaks in a Chris Cox Memo (24/7 Wall St., 18.12. 15:07)  
+META: Meta Expects A Bigger Quarter. Does The Chart Agree? (Trefis, 18.12. 17:07)  
+META: Bill Ackman Says Stocks Are “Stupid Cheap.” Wall Street’s AI Panic Has Created the Best Buying Opportunity in 6 Years. (24/7 Wall St., 18.12. 17:06)  
+AMD: Why Did Intel Stock Move? (Trefis, 18.12. 16:56)  
 AMD: What Moved AMD Stock? (Trefis, 18.12. 16:30)  
-AMD: Should You Buy AMD Stock After China Said the U.S. Is Willing to Export More Chips? (Motley Fool, 18.12. 15:53)  
-PLTR: Defense Startup Anduril Is Raising at Over $105 Billion (24/7 Wall St., 18.12. 16:23)  
-PLTR: Palantir’s Commercial Business Could Hold the Key to Its Next Growth Phase (24/7 Wall St., 18.12. 16:17)  
+PLTR: Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage) (Investor's Business Daily, 18.12. 17:45)  
+PLTR: Is Palantir Headed For Another Massive Inning As Stock Breaks Out? (Investor's Business Daily, 18.12. 17:06)  
+LLY: Eli Lilly and Novo Nordisk Stock Fans Have a Major Development to Watch (GuruFocus.com, 18.12. 16:48)  
 LLY: Novo Nordisk's New Weight-Loss Shot Got FDA Approval. Its Stock is Still Falling. (International Business Times, 18.12. 16:26)  
-LLY: Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable. (Investor's Business Daily, 18.12. 15:56)  
-Gegenbewegung ↑: RSI(14) unter 32 oder am unteren Bollinger-Band, über der 200-Tage-Linie, EMA 20 mindestens 1,2 ATR über dem Kurs. Stop −2,5 ATR, Ziel +2 ATR  
 EMA-Kreuz ↑: EMA 9 kreuzt heute die EMA 21 nach oben (neuer Aufwärtstrend), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 ATR-Ausbruch ↑: Schluss erstmals mehr als 2 ATR über der EMA 20 (Keltner-Kanal – Bewegung größer als das normale Schwanken), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
