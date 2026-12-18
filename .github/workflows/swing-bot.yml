@@ -125,6 +125,13 @@ jobs:
                  --claude-depot papier/claude_depot.json --claude-entscheidungen "$RUNNER_TEMP/claude_entscheidungen.json" \
                  --uebersicht docs/daten.json --lernmodell lernen
           if [ -n "$TICKER" ]; then set -- "$@" --ticker "$TICKER"; fi
+          # Wunsch des Besitzers vom 18.12.2026: Marktfilter zwei Wochen aus (Übungs- und Claude-Depot) – für die Läufe
+          # bis einschließlich Fr 01.01.2027 deutscher Zeit (letzter Signaltag 31.12.2026). Danach ist er von selbst
+          # wieder an, die Kaufregeln sind sonst bis Ende Januar 2027 eingefroren. Die Zeilen können dann weg.
+          if [ "$(TZ=Europe/Berlin date +%Y%m%d)" -le 20270101 ]; then
+            echo "Marktfilter aus (Wunsch des Besitzers, bis einschließlich 01.01.2027)."
+            set -- "$@" --ohne-marktfilter
+          fi
           # OPTIONEN absichtlich ohne Anführungszeichen: mehrere Angaben durch Leerzeichen getrennt
           # shellcheck disable=SC2086
           python swing_scanner.py "$@" $OPTIONEN
