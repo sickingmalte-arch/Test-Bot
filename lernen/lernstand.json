@@ -1,11 +1,13 @@
 {
- "stand": "17.12.2026 12:02 Uhr",
+ "stand": "18.12.2026 03:33 Uhr",
  "tag": "2026-12-16",
  "monat": "2026-12",
  "aktien": 523,
  "anteil": 0.3,
  "schwelle": 0.5688093075556719,
- "warnungen": [],
+ "warnungen": [
+  "Die Kurse vom 17.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 16.12.2026; der nächste Lauf holt sie nach."
+ ],
  "gelernt": [
   {
    "merkmal": "breite50",
@@ -450,31 +452,31 @@
   "fuenftel": [
    {
     "fuenftel": 1,
-    "R": -0.044488971870236156,
+    "R": -0.04448897215127745,
     "n": 4747,
     "treffer": 0.48304192121339795
    },
    {
     "fuenftel": 2,
-    "R": 0.024573192804260364,
+    "R": 0.02457319265591786,
     "n": 4747,
     "treffer": 0.5209606066989678
    },
    {
     "fuenftel": 3,
-    "R": -0.005663940621431544,
+    "R": -0.005663939646684036,
     "n": 4746,
     "treffer": 0.5067425200168563
    },
    {
     "fuenftel": 4,
-    "R": -0.021167153166777117,
+    "R": -0.021167152917754645,
     "n": 4747,
     "treffer": 0.5074784074152096
    },
    {
     "fuenftel": 5,
-    "R": -0.009802921751619181,
+    "R": -0.009802922108612947,
     "n": 4747,
     "treffer": 0.5222245628818201
    }
