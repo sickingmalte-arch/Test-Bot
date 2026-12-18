@@ -12,23 +12,23 @@ flowchart TB
   termine["📅 Quartalszahlen<br/>24 Termine"]
   markt["🔴 Markt<br/>Nasdaq-100 unter der<br/>200-Tage-Linie: kein Kauf"]
   regeln["📝 Meine Regeln<br/>nichts gesperrt"]
-  subgraph KERN["🧠 9 Strategien · 7 aktiv"]
+  subgraph KERN["🧠 9 Strategien · 5 aktiv"]
     direction TB
     s0["✅ Ausbruch ↑<br/>Ø -0,09 R"]
-    s1["✅ RSI-2-Rücksetzer ↑<br/>Ø -0,05 R"]
-    s2["✅ Gegenbewegung ↑<br/>Ø +0,13 R"]
+    s1["⏸ RSI-2-Rücksetzer ↑<br/>Ø -0,13 R"]
+    s2["✅ Gegenbewegung ↑<br/>Ø +0,23 R"]
     s3["⏸ MACD-Wende ↑<br/>Ø -0,12 R"]
     s4["⏸ Rücksetzer ↑<br/>Ø -0,11 R"]
-    s5["✅ Squeeze-Ausbruch ↑<br/>Ø +0,13 R"]
-    s6["✅ EMA-Kreuz ↑<br/>Ø -0,09 R"]
+    s5["✅ Squeeze-Ausbruch ↑<br/>Ø +0,15 R"]
+    s6["✅ EMA-Kreuz ↑<br/>Ø -0,02 R"]
     s7["✅ ATR-Ausbruch ↑<br/>Ø -0,07 R"]
-    s8["✅ Trendlinien-Ausbruch ↑<br/>Ø -0,08 R"]
+    s8["⏸ Trendlinien-Ausbruch ↑<br/>Ø -0,16 R"]
     s0 ~~~ s5
     s1 ~~~ s6
     s2 ~~~ s7
     s3 ~~~ s8
   end
-  tb["📓 Tagebuch<br/>3.103 gedachte Trades"]
+  tb["📓 Tagebuch<br/>3.376 gedachte Trades"]
   sig["🎯 Signale heute<br/>0 kaufen · 2 warten<br/>1 überhitzt"]
   depot["📒 Übungsdepot<br/>9.822 € (-1,8 %)<br/>0 offen"]
   lehren["🎓 Lehren<br/>13 abgeschlossene Trades"]
@@ -37,7 +37,7 @@ flowchart TB
   markt -->|Filter| KERN
   regeln --> KERN
   KERN -->|denkt mit| tb
-  tb -->|Lernregel: 2 pausiert| KERN
+  tb -->|Lernregel: 4 pausiert| KERN
   KERN --> sig
   sig -->|kauft zur Eröffnung| depot
   depot --> lehren
@@ -50,8 +50,8 @@ flowchart TB
   class kurse,termine,regeln ein
   class markt rot
   class tb,sig,depot,lehren aus2
-  class s0,s1,s2,s5,s6,s7,s8 aktiv
-  class s3,s4 pausiert
+  class s0,s2,s5,s6,s7 aktiv
+  class s1,s3,s4,s8 pausiert
   style KERN fill:#0b1016,stroke:#3987e5,color:#e6edf3
 ```
 
@@ -66,18 +66,18 @@ flowchart TB
 ## Heute: [[Tage/2026-12-17]] · Diese Woche: [[Wochen/2026-W51|Woche 51]]
 
 - Signale: keine
-- 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Mi 16.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).
+- 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mi 16.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).
 
 ## Übungsdepot
 
 - 9.822,29 € (-1,8 % seit 2026-10-20) · 0 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
 - Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
-- Rückblick 12 Monate: +1,5 % (alle Aktien kaufen und halten: -0,2 %)
+- Rückblick 12 Monate: -2,6 % (alle Aktien kaufen und halten: -0,2 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 
-- ✅ aktiv: [[Strategien/Ausbruch Long|Ausbruch ↑]], [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]], [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]], [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]], [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]], [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]], [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]
-- ⏸ pausiert: [[Strategien/MACD-Wende Long|MACD-Wende ↑]], [[Strategien/Rücksetzer Long|Rücksetzer ↑]]
+- ✅ aktiv: [[Strategien/Ausbruch Long|Ausbruch ↑]], [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]], [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]], [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]], [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]
+- ⏸ pausiert: [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]], [[Strategien/MACD-Wende Long|MACD-Wende ↑]], [[Strategien/Rücksetzer Long|Rücksetzer ↑]], [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]
 - – Short ausgeschaltet: [[Strategien/Abbruch Short|Abbruch ↓]], [[Strategien/RSI-2-Übertreibung Short|RSI-2-Übertreibung ↓]], [[Strategien/Rückfall Short|Rückfall ↓]], [[Strategien/MACD-Wende Short|MACD-Wende ↓]], [[Strategien/Erholung Short|Erholung ↓]], [[Strategien/Squeeze-Abbruch Short|Squeeze-Abbruch ↓]], [[Strategien/EMA-Kreuz Short|EMA-Kreuz ↓]], [[Strategien/ATR-Abbruch Short|ATR-Abbruch ↓]]
 
 ## Deine Regeln → [[Meine Regeln]]

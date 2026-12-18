@@ -19,16 +19,16 @@ Branche: Finanzen (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 150 Trades · Ø +0,14 R · Treffer 60 %
-- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 7 Trades · Ø +0,29 R · Treffer 71 %
-- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 30 Trades · Ø +0,12 R · Treffer 53 %
-- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 10 Trades · Ø +0,20 R · Treffer 60 %
-- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 19 Trades · Ø +0,36 R · Treffer 79 %
-- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 30 Trades · Ø +0,09 R · Treffer 57 %
-- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 9 Trades · Ø +0,38 R · Treffer 67 %
-- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 12 Trades · Ø +0,15 R · Treffer 67 %
-- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 25 Trades · Ø -0,07 R · Treffer 48 %
-- [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 8 Trades · Ø +0,02 R · Treffer 62 %
+- **Alle Strategien zusammen:** 169 Trades · Ø +0,14 R · Treffer 60 %
+- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 8 Trades · Ø +0,15 R · Treffer 62 %
+- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 33 Trades · Ø +0,09 R · Treffer 52 %
+- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 12 Trades · Ø +0,02 R · Treffer 50 %
+- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 20 Trades · Ø +0,37 R · Treffer 80 %
+- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 32 Trades · Ø +0,09 R · Treffer 56 %
+- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 11 Trades · Ø +0,38 R · Treffer 73 %
+- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 15 Trades · Ø +0,30 R · Treffer 73 %
+- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 29 Trades · Ø -0,02 R · Treffer 52 %
+- [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 9 Trades · Ø +0,08 R · Treffer 67 %
 
 Übersicht: [[Start]] · [[Meine Regeln]]
 %% BOT-ENDE %%

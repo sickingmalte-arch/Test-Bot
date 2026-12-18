@@ -19,16 +19,16 @@ Branche: Konsum (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 128 Trades · Ø -0,07 R · Treffer 48 %
-- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 11 Trades · Ø -0,08 R · Treffer 36 %
-- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 22 Trades · Ø -0,22 R · Treffer 41 %
+- **Alle Strategien zusammen:** 147 Trades · Ø -0,04 R · Treffer 50 %
+- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 13 Trades · Ø +0,03 R · Treffer 46 %
+- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 24 Trades · Ø -0,28 R · Treffer 38 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 8 Trades · Ø +0,46 R · Treffer 75 %
-- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 15 Trades · Ø -0,31 R · Treffer 33 %
-- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 22 Trades · Ø +0,15 R · Treffer 64 %
-- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 9 Trades · Ø +0,03 R · Treffer 56 %
-- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 17 Trades · Ø -0,19 R · Treffer 35 %
-- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 14 Trades · Ø +0,01 R · Treffer 57 %
-- [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 10 Trades · Ø -0,25 R · Treffer 40 %
+- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 17 Trades · Ø -0,29 R · Treffer 35 %
+- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 25 Trades · Ø +0,19 R · Treffer 64 %
+- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 11 Trades · Ø +0,07 R · Treffer 55 %
+- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 21 Trades · Ø -0,17 R · Treffer 38 %
+- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 17 Trades · Ø +0,09 R · Treffer 65 %
+- [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 11 Trades · Ø -0,16 R · Treffer 45 %
 
 Übersicht: [[Start]] · [[Meine Regeln]]
 %% BOT-ENDE %%

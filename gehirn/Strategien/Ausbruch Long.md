@@ -14,26 +14,26 @@ tags:
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
 - Letzte 60 Trades: Ø -0,09 R · Treffer 43 % · ± Zufall 0,21 R
-- Ganze Geschichte: 322 Trades · Ø +0,20 R · Treffer 58 %
+- Ganze Geschichte: 351 Trades · Ø +0,21 R · Treffer 59 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
-- Ziel: 115× (36 %), Ø +0,99 R
-- Zeitstopp: 82× (25 %), Ø +0,06 R
-- Stop: 67× (21 %), Ø -0,95 R
-- vor Quartalszahlen: 32× (10 %), Ø +0,10 R
+- Ziel: 125× (36 %), Ø +0,99 R
+- Zeitstopp: 92× (26 %), Ø +0,07 R
+- Stop: 72× (21 %), Ø -0,95 R
+- vor Quartalszahlen: 36× (10 %), Ø +0,09 R
 - Ziel (Kurslücke): 16× (5 %), Ø +1,10 R
-- Stop (Kurslücke): 10× (3 %), Ø -1,08 R
+- Stop (Kurslücke): 10× (3 %), Ø -1,09 R
 
 ### Rangliste der Aktien (ab 5 Trades, nach Ø R)
 
-1. [[Aktien/NBIS|NBIS]]: 8 Trades · Ø +0,55 R · Treffer 88 %
-2. [[Aktien/NFLX|NFLX]]: 12 Trades · Ø +0,53 R · Treffer 75 %
-3. [[Aktien/NVDA|NVDA]]: 9 Trades · Ø +0,50 R · Treffer 67 %
+1. [[Aktien/NBIS|NBIS]]: 9 Trades · Ø +0,59 R · Treffer 89 %
+2. [[Aktien/NVDA|NVDA]]: 10 Trades · Ø +0,56 R · Treffer 70 %
+3. [[Aktien/NFLX|NFLX]]: 16 Trades · Ø +0,46 R · Treffer 75 %
 …
-21. [[Aktien/AMZN|AMZN]]: 13 Trades · Ø +0,01 R · Treffer 46 %
-22. [[Aktien/MELI|MELI]]: 11 Trades · Ø -0,08 R · Treffer 36 %
+21. [[Aktien/MELI|MELI]]: 13 Trades · Ø +0,03 R · Treffer 46 %
+22. [[Aktien/SOFI|SOFI]]: 16 Trades · Ø +0,02 R · Treffer 50 %
 23. [[Aktien/XOM|XOM]]: 7 Trades · Ø -0,19 R · Treffer 43 %
 - Vorsicht: Bei so wenigen Trades je Aktie ist vieles Zufall – der Bot sperrt deshalb keine Aktien von selbst. Das kannst du in [[Meine Regeln]] tun.
 
