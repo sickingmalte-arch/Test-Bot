@@ -4,7 +4,7 @@ typ: "start"
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # 🧠 Gehirn des Swing-Bots
 
-Stand: Kurse bis Mi 16.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: Kurse bis Do 17.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 ```mermaid
 flowchart TB
@@ -29,7 +29,7 @@ flowchart TB
     s3 ~~~ s8
   end
   tb["📓 Tagebuch<br/>3.103 gedachte Trades"]
-  sig["🎯 Signale heute<br/>0 kaufen · 4 warten"]
+  sig["🎯 Signale heute<br/>0 kaufen · 2 warten<br/>1 überhitzt"]
   depot["📒 Übungsdepot<br/>9.822 € (-1,8 %)<br/>0 offen"]
   lehren["🎓 Lehren<br/>13 abgeschlossene Trades"]
   kurse --> KERN
@@ -63,16 +63,16 @@ flowchart TB
 > - Er **liest [[Meine Regeln]]**: Dort kannst du Aktien sperren und Strategien ausschalten (Kästchen anhaken, dann hochladen – siehe Anleitung).
 > - **Eigene Gedanken** schreibst du am besten in die Trade-Notizen (unter „Meine Gedanken“) oder in eigene Notizen im Ordner `gehirn/Notizen` – die ändert der Bot nie. Die übrigen Seiten schreibt er bei jedem Lauf neu.
 
-## Heute: [[Tage/2026-12-16]] · Diese Woche: [[Wochen/2026-W51|Woche 51]]
+## Heute: [[Tage/2026-12-17]] · Diese Woche: [[Wochen/2026-W51|Woche 51]]
 
 - Signale: keine
-- 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Di 15.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).
+- 🔴 Marktfilter: Nasdaq-100 (QQQ) schloss am Mi 16.12. unter seiner 200-Tage-Linie – der Bot kauft nicht, er wartet ab (Short-Signale sind aus).
 
 ## Übungsdepot
 
-- 9.821,75 € (-1,8 % seit 2026-10-20) · 0 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
+- 9.822,29 € (-1,8 % seit 2026-10-20) · 0 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
 - Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
-- Rückblick 12 Monate: +0,6 % (alle Aktien kaufen und halten: -7,0 %)
+- Rückblick 12 Monate: +1,5 % (alle Aktien kaufen und halten: -0,2 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 

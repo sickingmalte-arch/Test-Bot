@@ -35,11 +35,11 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
 - Insgesamt: 3103 Trades · Ø +0,11 R · Treffer 57 %
-- Ziel: 1005× (32 %), Ø +0,91 R
+- Ziel: 1006× (32 %), Ø +0,91 R
 - Zeitstopp: 730× (24 %), Ø +0,03 R
 - Stop: 609× (20 %), Ø -0,99 R
 - vor Quartalszahlen: 511× (16 %), Ø -0,03 R
-- Ziel (Kurslücke): 137× (4 %), Ø +1,08 R
+- Ziel (Kurslücke): 136× (4 %), Ø +1,08 R
 - Stop (Kurslücke): 111× (4 %), Ø -1,12 R
 - Long: 3103 Trades · Ø +0,11 R · Treffer 57 %
 
@@ -66,8 +66,8 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
 | unter 30 % | 591 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1153 | 35 % | 41 % | 56 % | +0,09 R |
-| 40–50 % | 887 | 44 % | 48 % | 56 % | +0,11 R |
+| 30–40 % | 1152 | 35 % | 40 % | 56 % | +0,09 R |
+| 40–50 % | 888 | 44 % | 48 % | 56 % | +0,12 R |
 | ab 50 % | 472 | 55 % | 51 % | 57 % | +0,14 R |
 
 - Zusammen: 3103 Signale, vorhergesagt Ø 39 %, berührt 45 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
@@ -79,9 +79,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1005 | 56 % | +0,10 R |
-| bärisches Kerzenmuster am Signaltag | 542 | 58 % | +0,12 R |
-| kein Kerzenmuster | 1556 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1007 | 56 % | +0,10 R |
+| bärisches Kerzenmuster am Signaltag | 544 | 58 % | +0,12 R |
+| kein Kerzenmuster | 1552 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
