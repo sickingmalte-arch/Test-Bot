@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 19.12.2026 16:01 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 19.12.2026 16:57 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 18.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0669 $
 
@@ -40,14 +40,14 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 🟢 3. PLTR · Ausbruch ↑: Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 194,56 € (höchster Kaufkurs). Sofort Stop 165,11 € setzen, Ziel 215,60 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 88 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 47 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three White Soldiers (bullisch) – gedachte Trades mit so einem Muster bisher 56 % im Plus. Musterziel 232,62 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 215,60 €). Boden 161,32 € (18,0 % unter dem Kurs, 3,4 ATR, 1-mal gedreht, über der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 186,38 € (−2,1 %: runde Zahl 200 $) · 181,42 € (−4,9 %: altes Hoch) · 174,02–175,54 € (−8,9 %: altes Hoch, Kurslücke). Widerstand darüber: 198,44 € (+4,2 %, 1,0 ATR) (nur Info).  
 Für AMD ist mit deinem Konto nicht einmal 1 Stück möglich (Risiko je Trade bzw. höchstens 25 % des Kontos je Position) – auslassen oder --bruchstuecke nutzen.  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
-AMZN: How Walmart’s image makeover won over shoppers (CNN Business, 19.12. 15:10)  
-AMZN: Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week (Stocktwits, 19.12. 13:30)  
+AMZN: AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone (TIKR, 19.12. 16:07)  
+AMZN: The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line (TIKR, 19.12. 16:06)  
 META: Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill (TIKR, 19.12. 14:06)  
 META: Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done (TIKR, 19.12. 14:06)  
 AMD: Breakfast News: Two Fools Duel Over AMD (Motley Fool, 19.12. 13:50)  
 AMD: Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling (Investing.com, 19.12. 12:29)  
+PLTR: The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line (TIKR, 19.12. 16:06)  
 PLTR: Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys (Investor's Business Daily, 19.12. 14:03)  
-PLTR: Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits (Investor's Business Daily, 19.12. 14:00)  
 LLY: Eli Lilly Is Up 24% in a Year. Wells Fargo Sees Another 29% (TIKR, 19.12. 13:20)  
 LLY: Opinion: Pharma’s Giants Will Be “Vertically Integrated AI Companies” in 10 Years, per Elad Gil. Eli Lilly Should Worry (TIKR, 19.12. 12:18)  
 Ausbruch ↑: Schluss über dem 20-Tage-Hoch mit 1,5-fachem Volumen, über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
