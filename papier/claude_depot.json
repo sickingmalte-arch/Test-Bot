@@ -537,7 +537,7 @@
    ]
   ]
  },
- "letzter_lauf": "2026-12-19 07:47",
+ "letzter_lauf": "2026-12-19 13:49",
  "termine": {
   "SE": [
    "2026-11-10T06:00:00-05:00",
@@ -695,6 +695,18 @@
     "XOM": "Zahlen erst 29.01., keine klar negative Nachricht, Rücksetzer wie von der Strategie gedacht"
    },
    "notiz": "Keine offenen Tipps; Boden jeweils nur zur Info; Nasdaq über 200-Tage-Linie, aber schwache Woche für Technik"
+  },
+  "2026-12-18": {
+   "entschieden": "2026-12-19T09:26:18Z",
+   "auslassen": {
+    "AMZN": "Chart: Widerstand 248,82 € nur 0,3 ATR über dem Kurs – wenig Luft bis zum Ziel"
+   },
+   "nehmen": {
+    "META": "Zahlen erst 27.01., keine negative Nachricht, Widerstand erst 2,3 ATR entfernt",
+    "PLTR": "Zahlen erst 01.02., keine negative Nachricht, Widerstand etwa 1 ATR (Grenzfall)",
+    "AMD": "Zahlen erst 02.02., keine negative Nachricht, keine Chart-Zeichnung"
+   },
+   "notiz": "Erster Tag ohne Marktfilter (Wunsch des Besitzers bis 01.01.2027). Simulation, keine Anlageberatung."
   }
  },
  "versuch_start": {
