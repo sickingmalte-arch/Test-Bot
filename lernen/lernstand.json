@@ -1,12 +1,12 @@
 {
- "stand": "19.12.2026 03:25 Uhr",
- "tag": "2026-12-17",
+ "stand": "19.12.2026 11:04 Uhr",
+ "tag": "2026-12-18",
  "monat": "2026-12",
  "aktien": 523,
  "anteil": 0.3,
  "schwelle": 0.5688093075556719,
  "warnungen": [
-  "Die Kurse vom 18.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 17.12.2026; der nächste Lauf holt sie nach."
+  "Alte Kurse (nicht bis 18.12.2026) bei 1 Aktien: AMD – sie werden heute nicht gehandelt."
  ],
  "gelernt": [
   {
@@ -448,105 +448,105 @@
  "training": 482625,
  "training_bis": "2026-11-30",
  "guete": {
-  "auc": 0.5153307173397959,
+  "auc": 0.5155477904777854,
   "fuenftel": [
    {
     "fuenftel": 1,
-    "R": -0.04622878231071094,
-    "n": 4758,
-    "treffer": 0.4810844892812106
+    "R": -0.04737222501712958,
+    "n": 4764,
+    "treffer": 0.4796389588581024
    },
    {
     "fuenftel": 2,
-    "R": 0.025060189710059005,
-    "n": 4758,
-    "treffer": 0.5212274064733081
+    "R": 0.02493890194450921,
+    "n": 4763,
+    "treffer": 0.5215200503884106
    },
    {
     "fuenftel": 3,
-    "R": -0.006068719343479805,
-    "n": 4758,
-    "treffer": 0.5065153425809164
+    "R": -0.004848269903759755,
+    "n": 4763,
+    "treffer": 0.5074532857442788
    },
    {
     "fuenftel": 4,
-    "R": -0.020907726050465068,
-    "n": 4758,
-    "treffer": 0.5075662042875158
+    "R": -0.02132173093476274,
+    "n": 4763,
+    "treffer": 0.507033382322066
    },
    {
     "fuenftel": 5,
-    "R": -0.010195726840657043,
-    "n": 4758,
-    "treffer": 0.5220680958385876
+    "R": -0.010012496315926791,
+    "n": 4764,
+    "treffer": 0.5222502099076406
    }
   ],
   "auc_je_jahr": {
    "2025": 0.4751991875262597,
-   "2026": 0.5183043857521012
+   "2026": 0.5185095544836459
   },
-  "n": 23790
+  "n": 23817
  },
  "fehler": {
   "tabelle": [
    {
     "grund": "branche",
     "text": "Branche schwach",
-    "alle": 0.14164283124521612,
+    "alle": 0.14156941649899396,
     "ausgewaehlt": 0.1589864958930809
    },
    {
     "grund": "zeit",
     "text": "Zeitstopp ohne Schwung",
-    "alle": 0.13394835434878943,
+    "alle": 0.1344466800804829,
     "ausgewaehlt": 0.1417235138521509
    },
    {
     "grund": "zahlen",
     "text": "Quartalszahlen",
-    "alle": 0.09922249526648673,
+    "alle": 0.09911468812877264,
     "ausgewaehlt": 0.057636085201169425
    },
    {
     "grund": "markt",
     "text": "Absturz des Gesamtmarkts",
-    "alle": 0.095637110744068,
+    "alle": 0.09617706237424548,
     "ausgewaehlt": 0.08269525267993874
    },
    {
     "grund": "normal",
     "text": "Normales Auf und Ab (kein besonderer Grund)",
-    "alle": 0.09342142367965194,
+    "alle": 0.09331991951710261,
     "ausgewaehlt": 0.10566615620214395
    },
    {
     "grund": "stop_eng",
     "text": "Stop zu eng (Kurs war danach schnell wieder über dem Einstieg)",
-    "alle": 0.04290375861096564,
-    "ausgewaehlt": 0.051510510928581374
+    "alle": 0.04293762575452716,
+    "ausgewaehlt": 0.05164972852568565
    },
    {
     "grund": "zu_spaet",
     "text": "Signal zu spät (Aktie war schon weit gelaufen)",
-    "alle": 0.03859324014019257,
+    "alle": 0.038551307847082494,
     "ausgewaehlt": 0.024780732284560767
    },
    {
     "grund": "kursluecke",
     "text": "Kurslücke unter den Stop (über Nacht)",
-    "alle": 0.030576481488941706,
+    "alle": 0.030543259557344063,
     "ausgewaehlt": 0.03870249199498817
    },
    {
     "grund": "nachricht",
     "text": "Plötzlicher Einbruch nur dieser Aktie (vermutlich eine Nachricht)",
-    "alle": 0.010554727470491077,
+    "alle": 0.010543259557344064,
     "ausgewaehlt": 0.006682444661005151
    }
   ],
-  "n_alle": 24823,
+  "n_alle": 24850,
   "n_ausgewaehlt": 7183,
-  "verlust_alle": 0.4903919751843049,
+  "verlust_alle": 0.49050301810865193,
   "verlust_ausgewaehlt": 0.4911596825838786
  },
  "bot_trades": [
@@ -715,7 +715,7 @@
    "grund": "Zeitstopp",
    "R": 0.14010019924733716,
    "fehler": [],
-   "fertig": false,
+   "fertig": true,
    "fehler_text": []
   },
   {
@@ -726,7 +726,7 @@
    "grund": "Zeitstopp",
    "R": 0.35329643773894714,
    "fehler": [],
-   "fertig": false,
+   "fertig": true,
    "fehler_text": []
   }
  ]
