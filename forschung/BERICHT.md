@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 19.12.2026 13:49 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 19.12.2026 16:01 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 18.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0669 $
 
@@ -40,16 +40,16 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 🟢 3. PLTR · Ausbruch ↑: Am Mo 21.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 194,56 € (höchster Kaufkurs). Sofort Stop 165,11 € setzen, Ziel 215,60 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 88 €, bei Kurslücken mehr). Spätestens Mi 20.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 47 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Three White Soldiers (bullisch) – gedachte Trades mit so einem Muster bisher 56 % im Plus. Musterziel 232,62 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 215,60 €). Boden 161,32 € (18,0 % unter dem Kurs, 3,4 ATR, 1-mal gedreht, über der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 186,38 € (−2,1 %: runde Zahl 200 $) · 181,42 € (−4,9 %: altes Hoch) · 174,02–175,54 € (−8,9 %: altes Hoch, Kurslücke). Widerstand darüber: 198,44 € (+4,2 %, 1,0 ATR) (nur Info).  
 Für AMD ist mit deinem Konto nicht einmal 1 Stück möglich (Risiko je Trade bzw. höchstens 25 % des Kontos je Position) – auslassen oder --bruchstuecke nutzen.  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+AMZN: How Walmart’s image makeover won over shoppers (CNN Business, 19.12. 15:10)  
 AMZN: Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week (Stocktwits, 19.12. 13:30)  
-AMZN: Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund (Motley Fool, 19.12. 11:17)  
-META: MarketBeat Week In Review - 12/14 - 12/18 (MarketBeat, 19.12. 13:00)  
-META: Meta's AI ambitions circle back to advertising (Axios, 19.12. 01:00)  
+META: Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill (TIKR, 19.12. 14:06)  
+META: Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done (TIKR, 19.12. 14:06)  
+AMD: Breakfast News: Two Fools Duel Over AMD (Motley Fool, 19.12. 13:50)  
 AMD: Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling (Investing.com, 19.12. 12:29)  
-AMD: OpenAI’s IPO Plans Are Good News for AMD. Here’s the Number That Matters (TIKR, 19.12. 10:59)  
-PLTR: MarketBeat Week In Review - 12/14 - 12/18 (MarketBeat, 19.12. 13:00)  
-PLTR: Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund (Motley Fool, 19.12. 11:17)  
+PLTR: Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys (Investor's Business Daily, 19.12. 14:03)  
+PLTR: Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits (Investor's Business Daily, 19.12. 14:00)  
+LLY: Eli Lilly Is Up 24% in a Year. Wells Fargo Sees Another 29% (TIKR, 19.12. 13:20)  
 LLY: Opinion: Pharma’s Giants Will Be “Vertically Integrated AI Companies” in 10 Years, per Elad Gil. Eli Lilly Should Worry (TIKR, 19.12. 12:18)  
-LLY: Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside (Benzinga, 19.12. 00:00)  
 Ausbruch ↑: Schluss über dem 20-Tage-Hoch mit 1,5-fachem Volumen, über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 EMA-Kreuz ↑: EMA 9 kreuzt heute die EMA 21 nach oben (neuer Aufwärtstrend), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 ATR-Ausbruch ↑: Schluss erstmals mehr als 2 ATR über der EMA 20 (Keltner-Kanal – Bewegung größer als das normale Schwanken), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
@@ -99,7 +99,7 @@ Lernregel: Ab 20 Trades wird eine Strategie pausiert, wenn sie im Schnitt mehr a
 
 Depotwert am 18.12.2026: 10.034,74 € (+0,3 %) · davon frei: 5.117,58 € · 4/7 Positionen, offenes Risiko 3,1 %  
 Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 10.570,47 € (+5,7 %)  
-Neu am 18.12.: keine Käufe oder Verkäufe.  
+Seit dem letzten Lauf gibt es keinen neuen fertigen Kurstag – nichts zu tun (Stand 18.12.2026).  
 Abgeschlossene Trades: 1 · Gewinner: 0 (0 %) · Summe -90,22 € · größter Rückgang 1,8 % · Kosten: Gebühren 0,00 € + Spread ca. 8,68 €  
 Zinsen aufs freie Geld bisher: 3,99 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
 Aufträge für Mo 21.12. (zur Eröffnung, nur bis zum Limit; die Stückzahl ergibt sich erst beim Kauf aus Depotwert, Risiko und freiem Geld): 🟢 PLTR Ausbruch ↑ Limit 195,68, Stop 166,06, Ziel 216,85 €  
