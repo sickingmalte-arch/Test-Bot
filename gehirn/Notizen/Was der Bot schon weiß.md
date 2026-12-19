@@ -3,7 +3,7 @@ tags: [lernen, forschung, uebersicht]
 ---
 # 🔬 Was der Bot schon weiß
 
-Stand: 14.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: 18.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz ändert der Bot nie. Zurück zur [[Start|Startseite]] · neue Ideen des Forschungs-Bots: [[Notizen/Forschung – Tagebuch]] · was der Bot aus den eigenen Trades lernt: [[Lehren]].
 
@@ -24,7 +24,7 @@ Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz 
 pie showData
     title Geprüfte Ideen
     "übernommen" : 6
-    "nicht übernommen" : 89
+    "nicht übernommen" : 90
 ```
 
 ## ✅ Steckt im Bot
@@ -131,6 +131,7 @@ pie showData
 | 52-Wochen-Hoch 2: nur kaufen ab 95 % des 52-Wochen-Hochs | −7,2 / −2,2 / −1,6 Pkt, Zufall meist besser | [[Notizen/Forschung – Tagebuch]] |
 | Sommerpause: keine neuen Käufe von Mai bis Oktober („Sell in May“) | −2,4 / −7,3 / −5,1 Pkt, halb so viele Trades bei gleicher Trefferquote, zufällige Pausen gleich gut | [[Notizen/Forschung – Tagebuch]] |
 | Ruhe vor dem Ausbruch: nur kaufen, wenn die Tagesspanne zuletzt kleiner war (Crabel, NR7) | −2,8 / −1,1 / −4,3 Pkt, 2015–21 mehr Rückgang, liegt mitten im Zufall; auf fairen S&P-500-Listen (14.12.) +0,5 / −0,9 / +1,2 Pkt, nur 5 / 2 / 5 von 8 Listen besser | [[Notizen/Forschung – Tagebuch]] |
+| Saison je Aktie: nicht kaufen in Monaten, in denen die Aktie früher meist schwächer lief (Heston & Sadka) | −4,5 / −1,1 / −1,4 Pkt, 2010–14 schlechter als jeder Zufall, gleiche Trefferquote bei weniger Gewinn je Trade; auf fairen S&P-500-Listen −2,2 / −1,1 / −2,2 Pkt, nur 1 / 2 / 3 von 8 Listen besser | [[Notizen/Forschung – Tagebuch]] |
 
 ## ℹ️ Nur zur Info – der Bot handelt nicht danach
 

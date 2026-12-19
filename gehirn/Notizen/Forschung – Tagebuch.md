@@ -11,6 +11,22 @@ Hier schreibt der Forschungs-Bot jede geprüfte Idee auf, auch die, die durchfal
 > - Übernommen wird nur, was überall hilft. Ideen, die nur sortieren oder auswählen, müssen zusätzlich den Zufall schlagen (Gegenprobe), weil schon die Reihenfolge die Rendite um bis zu ±2 Punkte im Jahr verschiebt.
 > - Eingebaut wird nur per Pull Request nach deinem „Ja“.
 
+## 18.12.2026 (Freitag) · Saison je Aktie: nicht kaufen in Monaten, in denen die Aktie früher meist schwächer lief
+
+**Idee** (Freitags-Idee aus der Forschung): Heston & Sadka (2008, *Journal of Financial Economics*) – Aktien, die in einem Kalendermonat gut liefen, laufen im selben Monat der Folgejahre wieder besser als andere, nachweisbar bis zu 20 Jahre zurück (US-Aktien 1963–2002). Für den Bot: Ein Kauf-Signal fällt weg, wenn die Aktie im selben Kalendermonat der Vorjahre (höchstens 10, mindestens 3, nur Jahre vor dem Signaljahr) im Mittel schwächer lief als in ihren übrigen Monaten. Vor dem Rechnen festgelegt: eine Variante; widerlegt, wenn sie in einem Zeitraum weniger bringt oder den Zufall nicht schlägt – auf der Watchlist oder auf den fairen Listen.
+
+**Stufe 1 – Watchlist:**
+
+| Rendite pro Jahr / größter Rückgang | 2010–2014 | 2015–2021 | 2022–2026 |
+|---|---:|---:|---:|
+| Jetziger Bot | +11,3 % / −14 % | +13,0 % / −17 % | +7,7 % / −16 % |
+| Saison je Aktie | +6,8 % / −11 % | +11,9 % / −17 % | +6,2 % / −13 % |
+| Zufällig gleich viele Signale weg (6 Läufe, nur Rendite) | +8,7 bis +12,1 % | +11,6 bis +14,5 % | +3,9 bis +9,1 % |
+
+**Stufe 2 – je Zeitraum 8 faire Listen aus dem damaligen S&P 500:** Unterschied je Liste im Mittel −2,2 / −1,1 / −2,2 Punkte, mehr Rendite nur in 1 / 2 / 3 von 8 Listen (Mitte: Bot +10,1 / +4,8 / +2,0 %, mit der Idee +8,2 / +2,2 / +1,0 % im Jahr; Rückgang −0,4 / +0,9 / −0,5 Punkte).
+
+**Ergebnis:** nicht übernommen, beide Stufen nicht bestanden. In allen drei Zeiträumen weniger Rendite (−4,5 / −1,1 / −1,4 Punkte), 2010–2014 sogar weniger als jede zufällige Auswahl. Es fällt rund ein Fünftel bis ein Viertel der Trades weg (87–103 statt 106–128 im Jahr). Die Trefferquote bleibt gleich (57–59 %), aber der Gewinn je Trade sinkt (0,09–0,13 statt 0,13–0,14 R). Der größte Rückgang ist 2010–2014 und 2022–2026 kleiner (−11 / −13 statt −14 / −16 %), 2015–2021 etwas größer; Rendite pro Rückgang ist zweimal schlechter und einmal gleich. Die Saison einer Aktie aus bis zu 10 Vorjahren hilft den kurzen Swing-Trades des Bots nicht. Rechenzeit für beide Stufen rund 6 Minuten bei GitHub.
+
 ## 14.12.2026 · Prüfstand jetzt mit zwei Stufen: auch auf fairen Aktienlisten
 
 **Wunsch des Besitzers.** Bisher rechnete der Prüfstand jede Idee nur mit der heutigen Watchlist. Die ist mit dem Wissen von heute gewählt (oft, weil die Aktien stark gestiegen sind) und sieht im Rückblick zu gut aus – mit zufälligen Aktien aus dem damaligen S&P 500 brachte der Bot am 06.11. nur +11,6 / +3,2 / +3,3 % im Jahr statt +13,3 / +11,9 / +8,1 %. Neu rechnet der Prüfstand jede Idee zusätzlich auf je 8 Zufallslisten pro Zeitraum mit 24 Aktien, die am Abend vor dem Start im S&P 500 waren (dieselben Listen wie am 06.11.). Vor dem Rechnen festgelegt: Stufe 2 besteht nur, wenn die Idee in jedem Zeitraum im Mittel mehr Rendite bringt, in mindestens 6 von 8 Listen besser ist, der größte Rückgang im Mittel höchstens 1 Punkt größer wird und sie (mit Gegenprobe) die beste von 6 Zufalls-Varianten schlägt. Übernommen werden kann nur, was beide Stufen besteht. An den Kaufregeln ändert sich nichts.
