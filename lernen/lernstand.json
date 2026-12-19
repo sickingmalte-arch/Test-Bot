@@ -1,12 +1,12 @@
 {
- "stand": "18.12.2026 11:36 Uhr",
+ "stand": "19.12.2026 03:25 Uhr",
  "tag": "2026-12-17",
  "monat": "2026-12",
  "aktien": 523,
  "anteil": 0.3,
  "schwelle": 0.5688093075556719,
  "warnungen": [
-  "Alte Kurse (nicht bis 17.12.2026) bei 1 Aktien: ARES – sie werden heute nicht gehandelt."
+  "Die Kurse vom 18.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 17.12.2026; der nächste Lauf holt sie nach."
  ],
  "gelernt": [
   {
@@ -452,31 +452,31 @@
   "fuenftel": [
    {
     "fuenftel": 1,
-    "R": -0.04622878311385503,
+    "R": -0.04622878231071094,
     "n": 4758,
     "treffer": 0.4810844892812106
    },
    {
     "fuenftel": 2,
-    "R": 0.02506019017269415,
+    "R": 0.025060189710059005,
     "n": 4758,
     "treffer": 0.5212274064733081
    },
    {
     "fuenftel": 3,
-    "R": -0.00606871908838678,
+    "R": -0.006068719343479805,
     "n": 4758,
     "treffer": 0.5065153425809164
    },
    {
     "fuenftel": 4,
-    "R": -0.020907726198011296,
+    "R": -0.020907726050465068,
     "n": 4758,
     "treffer": 0.5075662042875158
    },
    {
     "fuenftel": 5,
-    "R": -0.010195726734397845,
+    "R": -0.010195726840657043,
     "n": 4758,
     "treffer": 0.5220680958385876
    }
