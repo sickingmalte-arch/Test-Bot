@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=NFLX)
 
-**Stand Do 17.12. 2026:** BEOBACHTEN
+**Stand Fr 18.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Do 21.01.
 
 ## Übungsdepot

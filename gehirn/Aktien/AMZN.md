@@ -10,7 +10,7 @@ Branche: Konsum (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=AMZN)
 
-**Stand Do 17.12. 2026:** ⏸ WARTEN – Rücksetzer ↑ pausiert
+**Stand Fr 18.12. 2026:** 🟢 KAUFEN – EMA-Kreuz ↑ · Limit 250,30 · Stop 222,88 · Ziel 269,88 €
 **Nächste Quartalszahlen:** Do 04.02.
 
 ## Übungsdepot

@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=META)
 
-**Stand Do 17.12. 2026:** BEOBACHTEN
+**Stand Fr 18.12. 2026:** 🟢 KAUFEN – ATR-Ausbruch ↑ · Limit 675,87 · Stop 592,43 · Ziel 735,47 €
 **Nächste Quartalszahlen:** Mi 27.01.
 
 ## Übungsdepot

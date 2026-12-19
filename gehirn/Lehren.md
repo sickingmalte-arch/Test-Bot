@@ -97,7 +97,7 @@ Zu jedem Signal zählt der Bot die guten und schlechten Schlagzeilen der letzten
 | mehr schlechte | 3 | 33 % | -0,68 R |
 | gleich viele oder keine | 21 | 24 % | -0,49 R |
 
-- Gesammelt: 32 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).
+- Gesammelt: 36 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).
 
 ## Aus dem Übungsdepot (echte Vorwärts-Trades)
 

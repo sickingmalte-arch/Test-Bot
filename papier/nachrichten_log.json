@@ -222,5 +222,33 @@
   "strategie": "ruecksetzer_long",
   "gut": 0,
   "schlecht": 0
+ },
+ {
+  "tag": "2026-12-18",
+  "ticker": "AMD",
+  "strategie": "ema_kreuz_long",
+  "gut": 0,
+  "schlecht": 0
+ },
+ {
+  "tag": "2026-12-18",
+  "ticker": "AMZN",
+  "strategie": "ema_kreuz_long",
+  "gut": 0,
+  "schlecht": 0
+ },
+ {
+  "tag": "2026-12-18",
+  "ticker": "META",
+  "strategie": "atr_ausbruch_long",
+  "gut": 0,
+  "schlecht": 0
+ },
+ {
+  "tag": "2026-12-18",
+  "ticker": "PLTR",
+  "strategie": "ausbruch_long",
+  "gut": 0,
+  "schlecht": 0
  }
 ]

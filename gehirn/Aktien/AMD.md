@@ -10,7 +10,7 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=AMD)
 
-**Stand Do 17.12. 2026:** ⚠️ ÜBERHITZT – überhitzt – nur Info, Depot verkauft nicht
+**Stand Fr 18.12. 2026:** 🟢 KAUFEN – EMA-Kreuz ↑ (Konto zu klein) · Limit 495,00 · Stop 375,45 · Ziel 580,39 €
 **Nächste Quartalszahlen:** Di 02.02.
 
 ## Übungsdepot

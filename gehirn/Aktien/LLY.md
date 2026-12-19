@@ -10,7 +10,7 @@ Branche: Gesundheit (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=LLY)
 
-**Stand Do 17.12. 2026:** ⏸ WARTEN – RSI-2-Rücksetzer ↑ pausiert
+**Stand Fr 18.12. 2026:** ⏸ WARTEN – RSI-2-Rücksetzer ↑ pausiert
 **Nächste Quartalszahlen:** Mi 03.02.
 
 ## Übungsdepot
