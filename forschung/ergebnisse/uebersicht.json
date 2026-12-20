@@ -671,5 +671,17 @@
    -4.1
   ],
   "besteht": false
+ },
+ {
+  "datum": "2026-12-18",
+  "datei": "saison_gleicher_monat",
+  "name": "Saison je Aktie: nicht kaufen in Monaten, in denen die Aktie früher meist schwächer lief",
+  "urteil": "nicht überall besser · faire Listen: nicht besser",
+  "plus": [
+   -4.5,
+   -1.1,
+   -1.4
+  ],
+  "besteht": false
  }
 ]
