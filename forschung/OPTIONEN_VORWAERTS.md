@@ -1,17 +1,25 @@
 # 🔬 Vorwärts-Test: gedeckter Call am Kursziel mit echten Optionspreisen
 
-Letzte Messung: noch keine · Messungen: 0 · Eine Aussage gibt es ab 30.
+Letzte Messung: 21.12.2026 · Messungen: 4 · Eine Aussage gibt es ab 30.
 
 Frage aus dem Rückblick vom 18.11.2026: Kosten Calls am Kursziel so viel, wie die Kurse danach schwanken (Rechnung „günstig“, Schwankung der letzten 20 Tage ×1,0 – dann bringt der gedeckte Call nichts), oder ein Viertel mehr („teuer“, ×1,25 – dann +3 bis +4 Punkte im Jahr)? Gemessen wird werktags während der US-Börsenzeit an jedem Kauf-Auftrag des Übungsdepots: echter Call von Yahoo, kleinster Basispreis ab dem Kursziel, Verfall nah am Zeitstopp. Nur Messung, gehandelt wird nichts.
 
-**Ergebnis: Noch keine Aussage: 0 von 30 Messungen.**
+**Ergebnis: Noch keine Aussage: 4 von 30 Messungen.**
 
 | Kennzahl | Wert |
 |---|---:|
-| Messungen | 0 |
-| Echte Schwankung im Optionspreis ÷ Schwankung der letzten 20 Tage (Mitte) | – |
-| Echter Geldkurs ÷ Rechnung „günstig“ (Mitte) | – |
-| Anteil der Calls, deren Geldkurs mindestens die Rechnung „teuer“ erreicht | – |
+| Messungen | 4 |
+| Echte Schwankung im Optionspreis ÷ Schwankung der letzten 20 Tage (Mitte) | 0,66 |
+| Echter Geldkurs ÷ Rechnung „günstig“ (Mitte) | 0,33 |
+| Anteil der Calls, deren Geldkurs mindestens die Rechnung „teuer“ erreicht | 0 % |
 
+**Letzte Messungen:**
+
+| Tag | Aktie | Kurs | Ziel | Basis | Verfall | Geld / Brief | Rechnung günstig / teuer | Verhältnis |
+|---|---|---:|---:|---:|---|---:|---:|---:|
+| 21.12.2026 | META | 733,45 | 789,20 | 790,00 | 15.01.2027 | 7,30 / 7,50 | 17,95 / 26,63 | 0,66 |
+| 21.12.2026 | AMD | 499,29 | 622,79 | 630,00 | 15.01.2027 | 2,13 / 2,51 | 17,55 / 29,09 | 0,54 |
+| 21.12.2026 | AMZN | 268,53 | 289,60 | 290,00 | 15.01.2027 | 1,50 / 1,62 | 3,03 / 5,00 | 0,78 |
+| 21.12.2026 | PLTR | 205,99 | 231,35 | 240,00 | 15.01.2027 | 1,00 / 1,10 | 3,81 / 6,51 | 0,66 |
 
 Preise je Aktie in Dollar. Simulation mit Spielgeld, keine Anlageberatung.
