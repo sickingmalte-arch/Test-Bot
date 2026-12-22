@@ -10,11 +10,12 @@ Branche: Konsum (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=AMZN)
 
-**Stand Fr 18.12. 2026:** 🟢 KAUFEN – EMA-Kreuz ↑ · Limit 250,30 · Stop 222,88 · Ziel 269,88 €
+**Stand Mo 21.12. 2026:** ⚠️ ÜBERHITZT – überhitzt – nur Info, Depot verkauft nicht
 **Nächste Quartalszahlen:** Do 04.02.
 
 ## Übungsdepot
 
+- Offen: Long mit [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]] seit 2026-12-21
 - [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]] mit [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]] (Zeitstopp, 2026-12-04)
 
 ## Strategie-Tagebuch auf dieser Aktie

@@ -10,7 +10,7 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=CRWV)
 
-**Stand Fr 18.12. 2026:** BEOBACHTEN
+**Stand Mo 21.12. 2026:** 🟢 KAUFEN – EMA-Kreuz ↑ · Limit 53,80 · Stop 36,76 · Ziel 65,96 €
 **Nächste Quartalszahlen:** Do 25.02.
 
 ## Übungsdepot

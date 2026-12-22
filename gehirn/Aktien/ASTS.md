@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=ASTS)
 
-**Stand Fr 18.12. 2026:** BEOBACHTEN
+**Stand Mo 21.12. 2026:** ⚠️ ÜBERHITZT – überhitzt – nur Info, Depot verkauft nicht
 **Nächste Quartalszahlen:** Mo 01.03.
 
 ## Übungsdepot

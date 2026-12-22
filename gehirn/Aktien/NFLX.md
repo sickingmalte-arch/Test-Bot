@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=NFLX)
 
-**Stand Fr 18.12. 2026:** BEOBACHTEN
+**Stand Mo 21.12. 2026:** 🟢 KAUFEN – Squeeze-Ausbruch ↑ · Limit 59,98 · Stop 53,46 · Ziel 64,64 €
 **Nächste Quartalszahlen:** Do 21.01.
 
 ## Übungsdepot

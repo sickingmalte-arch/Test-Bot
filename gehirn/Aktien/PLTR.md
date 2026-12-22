@@ -10,12 +10,12 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
-**Stand Fr 18.12. 2026:** 🟢 KAUFEN – Ausbruch ↑ · Limit 194,56 · Stop 165,11 · Ziel 215,60 €
+**Stand Mo 21.12. 2026:** ⚠️ ÜBERHITZT – überhitzt – nur Info, Depot verkauft nicht
 **Nächste Quartalszahlen:** Mo 01.02.
 
 ## Übungsdepot
 
-- noch keine Trades
+- Offen: Long mit [[Strategien/Ausbruch Long|Ausbruch ↑]] seit 2026-12-21
 
 ## Strategie-Tagebuch auf dieser Aktie
 

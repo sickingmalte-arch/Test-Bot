@@ -10,12 +10,12 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=AMD)
 
-**Stand Fr 18.12. 2026:** 🟢 KAUFEN – EMA-Kreuz ↑ (Konto zu klein) · Limit 495,00 · Stop 375,45 · Ziel 580,39 €
+**Stand Mo 21.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Di 02.02.
 
 ## Übungsdepot
 
-- noch keine Trades
+- Offen: Long mit [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]] seit 2026-12-21
 
 ## Strategie-Tagebuch auf dieser Aktie
 

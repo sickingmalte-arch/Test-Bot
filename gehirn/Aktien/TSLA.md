@@ -10,7 +10,7 @@ Branche: Konsum (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=TSLA)
 
-**Stand Fr 18.12. 2026:** BEOBACHTEN
+**Stand Mo 21.12. 2026:** ⏸ WARTEN – MACD-Wende ↑ pausiert
 **Nächste Quartalszahlen:** Mi 27.01.
 
 ## Übungsdepot

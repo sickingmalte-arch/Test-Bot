@@ -250,5 +250,19 @@
   "strategie": "ausbruch_long",
   "gut": 0,
   "schlecht": 0
+ },
+ {
+  "tag": "2026-12-21",
+  "ticker": "CRWV",
+  "strategie": "ema_kreuz_long",
+  "gut": 0,
+  "schlecht": 0
+ },
+ {
+  "tag": "2026-12-21",
+  "ticker": "NFLX",
+  "strategie": "squeeze_long",
+  "gut": 0,
+  "schlecht": 0
  }
 ]

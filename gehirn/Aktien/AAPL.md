@@ -10,7 +10,7 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=AAPL)
 
-**Stand Fr 18.12. 2026:** BEOBACHTEN
+**Stand Mo 21.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Do 28.01.
 
 ## Übungsdepot
@@ -19,9 +19,9 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 165 Trades · Ø +0,12 R · Treffer 56 %
+- **Alle Strategien zusammen:** 166 Trades · Ø +0,12 R · Treffer 57 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 13 Trades · Ø +0,25 R · Treffer 69 %
-- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 27 Trades · Ø -0,06 R · Treffer 52 %
+- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 28 Trades · Ø -0,03 R · Treffer 54 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 11 Trades · Ø +0,12 R · Treffer 64 %
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 23 Trades · Ø +0,31 R · Treffer 57 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 25 Trades · Ø -0,14 R · Treffer 44 %
