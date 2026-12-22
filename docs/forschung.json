@@ -3,11 +3,11 @@
   "name": "Ohne Marktfilter",
   "beschreibung": "Wie das Übungsdepot, nur ohne Marktfilter: Es kauft Kauf-Signale auch dann, wenn der Nasdaq-100 unter seiner 200-Tage-Linie liegt. Wunsch des Besitzers vom 09.12.2026 („Der Bot darf wieder handeln“), weil das Übungsdepot seit Mitte November wegen des Filters nicht kauft. Das Übungsdepot behält den Filter (Kaufregeln eingefroren bis Ende Januar 2027). So zeigt der Vergleich live, ob der Filter hilft. Vorher lief hier „Lernmodell: beste Punktzahl zuerst“ (archiviert in forschung/experiment_archiv/).",
   "seit": "2026-12-08",
-  "bis": "2026-12-18",
-  "experiment_prozent": 0.35,
-  "papier_prozent": 0.05,
-  "depotwert": 10034.74,
-  "positionen": 4,
+  "bis": "2026-12-21",
+  "experiment_prozent": 0.85,
+  "papier_prozent": 0.08,
+  "depotwert": 10084.66,
+  "positionen": 5,
   "trades": 1,
   "gewinner": 0,
   "kurve": [
@@ -55,21 +55,15 @@
     "tag": "2026-12-18",
     "experiment": 0.35,
     "papier": 0.05
+   },
+   {
+    "tag": "2026-12-21",
+    "experiment": 0.85,
+    "papier": 0.08
    }
   ]
  },
  "ideen": [
-  {
-   "datum": "2026-11-23",
-   "datei": "max_effekt_relativ",
-   "name": "MAX-Effekt 2: kein Kauf nach einem Tagesplus von 3 ATR oder mehr im letzten Monat",
-   "urteil": "nicht überall besser",
-   "plus": [
-    -1.2,
-    1.1,
-    -0.7
-   ]
-  },
   {
    "datum": "2026-11-24",
    "datei": "marktfilter_spy",
@@ -167,6 +161,18 @@
     -2.8,
     -1.1,
     -4.1
+   ],
+   "besteht": false
+  },
+  {
+   "datum": "2026-12-18",
+   "datei": "saison_gleicher_monat",
+   "name": "Saison je Aktie: nicht kaufen in Monaten, in denen die Aktie früher meist schwächer lief",
+   "urteil": "nicht überall besser · faire Listen: nicht besser",
+   "plus": [
+    -4.5,
+    -1.1,
+    -1.4
    ],
    "besteht": false
   }
