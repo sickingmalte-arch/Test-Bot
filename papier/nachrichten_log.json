@@ -264,5 +264,12 @@
   "strategie": "squeeze_long",
   "gut": 0,
   "schlecht": 0
+ },
+ {
+  "tag": "2026-12-23",
+  "ticker": "TSLA",
+  "strategie": "ema_kreuz_long",
+  "gut": 0,
+  "schlecht": 0
  }
 ]

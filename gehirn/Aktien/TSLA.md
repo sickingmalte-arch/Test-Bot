@@ -10,7 +10,7 @@ Branche: Konsum (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=TSLA)
 
-**Stand Mo 21.12. 2026:** ⏸ WARTEN – MACD-Wende ↑ pausiert
+**Stand Mi 23.12. 2026:** 🟢 KAUFEN – EMA-Kreuz ↑ (vorläufig) · Limit 375,60 · Stop 318,28 · Ziel 416,54 €
 **Nächste Quartalszahlen:** Mi 27.01.
 
 ## Übungsdepot
