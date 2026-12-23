@@ -1,12 +1,13 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 22.12.2026 12:38 Uhr · Kurse bis 21.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 23.12.2026 04:27 Uhr · Kurse bis 21.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
 ## ⚠️ Daten
 
 - ⚠️ Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).
+- ⚠️ Die Kurse vom 22.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 21.12.2026; der nächste Lauf holt sie nach.
 - ⚠️ Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort.
 
 ## 📋 Kauf-Signale vom 21.12.2026 mit Punktzahl
@@ -28,31 +29,31 @@ Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = 
 |---|---|---:|---:|---|
 | CRWV | EMA-Kreuz | 69 % | 97 | ✅ |
 | PEG | Rücksetzer | 67 % | 95 | ✅ |
-| DG | Rücksetzer | 67 % | 95 | ✅ |
 | HSIC | MACD-Wende | 67 % | 95 | ✅ |
+| DG | Rücksetzer | 67 % | 95 | ✅ |
 | NDSN | Rücksetzer | 67 % | 95 | ✅ |
 | VRSK | Rücksetzer | 66 % | 95 | ✅ |
 | NOC | Rücksetzer | 66 % | 94 | ✅ |
 | ARM | EMA-Kreuz | 66 % | 94 | ✅ |
 | MCD | Rücksetzer | 66 % | 94 | ✅ |
-| UHS | EMA-Kreuz | 65 % | 93 | ✅ |
+| UHS | EMA-Kreuz | 65 % | 94 | ✅ |
 | ZTS | Rücksetzer | 65 % | 93 | ✅ |
 | EW | Rücksetzer | 65 % | 93 | ✅ |
-| CAH | Rücksetzer | 65 % | 93 | ✅ |
 | PG | Rücksetzer | 65 % | 93 | ✅ |
+| CAH | Rücksetzer | 65 % | 93 | ✅ |
 | VTR | MACD-Wende | 65 % | 92 | ✅ |
 
 ## 🧠 Was das Modell gelernt hat
 
 Modell für 2026-12: trainiert am Monatsanfang mit **482.625 abgeschlossenen gedachten Trades** (alle Kauf-Signale aller Aktien seit 2008, Ergebnis bekannt bis 2026-11-30).
 
-**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23831 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
+**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23767 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
 
 | Punktzahl | Trefferquote | Ø Ergebnis |
 |---|---:|---:|
 | bestes Fünftel | 52 % | -0,01 R |
 | 2. Fünftel | 51 % | -0,02 R |
-| Mitte | 51 % | -0,01 R |
+| Mitte | 51 % | -0,00 R |
 | 4. Fünftel | 52 % | +0,03 R |
 | schlechtestes Fünftel | 48 % | -0,05 R |
 
@@ -77,7 +78,7 @@ Trennschärfe (AUC): 0,52 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Bö
 
 ## 🔎 Häufigste Fehler
 
-Alle gedachten Trades der letzten 12 Monate: 24863 Signale, davon verloren 49 %. Von den 7186 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
+Alle gedachten Trades der letzten 12 Monate: 24934 Signale, davon verloren 49 %. Von den 7162 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
 
 | Warum verloren? | bei allen Signalen | bei ✅ |
 |---|---:|---:|
