@@ -80,9 +80,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1059 | 56 % | +0,11 R |
-| bärisches Kerzenmuster am Signaltag | 594 | 58 % | +0,13 R |
-| kein Kerzenmuster | 1721 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1057 | 56 % | +0,11 R |
+| bärisches Kerzenmuster am Signaltag | 591 | 58 % | +0,13 R |
+| kein Kerzenmuster | 1726 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
