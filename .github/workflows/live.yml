@@ -8,8 +8,10 @@
 # Kette statt Zeitplan: GitHub lässt geplante Läufe oft aus (am 26.10.2026 kam von 48 geplanten Live-Läufen nur einer,
 # am 24.10. von drei Morgen-Terminen nur der letzte). Deshalb startet jeder Lauf am Ende selbst den nächsten (Job
 # „weiter“): Mo–Fr von 12 bis 22 Uhr etwa alle 15 Minuten, dazwischen wartet er – höchstens 4¾ Stunden am Stück, dann
-# startet ein neuer Lauf und wartet weiter. Di–Sa um 6:47 UTC stößt die Kette auch den Morgen-Lauf an (der rechnet nur,
-# wenn es heute noch keinen vollständigen Bericht gibt). Anhalten: Actions → Live-Kurse → „…“ → Disable workflow.
+# startet ein neuer Lauf und wartet weiter. Di–Sa um 6:47 UTC stößt die Kette auch den Morgen-Lauf an, um 9:17 und
+# 11:17 UTC noch einmal (die Ersatz-Termine aus swing-bot.yml – GitHub startete sie am 22.12.2026 erst nach dem
+# US-Börsenstart). Der Lauf rechnet nur, wenn es heute noch keinen vollständigen Bericht gibt, also z. B. wenn Yahoo
+# die Kurse um 6:47 noch nicht hatte. Anhalten: Actions → Live-Kurse → „…“ → Disable workflow.
 name: Live-Kurse
 
 on:
@@ -180,15 +182,24 @@ jobs:
                       return max(ab, start)
 
           def morgen_termin(ab):
-              """Nächster Morgen-Lauf ab 'ab': Di–Sa um 6:47 UTC (wie der Zeitplan in swing-bot.yml)."""
+              """Nächster Anstoß des Morgen-Laufs ab 'ab': Di–Sa um 6:47, 9:17 und 11:17 UTC (wie der Zeitplan in
+              swing-bot.yml). Ist der Bericht von heute schon vollständig, ist der Lauf nach wenigen Sekunden fertig."""
               for i in range(8):
                   tag = (ab + dt.timedelta(days=i)).date()
-                  if 1 <= tag.weekday() <= 5 and dt.datetime.combine(tag, dt.time(6, 47), U) >= ab:
-                      return dt.datetime.combine(tag, dt.time(6, 47), U)
+                  if 1 <= tag.weekday() <= 5:
+                      for uhr in (dt.time(6, 47), dt.time(9, 17), dt.time(11, 17)):
+                          if dt.datetime.combine(tag, uhr, U) >= ab:
+                              return dt.datetime.combine(tag, uhr, U)
 
-          ziel, art = min((live_termin(jetzt + dt.timedelta(minutes=13)), "live"), (morgen_termin(jetzt), "morgen"))
+          live, morgen = live_termin(jetzt + dt.timedelta(minutes=13)), morgen_termin(jetzt)
+          # 11:17 UTC liegt im Live-Fenster: Damit der Termin nicht zwischen zwei Live-Läufe fällt (der nächste Lauf
+          # käme erst danach), wartet die Kette bis zu ihm, wenn er höchstens 10 Minuten nach dem nächsten Live-Termin
+          # liegt – und holt dann auch gleich die Live-Kurse.
+          ziel, art = (morgen, "morgen") if morgen <= live + dt.timedelta(minutes=10) else (live, "live")
           if ziel - jetzt > dt.timedelta(hours=4, minutes=45):  # plus Wiederholen bei Störungen: unter dem Zeitlimit
-              ziel, art = jetzt + dt.timedelta(hours=4, minutes=45), "warten"
+              # Höchstens die halbe Zeit bis zum Termin warten: Sonst endete das Warten manchmal kurz vor 6:47 Uhr, der
+              # nächste Lauf rechnete erst danach, und der Termin war verpasst.
+              ziel, art = jetzt + min(dt.timedelta(hours=4, minutes=45), (ziel - jetzt) / 2), "warten"
           print(f"Nächster Lauf: {ziel.astimezone(B):%a %d.%m. %H:%M} Uhr deutscher Zeit ({art})")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"sekunden={max(0, int((ziel - jetzt).total_seconds()))}\nart={art}\n")
