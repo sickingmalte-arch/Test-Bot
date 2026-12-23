@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Mi 23.12.2026 17:42 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Mi 23.12.2026 18:57 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 23.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0677 $
+## 📈 SWING-SCANNER · Daten bis 23.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0678 $
 
 1× 🟢 KAUFEN · 2× ⚠️ ÜBERHITZT · 21× BEOBACHTEN  
 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mo 21.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).  
@@ -11,35 +11,35 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 
 | Ticker | Signal | Strategie | Kurs | Limit | Stop | Ziel | CRV | Stück | Einsatz | Risiko | Zahlen | News |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | 🟢 KAUFEN | EMA-Kreuz ↑ (vorläufig) | 367,52 | 375,71 | 318,38 | 416,65 | 1,0 | 2 | 735 | 98 | Mi 27.01. |  |
-| [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | ⚠️ ÜBERHITZT | überhitzt – nur Info, Depot verkauft nicht | 60,33 | – | – | – | – | – | – | – | Do 21.01. |  |
-| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | ⚠️ ÜBERHITZT | überhitzt – nur Info, Depot verkauft nicht | 253,78 | – | – | – | – | – | – | – | Do 04.02. |  |
-| [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 70,65 | – | – | – | – | – | – | – | Di 02.03. |  |
-| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 12,19 | – | – | – | – | – | – | – | Mo 01.03. |  |
-| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 73,35 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | BEOBACHTEN |  | 258,65 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [CRWV](https://www.tradingview.com/chart/?symbol=CRWV) | BEOBACHTEN |  | 50,16 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [NBIS](https://www.tradingview.com/chart/?symbol=NBIS) | BEOBACHTEN |  | 87,40 | – | – | – | – | – | – | – | Do 11.02. |  |
-| [MELI](https://www.tradingview.com/chart/?symbol=MELI) | BEOBACHTEN |  | 1.420,27 | – | – | – | – | – | – | – | Do 25.02. |  |
-| [IREN](https://www.tradingview.com/chart/?symbol=IREN) | BEOBACHTEN |  | 11,49 | – | – | – | – | – | – | – | Do 04.02. |  |
-| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | BEOBACHTEN |  | 319,68 | – | – | – | – | – | – | – | Do 28.01. |  |
-| [ASTS](https://www.tradingview.com/chart/?symbol=ASTS) | BEOBACHTEN |  | 27,13 | – | – | – | – | – | – | – | Mo 01.03. |  |
-| [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | BEOBACHTEN |  | 12,17 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [NVDA](https://www.tradingview.com/chart/?symbol=NVDA) | BEOBACHTEN |  | 127,21 | – | – | – | – | – | – | – | Mi 24.02. |  |
-| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | BEOBACHTEN |  | 429,05 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [META](https://www.tradingview.com/chart/?symbol=META) | BEOBACHTEN |  | 680,83 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | BEOBACHTEN |  | 270,04 | – | – | – | – | – | – | – | Mi 03.02. |  |
-| [AMD](https://www.tradingview.com/chart/?symbol=AMD) | BEOBACHTEN |  | 444,73 | – | – | – | – | – | – | – | Di 02.02. |  |
-| [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | BEOBACHTEN |  | 194,95 | – | – | – | – | – | – | – | Mo 01.02. |  |
-| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | BEOBACHTEN |  | 288,46 | – | – | – | – | – | – | – | Do 14.01. |  |
-| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | BEOBACHTEN |  | 1.242,60 | – | – | – | – | – | – | – | Mi 03.02. |  |
-| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 149,46 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 980,25 | – | – | – | – | – | – | – | Do 04.03. |  |
+| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | 🟢 KAUFEN | EMA-Kreuz ↑ (vorläufig) | 369,12 | 377,35 | 319,73 | 418,50 | 1,0 | 2 | 738 | 99 | Mi 27.01. |  |
+| [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | ⚠️ ÜBERHITZT | überhitzt – nur Info, Depot verkauft nicht | 60,47 | – | – | – | – | – | – | – | Do 21.01. |  |
+| [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | ⚠️ ÜBERHITZT | überhitzt – nur Info, Depot verkauft nicht | 254,51 | – | – | – | – | – | – | – | Do 04.02. |  |
+| [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 70,94 | – | – | – | – | – | – | – | Di 02.03. |  |
+| [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 12,32 | – | – | – | – | – | – | – | Mo 01.03. |  |
+| [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 73,25 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [INTU](https://www.tradingview.com/chart/?symbol=INTU) | BEOBACHTEN |  | 258,79 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [CRWV](https://www.tradingview.com/chart/?symbol=CRWV) | BEOBACHTEN |  | 51,21 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [NBIS](https://www.tradingview.com/chart/?symbol=NBIS) | BEOBACHTEN |  | 87,85 | – | – | – | – | – | – | – | Do 11.02. |  |
+| [MELI](https://www.tradingview.com/chart/?symbol=MELI) | BEOBACHTEN |  | 1.421,95 | – | – | – | – | – | – | – | Do 25.02. |  |
+| [IREN](https://www.tradingview.com/chart/?symbol=IREN) | BEOBACHTEN |  | 11,59 | – | – | – | – | – | – | – | Do 04.02. |  |
+| [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | BEOBACHTEN |  | 320,04 | – | – | – | – | – | – | – | Do 28.01. |  |
+| [ASTS](https://www.tradingview.com/chart/?symbol=ASTS) | BEOBACHTEN |  | 26,96 | – | – | – | – | – | – | – | Mo 01.03. |  |
+| [SOFI](https://www.tradingview.com/chart/?symbol=SOFI) | BEOBACHTEN |  | 12,22 | – | – | – | – | – | – | – | Fr 29.01. |  |
+| [NVDA](https://www.tradingview.com/chart/?symbol=NVDA) | BEOBACHTEN |  | 129,12 | – | – | – | – | – | – | – | Mi 24.02. |  |
+| [MSFT](https://www.tradingview.com/chart/?symbol=MSFT) | BEOBACHTEN |  | 429,02 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [META](https://www.tradingview.com/chart/?symbol=META) | BEOBACHTEN |  | 685,19 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | BEOBACHTEN |  | 270,39 | – | – | – | – | – | – | – | Mi 03.02. |  |
+| [AMD](https://www.tradingview.com/chart/?symbol=AMD) | BEOBACHTEN |  | 446,09 | – | – | – | – | – | – | – | Di 02.02. |  |
+| [PLTR](https://www.tradingview.com/chart/?symbol=PLTR) | BEOBACHTEN |  | 194,09 | – | – | – | – | – | – | – | Mo 01.02. |  |
+| [JPM](https://www.tradingview.com/chart/?symbol=JPM) | BEOBACHTEN |  | 289,27 | – | – | – | – | – | – | – | Do 14.01. |  |
+| [LLY](https://www.tradingview.com/chart/?symbol=LLY) | BEOBACHTEN |  | 1.240,92 | – | – | – | – | – | – | – | Mi 03.02. |  |
+| [XOM](https://www.tradingview.com/chart/?symbol=XOM) | BEOBACHTEN |  | 149,31 | – | – | – | – | – | – | – | Fr 29.01. |  |
+| [COST](https://www.tradingview.com/chart/?symbol=COST) | BEOBACHTEN |  | 981,09 | – | – | – | – | – | – | – | Do 04.03. |  |
 
-🟢 1. TSLA · EMA-Kreuz ↑ (vorläufig): Am Do 24.12. ab 15:30 Uhr (US-Börsenstart) 2 Stück kaufen, Limit 375,71 € (höchster Kaufkurs). Sofort Stop 318,38 € setzen, Ziel 416,65 €. Greift der Stop, verlierst du ca. 98 € (bei Einstieg zum Limit bis 115 €, bei Kurslücken mehr). Spätestens Mo 25.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 41 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Bullish Harami (bullisch), Hanging Man (bärisch) – gedachte Trades mit so einem Muster bisher 58 % im Plus. Boden 321,82 € (14,2 % unter dem Kurs, 2,8 ATR, 3-mal gedreht, unter der 200-Tage-Linie; Stop darunter). Unterstützung darunter: 359,69–363,93 € (−1,6 %: altes Hoch 3×) · 352,75 € (−4,2 %: viel Handel) · 343,26–345,23 € (−6,8 %: großes Wendetief, viel Handel, altes Hoch). Widerstand darüber: 403,21 € (+9,7 %, 2,2 ATR) (nur Info).  
+🟢 1. TSLA · EMA-Kreuz ↑ (vorläufig): Am Do 24.12. ab 15:30 Uhr (US-Börsenstart) 2 Stück kaufen, Limit 377,35 € (höchster Kaufkurs). Sofort Stop 319,73 € setzen, Ziel 418,50 €. Greift der Stop, verlierst du ca. 99 € (bei Einstieg zum Limit bis 115 €, bei Kurslücken mehr). Spätestens Mo 25.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 41 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Kerzenmuster: Bullish Harami (bullisch), Hanging Man (bärisch) – gedachte Trades mit so einem Muster bisher 58 % im Plus. Boden 321,78 € (14,7 % unter dem Kurs, 2,9 ATR, 3-mal gedreht, unter der 200-Tage-Linie; Stop darunter). Unterstützung darunter: 368,56 € (−0,1 %: viel Handel) · 359,65–363,89 € (−2,0 %: altes Hoch 3×) · 352,71 € (−4,7 %: viel Handel). Widerstand darüber: 403,16 € (+9,2 %, 2,1 ATR) (nur Info).  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
 TSLA: Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally (Yahoo Finance, 23.12. 10:30)  
-TSLA: ‘Tesla Went From Zero to 2M Cars/Year,’ Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year (24/7 Wall St., 23.12. 17:04)  
+TSLA: Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One. (Motley Fool, 23.12. 18:49)  
 EMA-Kreuz ↑: EMA 9 kreuzt heute die EMA 21 nach oben (neuer Aufwärtstrend), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 ⚠️ ÜBERHITZT = RSI über 70 oder Kurs am oberen Bollinger-Band (mit Shorts auch das Gegenstück: überverkauft). Nur Info – das Übungsdepot verkauft nicht danach: Im Test über 16 Jahre brachte Verkaufen bei überhitzt bis zu 5,6 Prozentpunkte weniger Rendite pro Jahr, weil die Gewinner früh verkauft werden und die Verlierer trotzdem bis zum Stop laufen. Auch den Stop nachziehen oder am Ziel nur die Hälfte verkaufen war schlechter. Der Bot verkauft am Stop, am Ziel, vor Quartalszahlen oder nach 20 Handelstagen.  
@@ -86,7 +86,7 @@ Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 10.639,99 € (+6,4 %)
 Seit dem letzten Lauf gibt es keinen neuen fertigen Kurstag – nichts zu tun (Stand 21.12.2026).  
 Abgeschlossene Trades: 1 · Gewinner: 0 (0 %) · Summe -90,22 € · größter Rückgang 1,8 % · Kosten: Gebühren 0,00 € + Spread ca. 9,26 €  
 Zinsen aufs freie Geld bisher: 4,83 € · zurzeit 2,00 % im Jahr (Einlagesatz der EZB 2,50 % minus 0,5 Punkte)  
-Aufträge für Di 22.12. (zur Eröffnung, nur bis zum Limit; die Stückzahl ergibt sich erst beim Kauf aus Depotwert, Risiko und freiem Geld): 🟢 NFLX Squeeze-Ausbruch ↑ Limit 60,00, Stop 53,48, Ziel 64,66 €  
+Aufträge für Di 22.12. (zur Eröffnung, nur bis zum Limit; die Stückzahl ergibt sich erst beim Kauf aus Depotwert, Risiko und freiem Geld): 🟢 NFLX Squeeze-Ausbruch ↑ Limit 60,00, Stop 53,48, Ziel 64,65 €  
 Die Eröffnung am Di 22.12. ist schon gelaufen: Das Papier-Depot bucht einen Tag erst, wenn er für alle Werte fertig ist – also beim nächsten Lauf nach dem Handelstag (am besten am Morgen danach).  
 Die Aufträge stammen vom letzten fertigen Kurstag und berücksichtigen die offenen Positionen und das Geld des Papier-Depots – sie können deshalb vom Handelsplan oben (für ein leeres Konto) abweichen.  
 Nicht möglich: CRWV – schon 2 aus derselben Branche im Depot, erlaubt sind 2. Verkauft wird erst nach der Eröffnung, deshalb verfallen diese Signale.  
