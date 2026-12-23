@@ -19,9 +19,9 @@ Branche: Gesundheit (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 154 Trades · Ø +0,14 R · Treffer 57 %
+- **Alle Strategien zusammen:** 153 Trades · Ø +0,15 R · Treffer 58 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 25 Trades · Ø +0,29 R · Treffer 64 %
-- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 25 Trades · Ø +0,03 R · Treffer 52 %
+- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 24 Trades · Ø +0,08 R · Treffer 54 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 6 Trades · Ø -0,23 R · Treffer 33 %
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 17 Trades · Ø -0,04 R · Treffer 47 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 23 Trades · Ø +0,22 R · Treffer 65 %

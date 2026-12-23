@@ -28,7 +28,7 @@ flowchart TB
     s2 ~~~ s7
     s3 ~~~ s8
   end
-  tb["📓 Tagebuch<br/>3.375 gedachte Trades"]
+  tb["📓 Tagebuch<br/>3.374 gedachte Trades"]
   sig["🎯 Signale heute<br/>2 kaufen · 2 warten<br/>3 überhitzt"]
   depot["📒 Übungsdepot<br/>9.825 € (-1,7 %)<br/>4 offen"]
   lehren["🎓 Lehren<br/>13 abgeschlossene Trades"]
@@ -72,7 +72,7 @@ flowchart TB
 
 - 9.825,34 € (-1,7 % seit 2026-10-20) · 4 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
 - Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
-- Rückblick 12 Monate: +5,4 % (alle Aktien kaufen und halten: -2,3 %)
+- Rückblick 12 Monate: +4,6 % (alle Aktien kaufen und halten: -2,3 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 

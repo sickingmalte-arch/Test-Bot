@@ -35,14 +35,14 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3375 Trades · Ø +0,11 R · Treffer 57 %
+- Insgesamt: 3374 Trades · Ø +0,11 R · Treffer 57 %
 - Ziel: 1084× (32 %), Ø +0,92 R
 - Zeitstopp: 798× (24 %), Ø +0,03 R
 - Stop: 662× (20 %), Ø -0,99 R
 - vor Quartalszahlen: 553× (16 %), Ø -0,00 R
 - Ziel (Kurslücke): 149× (4 %), Ø +1,09 R
-- Stop (Kurslücke): 129× (4 %), Ø -1,12 R
-- Long: 3375 Trades · Ø +0,11 R · Treffer 57 %
+- Stop (Kurslücke): 128× (4 %), Ø -1,12 R
+- Long: 3374 Trades · Ø +0,11 R · Treffer 57 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -67,11 +67,11 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
 | unter 30 % | 626 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1255 | 35 % | 41 % | 56 % | +0,09 R |
+| 30–40 % | 1254 | 35 % | 41 % | 56 % | +0,09 R |
 | 40–50 % | 980 | 45 % | 48 % | 57 % | +0,14 R |
 | ab 50 % | 508 | 55 % | 50 % | 56 % | +0,11 R |
 
-- Zusammen: 3369 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3368 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 56 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -81,7 +81,7 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
 | bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1056 | 56 % | +0,11 R |
-| bärisches Kerzenmuster am Signaltag | 593 | 58 % | +0,13 R |
+| bärisches Kerzenmuster am Signaltag | 592 | 58 % | +0,13 R |
 | kein Kerzenmuster | 1726 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
@@ -122,7 +122,7 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 
 ### Häufigste Fehler aller Kauf-Signale (12 Monate)
 
-Von 24863 gedachten Trades verloren 49 %; von den 7186 mit der besten Punktzahl 49 %.
+Von 24934 gedachten Trades verloren 49 %; von den 7162 mit der besten Punktzahl 49 %.
 
 - Branche schwach: 14 % aller Signale · bei den besten 16 %
 - Zeitstopp ohne Schwung: 13 % aller Signale · bei den besten 14 %
