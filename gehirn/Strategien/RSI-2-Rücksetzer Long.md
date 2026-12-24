@@ -7,14 +7,14 @@ tags:
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # RSI-2-Rücksetzer ↑
 
-**Status:** ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,09 R)
+**Status:** ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,06 R)
 
 **Regel:** RSI(2) unter 10 über der 200-Tage-Linie (kurzer Rücksetzer im langen Aufwärtstrend). Stop −2,5 ATR, Ziel +2 ATR – braucht etwa 56 % Treffer
 
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
-- Letzte 60 Trades: Ø -0,09 R · Treffer 47 % · ± Zufall 0,21 R
-- Ganze Geschichte: 537 Trades · Ø +0,08 R · Treffer 57 %
+- Letzte 60 Trades: Ø -0,06 R · Treffer 48 % · ± Zufall 0,21 R
+- Ganze Geschichte: 538 Trades · Ø +0,08 R · Treffer 57 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
@@ -23,7 +23,7 @@ tags:
 - Stop: 123× (23 %), Ø -1,00 R
 - Zeitstopp: 73× (14 %), Ø -0,08 R
 - vor Quartalszahlen: 68× (13 %), Ø -0,13 R
-- Ziel (Kurslücke): 31× (6 %), Ø +1,00 R
+- Ziel (Kurslücke): 32× (6 %), Ø +1,00 R
 - Stop (Kurslücke): 20× (4 %), Ø -1,16 R
 
 ### Rangliste der Aktien (ab 5 Trades, nach Ø R)

@@ -15,7 +15,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Übungsdepot
 
-- noch keine Trades
+- Offen: Long mit [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]] seit 2026-12-22
 
 ## Strategie-Tagebuch auf dieser Aktie
 

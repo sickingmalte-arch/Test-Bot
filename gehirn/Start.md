@@ -4,7 +4,7 @@ typ: "start"
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # 🧠 Gehirn des Swing-Bots
 
-Stand: Kurse bis Mi 23.12.2026 (vorläufig) · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: Kurse bis Mi 23.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 ```mermaid
 flowchart TB
@@ -15,7 +15,7 @@ flowchart TB
   subgraph KERN["🧠 9 Strategien · 5 aktiv"]
     direction TB
     s0["✅ Ausbruch ↑<br/>Ø -0,09 R"]
-    s1["⏸ RSI-2-Rücksetzer ↑<br/>Ø -0,09 R"]
+    s1["⏸ RSI-2-Rücksetzer ↑<br/>Ø -0,06 R"]
     s2["✅ Gegenbewegung ↑<br/>Ø +0,23 R"]
     s3["⏸ MACD-Wende ↑<br/>Ø -0,12 R"]
     s4["⏸ Rücksetzer ↑<br/>Ø -0,11 R"]
@@ -28,9 +28,9 @@ flowchart TB
     s2 ~~~ s7
     s3 ~~~ s8
   end
-  tb["📓 Tagebuch<br/>3.374 gedachte Trades"]
-  sig["🎯 Signale heute<br/>1 kaufen · 0 warten<br/>2 überhitzt"]
-  depot["📒 Übungsdepot<br/>9.825 € (-1,7 %)<br/>4 offen"]
+  tb["📓 Tagebuch<br/>3.375 gedachte Trades"]
+  sig["🎯 Signale heute<br/>0 kaufen · 0 warten<br/>1 überhitzt"]
+  depot["📒 Übungsdepot<br/>9.847 € (-1,5 %)<br/>6 offen"]
   lehren["🎓 Lehren<br/>13 abgeschlossene Trades"]
   kurse --> KERN
   termine -->|Sperre| KERN
@@ -65,14 +65,14 @@ flowchart TB
 
 ## Heute: [[Tage/2026-12-23]] · Diese Woche: [[Wochen/2026-W52|Woche 52]]
 
-- Signale: [[Aktien/TSLA|TSLA]] (🟢 KAUFEN) – vorläufig
-- 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mo 21.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).
+- Signale: keine
+- 🔴 Markt: Nasdaq-100 (QQQ) schloss am Di 22.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).
 
 ## Übungsdepot
 
-- 9.825,34 € (-1,7 % seit 2026-10-20) · 4 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
+- 9.846,75 € (-1,5 % seit 2026-10-20) · 6 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
 - Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
-- Rückblick 12 Monate: -4,7 % (alle Aktien kaufen und halten: -2,3 %)
+- Rückblick 12 Monate: -4,3 % (alle Aktien kaufen und halten: -1,8 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 
