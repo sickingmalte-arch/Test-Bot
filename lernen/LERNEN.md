@@ -1,56 +1,51 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 24.12.2026 04:30 Uhr · Kurse bis 22.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 24.12.2026 12:33 Uhr · Kurse bis 23.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
 ## ⚠️ Daten
 
 - ⚠️ Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).
-- ⚠️ Die Kurse vom 23.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 22.12.2026; der nächste Lauf holt sie nach.
 - ⚠️ Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort.
 
-## 📋 Kauf-Signale vom 22.12.2026 mit Punktzahl
+## 📋 Kauf-Signale vom 23.12.2026 mit Punktzahl
 
 Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = besser als so viel Prozent der Signale der 12 Monate davor. ✅ = unter den besten 30 % (Kauf-Schwelle diesen Monat: 57 %).
 
-**Deine Watchlist** (nur aus ihr kauft der Bot):
+Keine Kauf-Signale in der Watchlist.
+
+**Ganzer Markt – die 15 besten von 98 Signalen** (nur zum Lernen und Vergleichen):
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| TSLA | EMA-Kreuz | 69 % | 97 | ✅ |
-
-**Ganzer Markt – die 15 besten von 77 Signalen** (nur zum Lernen und Vergleichen):
-
-| Aktie | Strategie | Punktzahl | Rang | |
-|---|---|---:|---:|---|
-| CMS | Rücksetzer | 77 % | 100 | ✅ |
-| ESS | Trendlinien-Ausbruch | 76 % | 100 | ✅ |
-| DTE | Rücksetzer | 76 % | 100 | ✅ |
-| BRK-B | MACD-Wende | 75 % | 99 | ✅ |
-| INVH | Rücksetzer | 75 % | 99 | ✅ |
+| DUK | Rücksetzer | 75 % | 100 | ✅ |
+| ESS | MACD-Wende | 75 % | 99 | ✅ |
 | O | Rücksetzer | 75 % | 99 | ✅ |
+| CMS | Rücksetzer | 74 % | 99 | ✅ |
+| WEC | Rücksetzer | 74 % | 99 | ✅ |
 | MO | Rücksetzer | 74 % | 99 | ✅ |
-| EXR | Rücksetzer | 74 % | 99 | ✅ |
-| NDSN | Rücksetzer | 74 % | 99 | ✅ |
-| T | Squeeze-Ausbruch | 74 % | 99 | ✅ |
-| MAA | Squeeze-Ausbruch | 73 % | 99 | ✅ |
-| HSIC | Rücksetzer | 73 % | 99 | ✅ |
-| PEP | Rücksetzer | 73 % | 99 | ✅ |
-| PLD | Squeeze-Ausbruch | 73 % | 99 | ✅ |
-| HUM | Rücksetzer | 73 % | 99 | ✅ |
+| INVH | MACD-Wende | 74 % | 99 | ✅ |
+| VMRK | MACD-Wende | 73 % | 99 | ✅ |
+| KIM | Rücksetzer | 73 % | 99 | ✅ |
+| HSIC | Rücksetzer | 72 % | 99 | ✅ |
+| CLX | RSI-2-Rücksetzer | 72 % | 99 | ✅ |
+| XEL | Rücksetzer | 72 % | 99 | ✅ |
+| T | ATR-Ausbruch | 72 % | 99 | ✅ |
+| MDT | Trendlinien-Ausbruch | 72 % | 99 | ✅ |
+| BXP | MACD-Wende | 72 % | 99 | ✅ |
 
 ## 🧠 Was das Modell gelernt hat
 
 Modell für 2026-12: trainiert am Monatsanfang mit **482.625 abgeschlossenen gedachten Trades** (alle Kauf-Signale aller Aktien seit 2008, Ergebnis bekannt bis 2026-11-30).
 
-**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23825 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
+**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23885 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
 
 | Punktzahl | Trefferquote | Ø Ergebnis |
 |---|---:|---:|
 | bestes Fünftel | 52 % | -0,01 R |
 | 2. Fünftel | 51 % | -0,02 R |
-| Mitte | 51 % | -0,00 R |
+| Mitte | 51 % | -0,01 R |
 | 4. Fünftel | 52 % | +0,03 R |
 | schlechtestes Fünftel | 48 % | -0,05 R |
 
@@ -75,7 +70,7 @@ Trennschärfe (AUC): 0,52 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Bö
 
 ## 🔎 Häufigste Fehler
 
-Alle gedachten Trades der letzten 12 Monate: 24992 Signale, davon verloren 49 %. Von den 7162 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
+Alle gedachten Trades der letzten 12 Monate: 25052 Signale, davon verloren 49 %. Von den 7163 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
 
 | Warum verloren? | bei allen Signalen | bei ✅ |
 |---|---:|---:|
