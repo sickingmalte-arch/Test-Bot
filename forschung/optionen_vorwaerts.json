@@ -177,5 +177,11 @@
    "modell_geld_teuer": 0.8553258874670102
   }
  ],
- "ausgelassen": []
+ "ausgelassen": [
+  {
+   "datum": "2026-12-25",
+   "ticker": "GOOGL",
+   "grund": "Börse nicht offen (CLOSED)"
+  }
+ ]
 }

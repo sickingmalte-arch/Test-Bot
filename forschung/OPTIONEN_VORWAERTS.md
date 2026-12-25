@@ -26,4 +26,6 @@ Frage aus dem Rückblick vom 18.11.2026: Kosten Calls am Kursziel so viel, wie d
 | 21.12.2026 | AMZN | 268,53 | 289,60 | 290,00 | 15.01.2027 | 1,50 / 1,62 | 3,03 / 5,00 | 0,78 |
 | 21.12.2026 | PLTR | 205,99 | 231,35 | 240,00 | 15.01.2027 | 1,00 / 1,10 | 3,81 / 6,51 | 0,66 |
 
+Nicht gemessen (zuletzt): 25.12.2026 GOOGL: Börse nicht offen (CLOSED)
+
 Preise je Aktie in Dollar. Simulation mit Spielgeld, keine Anlageberatung.
