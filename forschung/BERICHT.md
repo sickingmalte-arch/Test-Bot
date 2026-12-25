@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Fr 25.12.2026 15:20 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Fr 25.12.2026 17:39 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 24.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0716 $
 
@@ -11,7 +11,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | Ticker | Signal | Strategie | Kurs | Limit | Stop | Ziel | CRV | Stück | Einsatz | Risiko | Zahlen | News |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | 🟢 KAUFEN | ATR-Ausbruch ↑ | 61,44 | 62,32 | 56,22 | 66,67 | 1,0 | 19 | 1.167 | 99 | Do 21.01. |  |
-| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | 🟢 KAUFEN | EMA-Kreuz ↑ | 274,40 | 278,62 | 249,07 | 299,73 | 1,0 | 3 | 823 | 76 | Mi 03.02. |  |
+| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | 🟢 KAUFEN | EMA-Kreuz ↑ | 274,40 | 278,62 | 249,07 | 299,73 | 1,0 | 3 | 823 | 76 | Mi 03.02. | 📰 Aktienrückkauf |
 | [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | ⏸ WARTEN | MACD-Wende ↑ pausiert | 323,82 | – | – | – | – | – | – | – | Do 28.01. |  |
 | [XOM](https://www.tradingview.com/chart/?symbol=XOM) | ⏸ WARTEN | Trendlinien-Ausbruch ↑ pausiert | 150,04 | – | – | – | – | – | – | – | Fr 29.01. |  |
 | [COST](https://www.tradingview.com/chart/?symbol=COST) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 985,34 | – | – | – | – | – | – | – | Do 04.03. |  |
@@ -36,14 +36,14 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | [LLY](https://www.tradingview.com/chart/?symbol=LLY) | BEOBACHTEN |  | 1.264,50 | – | – | – | – | – | – | – | Mi 03.02. |  |
 
 🟢 1. NFLX · ATR-Ausbruch ↑: Am Mo 28.12. ab 15:30 Uhr (US-Börsenstart) 19 Stück kaufen, Limit 62,32 € (höchster Kaufkurs). Sofort Stop 56,22 € setzen, Ziel 66,67 €. Greift der Stop, verlierst du ca. 99 € (bei Einstieg zum Limit bis 116 €, bei Kurslücken mehr). Spätestens Do 21.01. vor 22:00 Uhr verkaufen (Quartalszahlen Do 21.01. nach Börsenschluss). Ziel-Chance nach Black-Scholes: 33 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 41 % (nur Info – der Stop kann vorher kommen). Musterziel 68,19 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 66,67 €). Boden 54,29 € (13,2 % unter dem Kurs, 4,1 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 60,97 € (−0,8 %: großes Wendetief) · 57,51–58,75 € (−5,7 %: altes Hoch 2×, viel Handel, großes Wendetief) · 56,21 € (−9,5 %: runde Zahl 60 $, viel Handel). Widerstand darüber: 63,22 € (+2,9 %, 1,0 ATR) (nur Info).  
-🟢 2. GOOGL · EMA-Kreuz ↑: Am Mo 28.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 278,62 € (höchster Kaufkurs). Sofort Stop 249,07 € setzen, Ziel 299,73 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 89 €, bei Kurslücken mehr). Spätestens Di 26.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Boden 242,63 € (13,1 % unter dem Kurs, 3,8 ATR, 1-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 270,25–272,52 € (−1,1 %: Kurslücke 2×) · 265,65 € (−3,3 %: viel Handel) · 259,22 € (−5,9 %: großes Wendetief). Widerstand darüber: 282,40 € (+2,9 %, 0,9 ATR). Fallende Trendlinie seit 13.11.: heute bei 277,64 €, Kurs darunter (nur Info).  
+🟢 2. GOOGL · EMA-Kreuz ↑: Am Mo 28.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 278,62 € (höchster Kaufkurs). Sofort Stop 249,07 € setzen, Ziel 299,73 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 89 €, bei Kurslücken mehr). Spätestens Di 26.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Nachrichten der letzten Tage: 1 gut, 0 schlecht. Boden 242,63 € (13,1 % unter dem Kurs, 3,8 ATR, 1-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 270,25–272,52 € (−1,1 %: Kurslücke 2×) · 265,65 € (−3,3 %: viel Handel) · 259,22 € (−5,9 %: großes Wendetief). Widerstand darüber: 282,40 € (+2,9 %, 0,9 ATR). Fallende Trendlinie seit 13.11.: heute bei 277,64 €, Kurs darunter (nur Info).  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+NFLX: Spotify Cuts 5% of Staff, Citing the “Biggest Shift Since Piracy.” The Stock Is Up 6.6% in 2026 (TIKR, 25.12. 12:18)  
 NFLX: Netflix Stock Fell 33% in 2026. Is It Finally a Buy? (Motley Fool, 25.12. 03:11)  
-NFLX: Is Netflix Stock Cheap Right Now? (Motley Fool, 24.12. 21:11)  
-GOOGL: This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection (Simply Wall St., 25.12. 13:37)  
-GOOGL: “An Urgent Moment for AI,” Says Altman. Oracle’s $638 Billion Backlog Is About Half OpenAI, S&P Estimates (TIKR, 25.12. 13:37)  
+GOOGL \[Aktienrückkauf\]: NIQ Q3: Google Partnership and a New Buyback (Motley Fool, 25.12. 15:42)  
+GOOGL: Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy (TIKR, 25.12. 17:07)  
+AAPL: Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others. (International Business Times, 25.12. 15:34)  
 AAPL: This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection (Simply Wall St., 25.12. 13:37)  
-AAPL: Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry (TIKR, 25.12. 13:07)  
 XOM: Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip? (24/7 Wall St., 24.12. 18:13)  
 XOM: Why ExxonMobil's Low Debt Matters in a Volatile Energy Market (Zacks, 24.12. 15:14)  
 COST: Most major retailers are closed on Christmas, but not these (TheStreet, 25.12. 15:00)  
@@ -98,7 +98,7 @@ Lernregel: Ab 20 Trades wird eine Strategie pausiert, wenn sie im Schnitt mehr a
 
 Depotwert am 24.12.2026: 10.205,68 € (+2,1 %) · davon frei: 5.496,04 € · 5/7 Positionen, offenes Risiko 4,2 %  
 Zum Vergleich Nasdaq-100 (QQQ) im selben Zeitraum: 10.690,65 € (+6,9 %)  
-Neu am 24.12.: keine Käufe oder Verkäufe.  
+Seit dem letzten Lauf gibt es keinen neuen fertigen Kurstag – nichts zu tun (Stand 24.12.2026).  
 Abgeschlossene Trades: 2 · Gewinner: 1 (50 %) · Summe +8,11 € · größter Rückgang 1,8 % · Kosten: Gebühren 0,00 € + Spread ca. 12,23 €  
 Zinsen aufs freie Geld bisher: 5,61 € · zurzeit 2,25 % im Jahr (Einlagesatz der EZB 2,75 % minus 0,5 Punkte)  
 Keine Käufe zur nächsten Eröffnung möglich: GOOGL – schon 2 aus derselben Branche im Depot, erlaubt sind 2. Verkauft wird erst nach der Eröffnung, deshalb verfallen diese Signale.  
