@@ -69,7 +69,12 @@ def tabellen(cache):
     return _TABELLEN[cache]
 
 
-MITGLIEDER_URL = "https://raw.githubusercontent.com/fja05680/sp500/master/sp500_ticker_start_end.csv"
+# Fest auf den Stand vom 07.09.2026 (Commit a2430f2), mit dem alle Tests seit dem ehrlichen Check vom 06.11.2026
+# gerechnet wurden. Ab dem 20.12.2026 hat fja05680 die Liste neu aufgebaut (vor 2019 jetzt die damaligen Kürzel statt
+# der späteren) und am 21.12. umbenannt – unter „master“ gab es die Datei danach nicht mehr (Fehler 404). Ein Wechsel
+# auf die neue Liste würde die fairen Listen ändern und wäre eine eigene Entscheidung des Besitzers.
+MITGLIEDER_URL = ("https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/"
+                  "sp500_ticker_start_end.csv")
 
 
 def index_wechsel(cache):
