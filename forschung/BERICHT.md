@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Fr 25.12.2026 17:39 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Fr 25.12.2026 18:50 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 24.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0716 $
 
@@ -41,7 +41,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 NFLX: Spotify Cuts 5% of Staff, Citing the “Biggest Shift Since Piracy.” The Stock Is Up 6.6% in 2026 (TIKR, 25.12. 12:18)  
 NFLX: Netflix Stock Fell 33% in 2026. Is It Finally a Buy? (Motley Fool, 25.12. 03:11)  
 GOOGL \[Aktienrückkauf\]: NIQ Q3: Google Partnership and a New Buyback (Motley Fool, 25.12. 15:42)  
-GOOGL: Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy (TIKR, 25.12. 17:07)  
+GOOGL: Prediction: This Stock Could Double by the End of 2027 (24/7 Wall St., 25.12. 18:04)  
 AAPL: Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others. (International Business Times, 25.12. 15:34)  
 AAPL: This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection (Simply Wall St., 25.12. 13:37)  
 XOM: Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip? (24/7 Wall St., 24.12. 18:13)  
