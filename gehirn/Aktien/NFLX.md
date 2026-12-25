@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=NFLX)
 
-**Stand Mi 23.12. 2026:** ⚠️ ÜBERHITZT – überhitzt – nur Info, Depot verkauft nicht
+**Stand Do 24.12. 2026:** 🟢 KAUFEN – ATR-Ausbruch ↑ · Limit 62,32 · Stop 56,22 · Ziel 66,67 €
 **Nächste Quartalszahlen:** Do 21.01.
 
 ## Übungsdepot

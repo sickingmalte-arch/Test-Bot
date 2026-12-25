@@ -67,11 +67,11 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
 | unter 30 % | 626 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1253 | 35 % | 41 % | 56 % | +0,09 R |
+| 30–40 % | 1254 | 35 % | 41 % | 56 % | +0,09 R |
 | 40–50 % | 980 | 45 % | 48 % | 57 % | +0,14 R |
 | ab 50 % | 508 | 55 % | 50 % | 56 % | +0,11 R |
 
-- Zusammen: 3367 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3368 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 56 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -80,9 +80,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1056 | 56 % | +0,11 R |
-| bärisches Kerzenmuster am Signaltag | 593 | 58 % | +0,14 R |
-| kein Kerzenmuster | 1726 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1059 | 56 % | +0,11 R |
+| bärisches Kerzenmuster am Signaltag | 595 | 58 % | +0,14 R |
+| kein Kerzenmuster | 1721 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -96,7 +96,7 @@ Zu jedem Signal zählt der Bot die guten und schlechten Schlagzeilen der letzten
 | mehr schlechte | 3 | 33 % | -0,68 R |
 | gleich viele oder keine | 21 | 24 % | -0,49 R |
 
-- Gesammelt: 39 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).
+- Gesammelt: 41 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).
 
 ## Aus dem Übungsdepot (echte Vorwärts-Trades)
 
@@ -122,12 +122,12 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 
 ### Häufigste Fehler aller Kauf-Signale (12 Monate)
 
-Von 25052 gedachten Trades verloren 49 %; von den 7163 mit der besten Punktzahl 49 %.
+Von 25108 gedachten Trades verloren 49 %; von den 7163 mit der besten Punktzahl 49 %.
 
 - Branche schwach: 14 % aller Signale · bei den besten 16 %
 - Zeitstopp ohne Schwung: 14 % aller Signale · bei den besten 14 %
-- Quartalszahlen: 10 % aller Signale · bei den besten 6 %
 - Absturz des Gesamtmarkts: 10 % aller Signale · bei den besten 8 %
+- Quartalszahlen: 10 % aller Signale · bei den besten 6 %
 - Normales Auf und Ab (kein besonderer Grund): 9 % aller Signale · bei den besten 11 %
 - Stop zu eng (Kurs war danach schnell wieder über dem Einstieg): 4 % aller Signale · bei den besten 5 %
 - Signal zu spät (Aktie war schon weit gelaufen): 4 % aller Signale · bei den besten 2 %

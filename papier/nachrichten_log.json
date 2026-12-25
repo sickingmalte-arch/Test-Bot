@@ -271,5 +271,19 @@
   "strategie": "ema_kreuz_long",
   "gut": 0,
   "schlecht": 0
+ },
+ {
+  "tag": "2026-12-24",
+  "ticker": "GOOGL",
+  "strategie": "ema_kreuz_long",
+  "gut": 0,
+  "schlecht": 0
+ },
+ {
+  "tag": "2026-12-24",
+  "ticker": "NFLX",
+  "strategie": "atr_ausbruch_long",
+  "gut": 0,
+  "schlecht": 0
  }
 ]

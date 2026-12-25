@@ -4,7 +4,7 @@ typ: "start"
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # 🧠 Gehirn des Swing-Bots
 
-Stand: Kurse bis Mi 23.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: Kurse bis Do 24.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 ```mermaid
 flowchart TB
@@ -29,8 +29,8 @@ flowchart TB
     s3 ~~~ s8
   end
   tb["📓 Tagebuch<br/>3.375 gedachte Trades"]
-  sig["🎯 Signale heute<br/>0 kaufen · 0 warten<br/>1 überhitzt"]
-  depot["📒 Übungsdepot<br/>9.847 € (-1,5 %)<br/>6 offen"]
+  sig["🎯 Signale heute<br/>2 kaufen · 3 warten"]
+  depot["📒 Übungsdepot<br/>9.873 € (-1,3 %)<br/>6 offen"]
   lehren["🎓 Lehren<br/>13 abgeschlossene Trades"]
   kurse --> KERN
   termine -->|Sperre| KERN
@@ -63,16 +63,16 @@ flowchart TB
 > - Er **liest [[Meine Regeln]]**: Dort kannst du Aktien sperren und Strategien ausschalten (Kästchen anhaken, dann hochladen – siehe Anleitung).
 > - **Eigene Gedanken** schreibst du am besten in die Trade-Notizen (unter „Meine Gedanken“) oder in eigene Notizen im Ordner `gehirn/Notizen` – die ändert der Bot nie. Die übrigen Seiten schreibt er bei jedem Lauf neu.
 
-## Heute: [[Tage/2026-12-23]] · Diese Woche: [[Wochen/2026-W52|Woche 52]]
+## Heute: [[Tage/2026-12-24]] · Diese Woche: [[Wochen/2026-W52|Woche 52]]
 
-- Signale: keine
-- 🔴 Markt: Nasdaq-100 (QQQ) schloss am Di 22.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).
+- Signale: [[Aktien/NFLX|NFLX]] (🟢 KAUFEN), [[Aktien/GOOGL|GOOGL]] (🟢 KAUFEN)
+- 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mi 23.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).
 
 ## Übungsdepot
 
-- 9.846,75 € (-1,5 % seit 2026-10-20) · 6 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
+- 9.873,19 € (-1,3 % seit 2026-10-20) · 6 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
 - Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
-- Rückblick 12 Monate: -7,7 % (alle Aktien kaufen und halten: -1,8 %)
+- Rückblick 12 Monate: -3,7 % (alle Aktien kaufen und halten: -1,1 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 
