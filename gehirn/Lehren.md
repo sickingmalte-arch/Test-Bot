@@ -12,7 +12,7 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: ✅ aktiv (Ø -0,09 R über die letzten 60 Trades)
 - [[Strategien/Abbruch Short|Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,09 R)
+- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,06 R)
 - [[Strategien/RSI-2-Übertreibung Short|RSI-2-Übertreibung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: ✅ aktiv (Ø +0,23 R über die letzten 60 Trades)
 - [[Strategien/Rückfall Short|Rückfall ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
@@ -35,14 +35,14 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3374 Trades · Ø +0,11 R · Treffer 57 %
-- Ziel: 1084× (32 %), Ø +0,92 R
+- Insgesamt: 3375 Trades · Ø +0,11 R · Treffer 57 %
+- Ziel: 1083× (32 %), Ø +0,92 R
 - Zeitstopp: 798× (24 %), Ø +0,03 R
 - Stop: 662× (20 %), Ø -0,99 R
 - vor Quartalszahlen: 553× (16 %), Ø -0,00 R
-- Ziel (Kurslücke): 149× (4 %), Ø +1,09 R
+- Ziel (Kurslücke): 151× (4 %), Ø +1,09 R
 - Stop (Kurslücke): 128× (4 %), Ø -1,12 R
-- Long: 3374 Trades · Ø +0,11 R · Treffer 57 %
+- Long: 3375 Trades · Ø +0,11 R · Treffer 57 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -58,7 +58,7 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 ### Trefferquote je Aktie (Ziel: über 50 %)
 
 - 18 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
-- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 46 % (136 Trades, Ø -0,02 R), [[Aktien/CRWV|CRWV]] 47 % (30 Trades, Ø -0,19 R), [[Aktien/SOFI|SOFI]] 47 % (126 Trades, Ø -0,06 R), [[Aktien/LLY|LLY]] 48 % (161 Trades, Ø +0,02 R), [[Aktien/MELI|MELI]] 50 % (147 Trades, Ø -0,04 R), [[Aktien/NOW|NOW]] 50 % (148 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
+- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 46 % (136 Trades, Ø -0,02 R), [[Aktien/CRWV|CRWV]] 47 % (30 Trades, Ø -0,19 R), [[Aktien/SOFI|SOFI]] 47 % (126 Trades, Ø -0,06 R), [[Aktien/LLY|LLY]] 48 % (160 Trades, Ø +0,02 R), [[Aktien/MELI|MELI]] 50 % (147 Trades, Ø -0,04 R), [[Aktien/NOW|NOW]] 50 % (148 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
 
 ## 📐 Selbstkontrolle: Ziel-Chance nach Black-Scholes
 
@@ -80,9 +80,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1056 | 56 % | +0,11 R |
-| bärisches Kerzenmuster am Signaltag | 592 | 58 % | +0,13 R |
-| kein Kerzenmuster | 1726 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1059 | 56 % | +0,11 R |
+| bärisches Kerzenmuster am Signaltag | 595 | 58 % | +0,14 R |
+| kein Kerzenmuster | 1721 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -96,7 +96,7 @@ Zu jedem Signal zählt der Bot die guten und schlechten Schlagzeilen der letzten
 | mehr schlechte | 3 | 33 % | -0,68 R |
 | gleich viele oder keine | 21 | 24 % | -0,49 R |
 
-- Gesammelt: 38 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).
+- Gesammelt: 41 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).
 
 ## Aus dem Übungsdepot (echte Vorwärts-Trades)
 
@@ -122,12 +122,12 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 
 ### Häufigste Fehler aller Kauf-Signale (12 Monate)
 
-Von 24934 gedachten Trades verloren 49 %; von den 7162 mit der besten Punktzahl 49 %.
+Von 25108 gedachten Trades verloren 49 %; von den 7163 mit der besten Punktzahl 49 %.
 
 - Branche schwach: 14 % aller Signale · bei den besten 16 %
-- Zeitstopp ohne Schwung: 13 % aller Signale · bei den besten 14 %
-- Quartalszahlen: 10 % aller Signale · bei den besten 6 %
+- Zeitstopp ohne Schwung: 14 % aller Signale · bei den besten 14 %
 - Absturz des Gesamtmarkts: 10 % aller Signale · bei den besten 8 %
+- Quartalszahlen: 10 % aller Signale · bei den besten 6 %
 - Normales Auf und Ab (kein besonderer Grund): 9 % aller Signale · bei den besten 11 %
 - Stop zu eng (Kurs war danach schnell wieder über dem Einstieg): 4 % aller Signale · bei den besten 5 %
 - Signal zu spät (Aktie war schon weit gelaufen): 4 % aller Signale · bei den besten 2 %

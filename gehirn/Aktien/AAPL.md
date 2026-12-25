@@ -10,7 +10,7 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=AAPL)
 
-**Stand Mo 21.12. 2026:** BEOBACHTEN
+**Stand Do 24.12. 2026:** ⏸ WARTEN – MACD-Wende ↑ pausiert
 **Nächste Quartalszahlen:** Do 28.01.
 
 ## Übungsdepot

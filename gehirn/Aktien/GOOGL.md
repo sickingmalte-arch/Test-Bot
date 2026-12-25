@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=GOOGL)
 
-**Stand Mo 21.12. 2026:** BEOBACHTEN
+**Stand Do 24.12. 2026:** 🟢 KAUFEN – EMA-Kreuz ↑ · Limit 278,62 · Stop 249,07 · Ziel 299,73 €
 **Nächste Quartalszahlen:** Mi 03.02.
 
 ## Übungsdepot

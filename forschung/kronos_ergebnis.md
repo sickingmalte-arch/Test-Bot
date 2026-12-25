@@ -1,6 +1,6 @@
 # 🔮 Kronos-Versuch (nach vorne)
 
-Stand 22.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Varianten: small-256 (Kronos-small, Rückblick 256, Temperatur 1,0); small-64 (Kronos-small, Rückblick 64, Temperatur 1,0); small-64-T15 (Kronos-small, Rückblick 64, Temperatur 1,5); base-256 (Kronos-base, Rückblick 256, Temperatur 1,0, nur 3 Signale am Tag). Dazu abgeleitet: Mittel aller Varianten, Mittel ½ + Zufall ½, Mittel geeicht (Schwankung). Nur eine Messung – der Bot kauft nicht danach.
+Stand 25.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Varianten: small-256 (Kronos-small, Rückblick 256, Temperatur 1,0); small-64 (Kronos-small, Rückblick 64, Temperatur 1,0); small-64-T15 (Kronos-small, Rückblick 64, Temperatur 1,5); base-256 (Kronos-base, Rückblick 256, Temperatur 1,0, nur 3 Signale am Tag). Dazu abgeleitet: Mittel aller Varianten, Mittel ½ + Zufall ½, Mittel geeicht (Schwankung). Nur eine Messung – der Bot kauft nicht danach.
 
 **Fragen:** (1) Sagt Kronos besser voraus, ob zuerst das Ziel oder zuerst der Stop kommt, als ein Zufallsweg ohne Richtung – und als die Ziel-Chance, die der Bot schon anzeigt? (2) Sagt Kronos die Schwankung der nächsten 20 Tage besser voraus, als einfach die letzten 20 Tage fortzuschreiben?
 
@@ -33,29 +33,31 @@ Stand 22.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Variant
 
 ## 2. Alle Aktien der Watchlist täglich (small-64, small-64-T15, Stop −2 ATR, Ziel +2 ATR)
 
-Gerechnet: 720 an 30 Tagen · ausgewertet: 264 an 11 Tagen · offen: 456. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
+Gerechnet: 768 an 32 Tagen · ausgewertet: 288 an 12 Tagen · offen: 480. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
 
 **Richtung: Ziel oder Stop zuerst?** (Fehler = Brier-Wert, kleiner ist besser)
 
 | Vorhersage | Anzahl | Brier Kronos | Brier Zufallsweg | Unterschied (98-%-Intervall) | Ø Chance Kronos | wirklich Ziel zuerst | Urteil gegen Zufallsweg |
 |---|---:|---:|---:|---|---:|---:|---|
-| small-64 | 264 | 0,447 | 0,211 | +0,236 (+0,140 bis +0,300) | 60% | 17% | noch zu wenig Tage (11 von 15) |
-| small-64-T15 | 264 | 0,407 | 0,211 | +0,196 (+0,125 bis +0,245) | 59% | 17% | noch zu wenig Tage (11 von 15) |
-| Mittel aller Varianten | 264 | 0,421 | 0,211 | +0,210 (+0,126 bis +0,266) | 59% | 17% | noch zu wenig Tage (11 von 15) |
-| Mittel ½ + Zufall ½ | 264 | 0,270 | 0,211 | +0,059 (+0,011 bis +0,089) | 50% | 17% | noch zu wenig Tage (11 von 15) |
+| small-64 | 288 | 0,450 | 0,210 | +0,240 (+0,152 bis +0,298) | 60% | 18% | noch zu wenig Tage (12 von 15) |
+| small-64-T15 | 288 | 0,412 | 0,210 | +0,201 (+0,132 bis +0,247) | 59% | 18% | noch zu wenig Tage (12 von 15) |
+| Mittel aller Varianten | 288 | 0,425 | 0,210 | +0,214 (+0,136 bis +0,266) | 60% | 18% | noch zu wenig Tage (12 von 15) |
+| Mittel ½ + Zufall ½ | 288 | 0,272 | 0,210 | +0,061 (+0,018 bis +0,088) | 51% | 18% | noch zu wenig Tage (12 von 15) |
 
 **Schwankung: mittlere Tagesspanne der nächsten 20 Tage** (Fehler = mittlere Abweichung; „Rangfolge“ = Spearman-Korrelation mit der echten Spanne, ohne Urteil)
 
 | Vorhersage | Anzahl | Fehler Kronos | Fehler „letzte 20 Tage“ | Unterschied (98-%-Intervall) | Ø Kronos | Ø echt | Rangfolge Kronos / letzte 20 T. | Urteil |
 |---|---:|---:|---:|---|---:|---:|---:|---|
-| small-64 | 264 | 0,98 % | 0,62 % | +0,36 (+0,18 bis +0,58) | 5,19 % | 4,79 % | +0,92 / +0,93 | noch zu wenig Tage (11 von 15) |
-| small-64-T15 | 264 | 3,71 % | 0,62 % | +3,09 (+2,61 bis +3,61) | 8,48 % | 4,79 % | +0,89 / +0,93 | noch zu wenig Tage (11 von 15) |
-| Mittel aller Varianten | 264 | 2,13 % | 0,62 % | +1,51 (+1,14 bis +1,94) | 6,83 % | 4,79 % | +0,90 / +0,93 | noch zu wenig Tage (11 von 15) |
+| small-64 | 288 | 1,04 % | 0,64 % | +0,40 (+0,20 bis +0,60) | 5,25 % | 4,75 % | +0,91 / +0,93 | noch zu wenig Tage (12 von 15) |
+| small-64-T15 | 288 | 3,86 % | 0,64 % | +3,22 (+2,68 bis +3,74) | 8,59 % | 4,75 % | +0,88 / +0,93 | noch zu wenig Tage (12 von 15) |
+| Mittel aller Varianten | 288 | 2,25 % | 0,64 % | +1,61 (+1,19 bis +2,04) | 6,92 % | 4,75 % | +0,90 / +0,93 | noch zu wenig Tage (12 von 15) |
 
 ## Alle Kauf-Signale
 
 | Signaltag | Aktie | Stop / Ziel | small-256: Ziel / Stop · Mitte 20 T. | small-64: Ziel / Stop · Mitte 20 T. | small-64-T15: Ziel / Stop · Mitte 20 T. | base-256: Ziel / Stop · Mitte 20 T. | Zufallsweg Ziel | Bot-Formel | Ergebnis |
 |---|---|---|---|---|---|---|---:|---:|---|
+| 2026-12-24 | NFLX | -8,5 / +8,5 % | 30% / 16% · +2,5 % | 22% / 40% · +1,6 % | 24% / 76% · -5,9 % | 66% / 34% · +15,0 % | 38% | 33 % | offen |
+| 2026-12-24 | GOOGL | -9,2 / +9,2 % | 56% / 6% · +6,4 % | 12% / 64% · -3,2 % | 30% / 70% · -0,6 % | 96% / 4% · +13,1 % | 36% | 42 % | offen |
 | 2026-12-21 | NFLX | -9,5 / +9,5 % | 76% / 24% · +10,4 % | 26% / 50% · -2,2 % | 24% / 74% · -0,8 % | 72% / 28% · +24,5 % | 35% | 28 % | offen |
 | 2026-12-21 | CRWV | -28,4 / +28,4 % | 72% / 24% · +27,0 % | 20% / 58% · -12,2 % | 22% / 76% · +4,5 % | 88% / 12% · +64,2 % | 36% | 44 % | offen |
 | 2026-12-18 | PLTR | -13,3 / +13,3 % | 0% / 100% · -25,5 % | 0% / 52% · -9,1 % | 0% / 94% · -12,4 % | – | 43% | 47 % | offen |
@@ -65,4 +67,4 @@ Gerechnet: 720 an 30 Tagen · ausgewertet: 264 an 11 Tagen · offen: 456. Aktien
 | 2026-11-13 | INTU | -11,0 / +11,0 % | 22% / 64% · -7,3 % | 40% / 26% · -3,0 % | 30% / 66% · -4,9 % | 26% / 72% · -9,2 % | 43% | 33 % | stop |
 | 2026-11-12 | INTU | -11,5 / +11,5 % | 12% / 72% · -11,7 % | 34% / 22% · -1,8 % | 30% / 62% · -4,6 % | 16% / 84% · -3,7 % | 43% | 31 % | stop |
 
-Offen: 6 Signale warten auf ihre 20 Handelstage. Watchlist-Einzelwerte: `forschung/kronos_liste_log.json`. Kronos-Code: `forschung/kronos_modell/` (MIT-Lizenz). Hintergrund: `gehirn/Notizen/Wissen – Kronos (KI-Zukunftsfächer).md`. Simulation, keine Anlageberatung.
+Offen: 8 Signale warten auf ihre 20 Handelstage. Watchlist-Einzelwerte: `forschung/kronos_liste_log.json`. Kronos-Code: `forschung/kronos_modell/` (MIT-Lizenz). Hintergrund: `gehirn/Notizen/Wissen – Kronos (KI-Zukunftsfächer).md`. Simulation, keine Anlageberatung.

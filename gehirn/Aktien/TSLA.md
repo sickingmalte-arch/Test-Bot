@@ -10,12 +10,12 @@ Branche: Konsum (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=TSLA)
 
-**Stand Mo 21.12. 2026:** ⏸ WARTEN – MACD-Wende ↑ pausiert
+**Stand Do 24.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Mi 27.01.
 
 ## Übungsdepot
 
-- noch keine Trades
+- Offen: Long mit [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]] seit 2026-12-23
 
 ## Strategie-Tagebuch auf dieser Aktie
 

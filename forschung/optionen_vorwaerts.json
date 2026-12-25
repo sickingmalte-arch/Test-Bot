@@ -131,7 +131,57 @@
    "verhaeltnis": 1.1043295532708473,
    "modell_geld_guenstig": 0.2556397907079364,
    "modell_geld_teuer": 0.5399464569142327
+  },
+  {
+   "datum": "2026-12-23",
+   "ticker": "CRWV",
+   "strategie": "ema_kreuz_long",
+   "kurs": 53.005,
+   "ziel": 70.45342043054609,
+   "stop": 39.266580790157036,
+   "basis": 75.0,
+   "verfall": "2027-01-22",
+   "tage": 30,
+   "geld": 0.37,
+   "brief": 0.53,
+   "letzter": 0.45,
+   "umsatz": 3.0,
+   "offene": 166.0,
+   "iv_yahoo": 0.8042011767578124,
+   "rv20": 1.3258868391603598,
+   "iv_mitte": 0.814685811712829,
+   "verhaeltnis": 0.6144459599800709,
+   "modell_geld_guenstig": 2.2935038398802345,
+   "modell_geld_teuer": 3.938714424009683
+  },
+  {
+   "datum": "2026-12-23",
+   "ticker": "NFLX",
+   "strategie": "squeeze_long",
+   "kurs": 64.055,
+   "ziel": 69.03877814520993,
+   "stop": 57.1012212444385,
+   "basis": 70.0,
+   "verfall": "2027-01-22",
+   "tage": 30,
+   "geld": 1.49,
+   "brief": 1.57,
+   "letzter": 1.52,
+   "umsatz": 50.0,
+   "offene": 2589.0,
+   "iv_yahoo": 0.49219257812500006,
+   "rv20": 0.30389486172356694,
+   "iv_mitte": 0.4896613274224759,
+   "verhaeltnis": 1.6112853131024256,
+   "modell_geld_guenstig": 0.46552224816476295,
+   "modell_geld_teuer": 0.8553258874670102
   }
  ],
- "ausgelassen": []
+ "ausgelassen": [
+  {
+   "datum": "2026-12-25",
+   "ticker": "GOOGL",
+   "grund": "Börse nicht offen (CLOSED)"
+  }
+ ]
 }

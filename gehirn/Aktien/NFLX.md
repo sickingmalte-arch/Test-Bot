@@ -10,12 +10,12 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=NFLX)
 
-**Stand Mo 21.12. 2026:** 🟢 KAUFEN – Squeeze-Ausbruch ↑ · Limit 59,98 · Stop 53,46 · Ziel 64,64 €
+**Stand Do 24.12. 2026:** 🟢 KAUFEN – ATR-Ausbruch ↑ · Limit 62,32 · Stop 56,22 · Ziel 66,67 €
 **Nächste Quartalszahlen:** Do 21.01.
 
 ## Übungsdepot
 
-- noch keine Trades
+- Offen: Long mit [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]] seit 2026-12-22
 
 ## Strategie-Tagebuch auf dieser Aktie
 
