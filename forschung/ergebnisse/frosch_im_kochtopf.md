@@ -4,7 +4,7 @@ Getestet am 25.12.2026 · Quelle: Da, Gurun & Warachka (2014), „Frog in the Pa
 
 Wie der Bot, aber ein Kauf-Signal fällt weg, wenn die Aktie in den Handelstagen t−252 bis t−21 (12 Monate ohne den letzten, wie im Aufsatz) an mehr Tagen gefallen als gestiegen ist (Schlusskurs gegen Vortag). Für Kauf-Signale ist das genau die Regel aus dem Aufsatz: Bei Gewinnern fallen die sprunghaften weg (Anstieg in wenigen großen Sprüngen, hohe ID), bei Verlierern die stetig fallenden (niedrige ID – der Rückgang läuft laut Aufsatz weiter). Mit weniger als 200 Tagesrenditen im Fenster bleibt das Signal. Stop, Ziel, Größe und alle übrigen Regeln bleiben gleich. Gegenprobe: je Aktie gleich viele Signale weglassen, aber zufällig.
 
-**Ergebnis: nicht überall besser · faire Listen: nicht gerechnet (HTTPError: HTTP Error 404: Not Found)**
+**Ergebnis: nicht überall besser · faire Listen: nicht besser**
 
 **Gesamt: nicht bestanden**
 
@@ -27,4 +27,14 @@ Watchlist, mit Gebühr und Spread, Mittel aus mehreren Läufen. Simulation, kein
 
 ## Stufe 2: zufällige Aktienlisten aus dem damaligen S&P 500
 
-**Ergebnis: nicht gerechnet (HTTPError: HTTP Error 404: Not Found)**
+**Ergebnis: nicht besser**
+
+| Mitte aus 8 Listen: Rendite pro Jahr / größter Rückgang | 2010–2014 | 2015–2021 | 2022–2026 |
+|---|---:|---:|---:|
+| Jetziger Bot | +9,9 % / −17 % | +2,7 % / −21 % | +2,3 % / −15 % |
+| Frosch im Kochtopf: nur kaufen, wenn die Aktie im letzten Jahr an mehr Tagen stieg als fiel | +10,5 % / −16 % | +3,9 % / −22 % | +2,9 % / −13 % |
+| Unterschied je Liste (Mitte) | +0,2 Pkt | -0,3 Pkt | -0,2 Pkt |
+| Listen mit mehr Rendite | 5 von 8 | 3 von 8 | 3 von 8 |
+| Mehr Rückgang (Mitte je Liste) | -2,0 Pkt | +0,1 Pkt | -0,3 Pkt |
+
+Je Zeitraum dieselben 8 Listen mit je 24 Aktien, die am Abend vor dem Start im S&P 500 waren (wie im ehrlichen Bot-Check vom 06.11.2026). Besser nur, wenn in jedem Zeitraum die Idee im Mittel mehr Rendite bringt, in mindestens 6 von 8 Listen mehr Rendite bringt, der größte Rückgang im Mittel höchstens 1 Punkt größer ist und (mit Gegenprobe) die beste Zufalls-Variante geschlagen wird. Aktien, die seitdem aus dem Index geflogen sind, fehlen meist (keine Kurse) – ganz fair ist auch das nicht.
