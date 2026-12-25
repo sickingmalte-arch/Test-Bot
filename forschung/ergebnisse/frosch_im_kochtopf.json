@@ -1,0 +1,204 @@
+{
+ "name": "Frosch im Kochtopf: nur kaufen, wenn die Aktie im letzten Jahr an mehr Tagen stieg als fiel",
+ "datei": "frosch_im_kochtopf",
+ "datum": "2026-12-25",
+ "quelle": "Da, Gurun & Warachka (2014), „Frog in the Pan: Continuous Information and Momentum“, Review of Financial Studies 27(7), 2171–2218: Anleger reagieren zu schwach auf Nachrichten, die in vielen kleinen Schritten kommen, und stark auf wenige große Sprünge. Momentum hält deshalb bei stetigen Kursverläufen länger an (US-Aktien, 6 Monate danach: +5,94 % bei stetigen, −2,07 % bei sprunghaften Verläufen). Maß: Informations-Diskretheit ID = Vorzeichen der Rendite × (Anteil Minus-Tage − Anteil Plus-Tage) über 12 Monate ohne den letzten. Später auch außerhalb der USA bestätigt.",
+ "urteil": "nicht überall besser · faire Listen: nicht gerechnet (HTTPError: HTTP Error 404: Not Found)",
+ "plus": {
+  "2010-01-01": -3.806915120982916,
+  "2015-01-01": -0.05137488167244797,
+  "2022-01-01": 0.5631005895184362
+ },
+ "urteil_watchlist": "nicht überall besser",
+ "besteht": false,
+ "basis": {
+  "2010-01-01": {
+   "rendite": 11.326583064851885,
+   "rueckgang": 14.217299545392734,
+   "treffer": 57.44747157094157,
+   "schnitt_r": 0.13125816249028177,
+   "trades_jahr": 119.95415408891327
+  },
+  "2015-01-01": {
+   "rendite": 12.984392871694105,
+   "rueckgang": 16.765331134033552,
+   "treffer": 58.534350248889865,
+   "schnitt_r": 0.13723310327886065,
+   "trades_jahr": 128.15914872798436
+  },
+  "2022-01-01": {
+   "rendite": 6.8604420163526445,
+   "rueckgang": 15.655297096279046,
+   "treffer": 57.03220266338859,
+   "schnitt_r": 0.13636259052724453,
+   "trades_jahr": 106.64818880351262
+  }
+ },
+ "idee": {
+  "2010-01-01": {
+   "rendite": 7.519667943868969,
+   "rueckgang": 14.22289680713352,
+   "treffer": 56.218187389415306,
+   "schnitt_r": 0.13052273191154312,
+   "trades_jahr": 110.80786909989023
+  },
+  "2015-01-01": {
+   "rendite": 12.933017990021657,
+   "rueckgang": 16.98346802829539,
+   "treffer": 59.17301126939137,
+   "schnitt_r": 0.13802655244621997,
+   "trades_jahr": 122.78046722113504
+  },
+  "2022-01-01": {
+   "rendite": 7.423542605871081,
+   "rueckgang": 16.425983684234957,
+   "treffer": 58.750960825256364,
+   "schnitt_r": 0.16259046626460838,
+   "trades_jahr": 97.45178718441272
+  }
+ },
+ "zufall": [
+  {
+   "2010-01-01": {
+    "rendite": 10.428386008505042,
+    "rueckgang": 17.740974064307636,
+    "treffer": 57.741666227267345,
+    "schnitt_r": 0.16003624253166254,
+    "trades_jahr": 120.38014544456641
+   },
+   "2015-01-01": {
+    "rendite": 12.222573824565153,
+    "rueckgang": 16.862943217342345,
+    "treffer": 59.28990548659432,
+    "schnitt_r": 0.13339067911762248,
+    "trades_jahr": 126.10417074363991
+   },
+   "2022-01-01": {
+    "rendite": 6.487028731909856,
+    "rueckgang": 16.047766926773733,
+    "treffer": 57.05518714711927,
+    "schnitt_r": 0.10565234597728372,
+    "trades_jahr": 104.39294045005488
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 14.397674619889678,
+    "rueckgang": 15.191054428870082,
+    "treffer": 58.944950371756484,
+    "schnitt_r": 0.14453778615579238,
+    "trades_jahr": 116.27058177826564
+   },
+   "2015-01-01": {
+    "rendite": 13.462886870569847,
+    "rueckgang": 16.35447523768482,
+    "treffer": 58.68922097046854,
+    "schnitt_r": 0.14216636683468403,
+    "trades_jahr": 125.8718688845401
+   },
+   "2022-01-01": {
+    "rendite": 8.133859534017263,
+    "rueckgang": 15.346946020792853,
+    "treffer": 58.11562909153173,
+    "schnitt_r": 0.24865942414340356,
+    "trades_jahr": 103.94189077936333
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 12.196439041592269,
+    "rueckgang": 12.6910993872702,
+    "treffer": 57.82586415509215,
+    "schnitt_r": 0.12804846647660753,
+    "trades_jahr": 117.82419731064763
+   },
+   "2015-01-01": {
+    "rendite": 14.430738504671414,
+    "rueckgang": 15.229709645895912,
+    "treffer": 60.58464291065565,
+    "schnitt_r": 0.14970330524727443,
+    "trades_jahr": 127.30141878669276
+   },
+   "2022-01-01": {
+    "rendite": 6.832563495319258,
+    "rueckgang": 19.232993076366263,
+    "treffer": 57.15588905622035,
+    "schnitt_r": 0.1466645305679475,
+    "trades_jahr": 104.09224066959385
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 9.570181280373376,
+    "rueckgang": 15.773271446559269,
+    "treffer": 56.630966459548986,
+    "schnitt_r": 0.12196464571994187,
+    "trades_jahr": 117.5234975301866
+   },
+   "2015-01-01": {
+    "rendite": 11.343990184882543,
+    "rueckgang": 16.33245446844305,
+    "treffer": 58.7396162676622,
+    "schnitt_r": 0.12207057091243136,
+    "trades_jahr": 124.9426614481409
+   },
+   "2022-01-01": {
+    "rendite": 7.798162471811002,
+    "rueckgang": 16.90013139187701,
+    "treffer": 58.06306516975579,
+    "schnitt_r": 0.1620991857686773,
+    "trades_jahr": 103.79154088913282
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 10.963106236420352,
+    "rueckgang": 13.284399790221961,
+    "treffer": 57.140804421475224,
+    "schnitt_r": 0.1280371154812872,
+    "trades_jahr": 116.69657313391876
+   },
+   "2015-01-01": {
+    "rendite": 10.747046517932118,
+    "rueckgang": 18.738461895443656,
+    "treffer": 58.11237732720346,
+    "schnitt_r": 0.10979338038864561,
+    "trades_jahr": 123.54885029354207
+   },
+   "2022-01-01": {
+    "rendite": 8.212138606369162,
+    "rueckgang": 14.53260740870574,
+    "treffer": 57.934338079261124,
+    "schnitt_r": 0.13034593853921214,
+    "trades_jahr": 103.89177414928649
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 9.56476840745048,
+    "rueckgang": 15.897245004547395,
+    "treffer": 57.4695825837705,
+    "schnitt_r": 0.12486071050244657,
+    "trades_jahr": 117.77408068057079
+   },
+   "2015-01-01": {
+    "rendite": 15.14368774559734,
+    "rueckgang": 15.946728786555742,
+    "treffer": 59.91970291548404,
+    "schnitt_r": 0.14911417487583864,
+    "trades_jahr": 125.72891389432486
+   },
+   "2022-01-01": {
+    "rendite": 6.006458381466009,
+    "rueckgang": 17.002247553521627,
+    "treffer": 57.63341811397066,
+    "schnitt_r": 0.1068612976265329,
+    "trades_jahr": 104.74375686059275
+   }
+  }
+ ],
+ "fair": {
+  "urteil": "nicht gerechnet (HTTPError: HTTP Error 404: Not Found)"
+ },
+ "sekunden": 101
+}
