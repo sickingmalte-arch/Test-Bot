@@ -683,5 +683,17 @@
    -1.4
   ],
   "besteht": false
+ },
+ {
+  "datum": "2026-12-25",
+  "datei": "frosch_im_kochtopf",
+  "name": "Frosch im Kochtopf: nur kaufen, wenn die Aktie im letzten Jahr an mehr Tagen stieg als fiel",
+  "urteil": "nicht überall besser · faire Listen: nicht besser",
+  "plus": [
+   -3.8,
+   -0.1,
+   0.6
+  ],
+  "besteht": false
  }
 ]

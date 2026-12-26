@@ -11,6 +11,24 @@ Hier schreibt der Forschungs-Bot jede geprüfte Idee auf, auch die, die durchfal
 > - Übernommen wird nur, was überall hilft. Ideen, die nur sortieren oder auswählen, müssen zusätzlich den Zufall schlagen (Gegenprobe), weil schon die Reihenfolge die Rendite um bis zu ±2 Punkte im Jahr verschiebt.
 > - Eingebaut wird nur per Pull Request nach deinem „Ja“.
 
+## 25.12.2026 (Freitag) · Frosch im Kochtopf: nur kaufen, wenn die Aktie im letzten Jahr an mehr Tagen stieg als fiel
+
+**Idee** (Freitags-Idee aus der Forschung): Da, Gurun & Warachka (2014, *Review of Financial Studies*), „Frog in the Pan“ – wie der Frosch im langsam erhitzten Wasser bemerken Anleger Nachrichten kaum, die in vielen kleinen Schritten kommen. Ein Anstieg aus vielen kleinen Plus-Tagen läuft deshalb länger weiter als einer aus wenigen großen Sprüngen (US-Aktien, 6 Monate danach: +5,94 % bei stetigen, −2,07 % bei sprunghaften Verläufen). Für den Bot: Ein Kauf-Signal fällt weg, wenn die Aktie in den 12 Monaten davor (ohne den letzten Monat, Handelstage t−252 bis t−21) an mehr Tagen gefallen als gestiegen ist. Vor dem Rechnen festgelegt: 1 Variante, keine weiteren Fenster oder Schwellen; Gegenprobe: je Aktie gleich viele Signale zufällig weglassen.
+
+**Stufe 1 – Watchlist:**
+
+| Rendite pro Jahr / größter Rückgang | 2010–2014 | 2015–2021 | 2022–2026 |
+|---|---:|---:|---:|
+| Jetziger Bot | +11,3 % / −14 % | +13,0 % / −17 % | +6,9 % / −16 % |
+| Frosch im Kochtopf | +7,5 % / −14 % | +12,9 % / −17 % | +7,4 % / −16 % |
+| Zufällig gleich viele Signale weg (6 Läufe, nur Rendite) | +9,6 bis +14,4 % | +10,7 bis +15,1 % | +6,0 bis +8,2 % |
+
+**Stufe 2 – je Zeitraum 8 faire Listen aus dem damaligen S&P 500:** Unterschied je Liste im Mittel +0,2 / −0,3 / −0,2 Punkte, mehr Rendite nur in 5 / 3 / 3 von 8 Listen (Mitte: Bot +9,9 / +2,7 / +2,3 %, mit der Idee +10,5 / +3,9 / +2,9 % im Jahr; Rückgang −2,0 / +0,1 / −0,3 Punkte). Die Mitte der Renditen liegt mit der Idee zwar höher, aber Liste für Liste verglichen ist sie in zwei Zeiträumen meist schlechter.
+
+**Ergebnis:** nicht übernommen, beide Stufen nicht bestanden. 2010–2014 deutlich weniger Rendite (−3,8 Punkte, schlechter als jede der 6 zufälligen Gegenproben), danach fast gleich (−0,1 / +0,6 Punkte) und mitten im Zufall. Der Filter trifft nur wenige Signale: Es fallen 4–9 % der Trades weg (97–123 statt 107–128 im Jahr), denn der Bot kauft meist Aktien, die ohnehin an mehr Tagen stiegen. Die Trefferquote bleibt fast gleich (56–59 %), der Gewinn je Trade ist nur 2022–2026 höher (0,16 statt 0,14 R).
+
+**Nebenbei repariert:** Stufe 2 lief zuerst nicht (Fehler 404). Die Liste der früheren S&P-500-Mitglieder (github.com/fja05680/sp500) wurde ab dem 20.12.2026 neu aufgebaut (vor 2019 jetzt mit den damaligen Kürzeln) und am 21.12. umbenannt. Der Prüfstand holt sie jetzt fest im Stand vom 07.09.2026 – mit dem liefen alle Tests seit dem 06.11. Die fairen Listen 2010–2014 sind deshalb genau dieselben wie am 18.12. Die für 2015–2021 und 2022–2026 weichen leicht ab: Zur Wahl stehen nur Aktien, die heute im S&P 500 oder Nasdaq-100 sind, und am 21.12. fielen MOS und ARE aus dem Index. Bot und Idee laufen auf denselben Listen, der Vergleich bleibt also fair.
+
 ## 18.12.2026 (Freitag) · Saison je Aktie: nicht kaufen in Monaten, in denen die Aktie früher meist schwächer lief
 
 **Idee** (Freitags-Idee aus der Forschung): Heston & Sadka (2008, *Journal of Financial Economics*) – Aktien, die in einem Kalendermonat gut liefen, laufen im selben Monat der Folgejahre wieder besser als andere, nachweisbar bis zu 20 Jahre zurück (US-Aktien 1963–2002). Für den Bot: Ein Kauf-Signal fällt weg, wenn die Aktie im selben Kalendermonat der Vorjahre (höchstens 10, mindestens 3, nur Jahre vor dem Signaljahr) im Mittel schwächer lief als in ihren übrigen Monaten. Vor dem Rechnen festgelegt: eine Variante; widerlegt, wenn sie in einem Zeitraum weniger bringt oder den Zufall nicht schlägt – auf der Watchlist oder auf den fairen Listen.

@@ -1,0 +1,1210 @@
+{
+ "name": "Frosch im Kochtopf: nur kaufen, wenn die Aktie im letzten Jahr an mehr Tagen stieg als fiel",
+ "datei": "frosch_im_kochtopf",
+ "datum": "2026-12-25",
+ "quelle": "Da, Gurun & Warachka (2014), „Frog in the Pan: Continuous Information and Momentum“, Review of Financial Studies 27(7), 2171–2218: Anleger reagieren zu schwach auf Nachrichten, die in vielen kleinen Schritten kommen, und stark auf wenige große Sprünge. Momentum hält deshalb bei stetigen Kursverläufen länger an (US-Aktien, 6 Monate danach: +5,94 % bei stetigen, −2,07 % bei sprunghaften Verläufen). Maß: Informations-Diskretheit ID = Vorzeichen der Rendite × (Anteil Minus-Tage − Anteil Plus-Tage) über 12 Monate ohne den letzten. Später auch außerhalb der USA bestätigt.",
+ "urteil": "nicht überall besser · faire Listen: nicht besser",
+ "plus": {
+  "2010-01-01": -3.806915120982916,
+  "2015-01-01": -0.05137488167244797,
+  "2022-01-01": 0.5631005895184362
+ },
+ "urteil_watchlist": "nicht überall besser",
+ "besteht": false,
+ "basis": {
+  "2010-01-01": {
+   "rendite": 11.326583064851885,
+   "rueckgang": 14.217299545392734,
+   "treffer": 57.44747157094157,
+   "schnitt_r": 0.13125816249028177,
+   "trades_jahr": 119.95415408891327
+  },
+  "2015-01-01": {
+   "rendite": 12.984392871694105,
+   "rueckgang": 16.765331134033552,
+   "treffer": 58.534350248889865,
+   "schnitt_r": 0.13723310327886065,
+   "trades_jahr": 128.15914872798436
+  },
+  "2022-01-01": {
+   "rendite": 6.8604420163526445,
+   "rueckgang": 15.655297096279046,
+   "treffer": 57.03220266338859,
+   "schnitt_r": 0.13636259052724453,
+   "trades_jahr": 106.64818880351262
+  }
+ },
+ "idee": {
+  "2010-01-01": {
+   "rendite": 7.519667943868969,
+   "rueckgang": 14.22289680713352,
+   "treffer": 56.218187389415306,
+   "schnitt_r": 0.13052273191154312,
+   "trades_jahr": 110.80786909989023
+  },
+  "2015-01-01": {
+   "rendite": 12.933017990021657,
+   "rueckgang": 16.98346802829539,
+   "treffer": 59.17301126939137,
+   "schnitt_r": 0.13802655244621997,
+   "trades_jahr": 122.78046722113504
+  },
+  "2022-01-01": {
+   "rendite": 7.423542605871081,
+   "rueckgang": 16.425983684234957,
+   "treffer": 58.750960825256364,
+   "schnitt_r": 0.16259046626460838,
+   "trades_jahr": 97.45178718441272
+  }
+ },
+ "zufall": [
+  {
+   "2010-01-01": {
+    "rendite": 10.428386008505042,
+    "rueckgang": 17.740974064307636,
+    "treffer": 57.741666227267345,
+    "schnitt_r": 0.16003624253166254,
+    "trades_jahr": 120.38014544456641
+   },
+   "2015-01-01": {
+    "rendite": 12.222573824565153,
+    "rueckgang": 16.862943217342345,
+    "treffer": 59.28990548659432,
+    "schnitt_r": 0.13339067911762248,
+    "trades_jahr": 126.10417074363991
+   },
+   "2022-01-01": {
+    "rendite": 6.487028731909856,
+    "rueckgang": 16.047766926773733,
+    "treffer": 57.05518714711927,
+    "schnitt_r": 0.10565234597728372,
+    "trades_jahr": 104.39294045005488
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 14.397674619889678,
+    "rueckgang": 15.191054428870082,
+    "treffer": 58.944950371756484,
+    "schnitt_r": 0.14453778615579238,
+    "trades_jahr": 116.27058177826564
+   },
+   "2015-01-01": {
+    "rendite": 13.462886870569847,
+    "rueckgang": 16.35447523768482,
+    "treffer": 58.68922097046854,
+    "schnitt_r": 0.14216636683468403,
+    "trades_jahr": 125.8718688845401
+   },
+   "2022-01-01": {
+    "rendite": 8.133859534017263,
+    "rueckgang": 15.346946020792853,
+    "treffer": 58.11562909153173,
+    "schnitt_r": 0.24865942414340356,
+    "trades_jahr": 103.94189077936333
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 12.196439041592269,
+    "rueckgang": 12.6910993872702,
+    "treffer": 57.82586415509215,
+    "schnitt_r": 0.12804846647660753,
+    "trades_jahr": 117.82419731064763
+   },
+   "2015-01-01": {
+    "rendite": 14.430738504671414,
+    "rueckgang": 15.229709645895912,
+    "treffer": 60.58464291065565,
+    "schnitt_r": 0.14970330524727443,
+    "trades_jahr": 127.30141878669276
+   },
+   "2022-01-01": {
+    "rendite": 6.832563495319258,
+    "rueckgang": 19.232993076366263,
+    "treffer": 57.15588905622035,
+    "schnitt_r": 0.1466645305679475,
+    "trades_jahr": 104.09224066959385
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 9.570181280373376,
+    "rueckgang": 15.773271446559269,
+    "treffer": 56.630966459548986,
+    "schnitt_r": 0.12196464571994187,
+    "trades_jahr": 117.5234975301866
+   },
+   "2015-01-01": {
+    "rendite": 11.343990184882543,
+    "rueckgang": 16.33245446844305,
+    "treffer": 58.7396162676622,
+    "schnitt_r": 0.12207057091243136,
+    "trades_jahr": 124.9426614481409
+   },
+   "2022-01-01": {
+    "rendite": 7.798162471811002,
+    "rueckgang": 16.90013139187701,
+    "treffer": 58.06306516975579,
+    "schnitt_r": 0.1620991857686773,
+    "trades_jahr": 103.79154088913282
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 10.963106236420352,
+    "rueckgang": 13.284399790221961,
+    "treffer": 57.140804421475224,
+    "schnitt_r": 0.1280371154812872,
+    "trades_jahr": 116.69657313391876
+   },
+   "2015-01-01": {
+    "rendite": 10.747046517932118,
+    "rueckgang": 18.738461895443656,
+    "treffer": 58.11237732720346,
+    "schnitt_r": 0.10979338038864561,
+    "trades_jahr": 123.54885029354207
+   },
+   "2022-01-01": {
+    "rendite": 8.212138606369162,
+    "rueckgang": 14.53260740870574,
+    "treffer": 57.934338079261124,
+    "schnitt_r": 0.13034593853921214,
+    "trades_jahr": 103.89177414928649
+   }
+  },
+  {
+   "2010-01-01": {
+    "rendite": 9.56476840745048,
+    "rueckgang": 15.897245004547395,
+    "treffer": 57.4695825837705,
+    "schnitt_r": 0.12486071050244657,
+    "trades_jahr": 117.77408068057079
+   },
+   "2015-01-01": {
+    "rendite": 15.14368774559734,
+    "rueckgang": 15.946728786555742,
+    "treffer": 59.91970291548404,
+    "schnitt_r": 0.14911417487583864,
+    "trades_jahr": 125.72891389432486
+   },
+   "2022-01-01": {
+    "rendite": 6.006458381466009,
+    "rueckgang": 17.002247553521627,
+    "treffer": 57.63341811397066,
+    "schnitt_r": 0.1068612976265329,
+    "trades_jahr": 104.74375686059275
+   }
+  }
+ ],
+ "fair": {
+  "urteil": "nicht besser",
+  "je": {
+   "2010-01-01": {
+    "plus": 0.19665174624883885,
+    "besser": 5,
+    "listen": 8,
+    "tiefer": -1.9677740031926563
+   },
+   "2015-01-01": {
+    "plus": -0.3192786560047567,
+    "besser": 3,
+    "listen": 8,
+    "tiefer": 0.12157346391958157
+   },
+   "2022-01-01": {
+    "plus": -0.2212921009082227,
+    "besser": 3,
+    "listen": 8,
+    "tiefer": -0.32730835252237256
+   }
+  },
+  "aktien_je_liste": 24,
+  "listen": {
+   "2010-01-01": [
+    [
+     "ABT",
+     "ADM",
+     "ADP",
+     "AIG",
+     "BA",
+     "CAT",
+     "DHI",
+     "EXPE",
+     "FITB",
+     "HIG",
+     "INTC",
+     "JCI",
+     "KO",
+     "MRK",
+     "NI",
+     "NSC",
+     "PPL",
+     "TPR",
+     "TRV",
+     "TXN",
+     "TXT",
+     "VRSN",
+     "WAT",
+     "WMT"
+    ],
+    [
+     "APD",
+     "AZO",
+     "BIIB",
+     "BMY",
+     "CLX",
+     "DHR",
+     "DTE",
+     "EQT",
+     "ETN",
+     "HIG",
+     "HSY",
+     "IFF",
+     "KEY",
+     "MKC",
+     "OMC",
+     "PH",
+     "PPL",
+     "PSA",
+     "RSG",
+     "SWK",
+     "TMUS",
+     "UNP",
+     "WM",
+     "XEL"
+    ],
+    [
+     "ADBE",
+     "AVY",
+     "CI",
+     "CLX",
+     "CME",
+     "CRM",
+     "DGX",
+     "DHI",
+     "GILD",
+     "HAS",
+     "HIG",
+     "ITW",
+     "JPM",
+     "KIM",
+     "OXY",
+     "PPL",
+     "ROK",
+     "ROST",
+     "TGT",
+     "TJX",
+     "TXN",
+     "TXT",
+     "WAT",
+     "XEL"
+    ],
+    [
+     "APD",
+     "AXP",
+     "BMY",
+     "FAST",
+     "FE",
+     "FIS",
+     "GWW",
+     "IBM",
+     "JPM",
+     "KIM",
+     "KR",
+     "MRK",
+     "MU",
+     "OMC",
+     "ORCL",
+     "PH",
+     "PPG",
+     "PRU",
+     "SHW",
+     "TPR",
+     "UNH",
+     "UPS",
+     "V",
+     "VLO"
+    ],
+    [
+     "ADBE",
+     "ADP",
+     "APA",
+     "CTSH",
+     "DRI",
+     "EBAY",
+     "EIX",
+     "EXPE",
+     "FDX",
+     "FITB",
+     "HIG",
+     "LLY",
+     "MAR",
+     "MCHP",
+     "MCK",
+     "NTRS",
+     "PNW",
+     "ROK",
+     "SCHW",
+     "TSN",
+     "TXT",
+     "UPS",
+     "WYNN",
+     "ZBH"
+    ],
+    [
+     "AZO",
+     "BBY",
+     "BEN",
+     "COF",
+     "EIX",
+     "F",
+     "GIS",
+     "HIG",
+     "HSY",
+     "IP",
+     "ITW",
+     "JNJ",
+     "L",
+     "MAR",
+     "MAS",
+     "MCHP",
+     "MET",
+     "PAYX",
+     "PNW",
+     "PPG",
+     "SBUX",
+     "WM",
+     "WYNN",
+     "XOM"
+    ],
+    [
+     "A",
+     "ADI",
+     "AMP",
+     "CTAS",
+     "D",
+     "DD",
+     "DE",
+     "DGX",
+     "DVN",
+     "FCX",
+     "GLW",
+     "HIG",
+     "INTC",
+     "JBL",
+     "KDP",
+     "LEN",
+     "MDLZ",
+     "NOC",
+     "ORCL",
+     "PEG",
+     "PH",
+     "SBUX",
+     "SWK",
+     "XOM"
+    ],
+    [
+     "A",
+     "AIZ",
+     "AMGN",
+     "BXP",
+     "COP",
+     "ES",
+     "GD",
+     "GOOGL",
+     "JCI",
+     "JPM",
+     "MAS",
+     "MCD",
+     "MCK",
+     "NEM",
+     "NSC",
+     "PPL",
+     "PRU",
+     "ROP",
+     "SYY",
+     "UPS",
+     "USB",
+     "VLO",
+     "VTR",
+     "WM"
+    ]
+   ],
+   "2015-01-01": [
+    [
+     "ABBV",
+     "ACN",
+     "AEP",
+     "AMZN",
+     "APTV",
+     "BAC",
+     "BDX",
+     "CNP",
+     "EFX",
+     "EMR",
+     "EXPE",
+     "GIS",
+     "GOOGL",
+     "MS",
+     "ROST",
+     "SLB",
+     "SWK",
+     "T",
+     "TJX",
+     "TSCO",
+     "TSN",
+     "VRTX",
+     "VZ",
+     "XYL"
+    ],
+    [
+     "A",
+     "ACN",
+     "BBY",
+     "CNP",
+     "DE",
+     "DHR",
+     "F",
+     "FIS",
+     "GM",
+     "HBAN",
+     "KR",
+     "LUV",
+     "MMM",
+     "NKE",
+     "ORLY",
+     "PCAR",
+     "PEG",
+     "QCOM",
+     "TXN",
+     "UNP",
+     "USB",
+     "VRSN",
+     "WMB",
+     "XOM"
+    ],
+    [
+     "AME",
+     "APA",
+     "BEN",
+     "BLK",
+     "C",
+     "CBRE",
+     "CCI",
+     "CSCO",
+     "DVA",
+     "ED",
+     "EW",
+     "ITW",
+     "KLAC",
+     "ORLY",
+     "PFG",
+     "PSA",
+     "SHW",
+     "SJM",
+     "SO",
+     "SWK",
+     "TROW",
+     "UNH",
+     "V",
+     "ZBH"
+    ],
+    [
+     "ACN",
+     "ADM",
+     "AEE",
+     "AMT",
+     "APD",
+     "BIIB",
+     "BLK",
+     "CTSH",
+     "D",
+     "F",
+     "FISV",
+     "FITB",
+     "HPQ",
+     "NDAQ",
+     "NTRS",
+     "PCAR",
+     "PNR",
+     "PNW",
+     "PPG",
+     "SHW",
+     "SJM",
+     "SLB",
+     "TXT",
+     "XEL"
+    ],
+    [
+     "ADSK",
+     "AMZN",
+     "CCL",
+     "CLX",
+     "CSCO",
+     "DAL",
+     "DIS",
+     "DVA",
+     "FAST",
+     "FDX",
+     "FISV",
+     "HD",
+     "HRL",
+     "JPM",
+     "MCHP",
+     "MLM",
+     "MSI",
+     "NEE",
+     "OMC",
+     "PCAR",
+     "PPG",
+     "PRU",
+     "SBUX",
+     "WAT"
+    ],
+    [
+     "ABBV",
+     "ADBE",
+     "AEP",
+     "AIG",
+     "BAX",
+     "BRK-B",
+     "CNP",
+     "FSLR",
+     "GE",
+     "GIS",
+     "IFF",
+     "KMB",
+     "KR",
+     "LMT",
+     "MNST",
+     "PRU",
+     "PSA",
+     "RF",
+     "RL",
+     "ROST",
+     "STT",
+     "WDC",
+     "WMB",
+     "WYNN"
+    ],
+    [
+     "AAPL",
+     "ADP",
+     "BDX",
+     "BIIB",
+     "CCI",
+     "COST",
+     "DAL",
+     "EBAY",
+     "EL",
+     "EMR",
+     "EXC",
+     "GILD",
+     "GM",
+     "HAL",
+     "ICE",
+     "MAR",
+     "MCD",
+     "NTAP",
+     "PAYX",
+     "PHM",
+     "PM",
+     "RCL",
+     "REGN",
+     "WY"
+    ],
+    [
+     "ADP",
+     "BXP",
+     "CBRE",
+     "DD",
+     "DG",
+     "DIS",
+     "EFX",
+     "ETR",
+     "EXPE",
+     "FE",
+     "GRMN",
+     "INTU",
+     "ISRG",
+     "JPM",
+     "KR",
+     "PNR",
+     "PPG",
+     "STZ",
+     "V",
+     "VRSN",
+     "WFC",
+     "WY",
+     "WYNN",
+     "YUM"
+    ]
+   ],
+   "2022-01-01": [
+    [
+     "AIZ",
+     "AKAM",
+     "BRO",
+     "CCI",
+     "COST",
+     "CSCO",
+     "DLR",
+     "DPZ",
+     "ITW",
+     "LUV",
+     "LYV",
+     "MAA",
+     "MAR",
+     "MPC",
+     "NCLH",
+     "ORCL",
+     "SWKS",
+     "TMO",
+     "TSN",
+     "VLO",
+     "VRSK",
+     "WAB",
+     "WAT",
+     "WEC"
+    ],
+    [
+     "ABBV",
+     "ADI",
+     "AEE",
+     "AMCR",
+     "AOS",
+     "ATO",
+     "BRK-B",
+     "BSX",
+     "COO",
+     "CSCO",
+     "DHI",
+     "FDX",
+     "JCI",
+     "JKHY",
+     "KR",
+     "MPWR",
+     "MSI",
+     "NCLH",
+     "NWS",
+     "OMC",
+     "SO",
+     "VRSN",
+     "WELL",
+     "XOM"
+    ],
+    [
+     "APH",
+     "AVGO",
+     "BDX",
+     "BLK",
+     "BMY",
+     "BRO",
+     "CBOE",
+     "CHRW",
+     "CMG",
+     "ETN",
+     "FE",
+     "FOXA",
+     "GIS",
+     "HII",
+     "ILMN",
+     "J",
+     "LEN",
+     "NFLX",
+     "PM",
+     "RTX",
+     "SLB",
+     "SO",
+     "TGT",
+     "TSLA"
+    ],
+    [
+     "ALGN",
+     "BBY",
+     "BEN",
+     "BRK-B",
+     "CME",
+     "D",
+     "DRI",
+     "FIS",
+     "FISV",
+     "GPN",
+     "INCY",
+     "MDLZ",
+     "NI",
+     "NRG",
+     "O",
+     "PKG",
+     "PLD",
+     "PWR",
+     "REGN",
+     "SYY",
+     "TT",
+     "TTWO",
+     "UDR",
+     "VMC"
+    ],
+    [
+     "ANET",
+     "ATO",
+     "BBY",
+     "CLX",
+     "CMG",
+     "CNP",
+     "CRM",
+     "CVX",
+     "FAST",
+     "FFIV",
+     "GNRC",
+     "KEY",
+     "KMB",
+     "KO",
+     "NI",
+     "OXY",
+     "PEP",
+     "PGR",
+     "SLB",
+     "SNA",
+     "TTWO",
+     "WMB",
+     "ZBH",
+     "ZBRA"
+    ],
+    [
+     "AON",
+     "APA",
+     "AVGO",
+     "CARR",
+     "CCI",
+     "CL",
+     "CMI",
+     "CSX",
+     "DHI",
+     "DIS",
+     "GILD",
+     "GL",
+     "GM",
+     "HWM",
+     "KLAC",
+     "MPWR",
+     "NEE",
+     "PCAR",
+     "PEG",
+     "PPG",
+     "ROP",
+     "TTWO",
+     "UNP",
+     "V"
+    ],
+    [
+     "ADI",
+     "AFL",
+     "APTV",
+     "BF-B",
+     "CHD",
+     "CMCSA",
+     "COF",
+     "DLR",
+     "DPZ",
+     "FDS",
+     "HAL",
+     "IFF",
+     "IR",
+     "MAA",
+     "NEM",
+     "OXY",
+     "PFG",
+     "RF",
+     "ROL",
+     "RSG",
+     "SPGI",
+     "VLO",
+     "WFC",
+     "WRB"
+    ],
+    [
+     "BIIB",
+     "BR",
+     "CFG",
+     "CMS",
+     "CTSH",
+     "CVS",
+     "EL",
+     "EW",
+     "FTNT",
+     "GILD",
+     "GIS",
+     "HBAN",
+     "ICE",
+     "J",
+     "JBHT",
+     "L",
+     "MDLZ",
+     "MNST",
+     "MSFT",
+     "PNC",
+     "STX",
+     "SWK",
+     "TFC",
+     "YUM"
+    ]
+   ]
+  },
+  "basis": {
+   "2010-01-01": [
+    {
+     "rendite": 9.991990477567533,
+     "rueckgang": 20.93536441185101,
+     "treffer": 57.5247246392688,
+     "schnitt_r": 0.12731779848178917,
+     "trades_jahr": 130.67911292535675
+    },
+    {
+     "rendite": 16.670312499083387,
+     "rueckgang": 16.61785152494197,
+     "treffer": 59.137610426303404,
+     "schnitt_r": 0.1807992896674702,
+     "trades_jahr": 126.6196658891328
+    },
+    {
+     "rendite": 9.843654106895052,
+     "rueckgang": 16.198575093858064,
+     "treffer": 56.157588183151034,
+     "schnitt_r": 0.13154538359657467,
+     "trades_jahr": 119.40287115806805
+    },
+    {
+     "rendite": 11.440189656456912,
+     "rueckgang": 17.62446235913906,
+     "treffer": 55.633948114080724,
+     "schnitt_r": 0.12684596899673678,
+     "trades_jahr": 126.29390779363337
+    },
+    {
+     "rendite": 9.563911590833827,
+     "rueckgang": 21.55414592004849,
+     "treffer": 55.75711385094704,
+     "schnitt_r": 0.11261631676668543,
+     "trades_jahr": 127.09577387486277
+    },
+    {
+     "rendite": 10.500033724719358,
+     "rueckgang": 13.147868218069192,
+     "treffer": 56.25274134648885,
+     "schnitt_r": 0.1261959035067701,
+     "trades_jahr": 131.8067371020856
+    },
+    {
+     "rendite": 9.37790569113288,
+     "rueckgang": 15.996158839212574,
+     "treffer": 57.61745770979775,
+     "schnitt_r": 0.1181290763423769,
+     "trades_jahr": 125.1662836169045
+    },
+    {
+     "rendite": 8.712972127548479,
+     "rueckgang": 19.927828691184963,
+     "treffer": 57.253041538311905,
+     "schnitt_r": 0.11974715617891366,
+     "trades_jahr": 130.1278299945115
+    }
+   ],
+   "2015-01-01": [
+    {
+     "rendite": 2.785469966967022,
+     "rueckgang": 16.147595099722974,
+     "treffer": 53.17945786275109,
+     "schnitt_r": 0.03536353433362391,
+     "trades_jahr": 118.20590753424658
+    },
+    {
+     "rendite": 0.1369736241923769,
+     "rueckgang": 26.207847893639546,
+     "treffer": 52.93396109715121,
+     "schnitt_r": 0.004565287571383013,
+     "trades_jahr": 113.39904598825832
+    },
+    {
+     "rendite": 7.341663384493302,
+     "rueckgang": 19.442779415853224,
+     "treffer": 56.56458342007261,
+     "schnitt_r": 0.0798345349214021,
+     "trades_jahr": 118.84920499021527
+    },
+    {
+     "rendite": 2.3645147714616286,
+     "rueckgang": 20.17154987337713,
+     "treffer": 55.74188688221241,
+     "schnitt_r": 0.04765926132142698,
+     "trades_jahr": 110.14681996086105
+    },
+    {
+     "rendite": 7.265507472592442,
+     "rueckgang": 13.606071189401014,
+     "treffer": 56.660453330626275,
+     "schnitt_r": 0.07501535509491386,
+     "trades_jahr": 118.74198874755382
+    },
+    {
+     "rendite": 1.6033532751376576,
+     "rueckgang": 25.24458049615964,
+     "treffer": 54.208686712715505,
+     "schnitt_r": 0.03512646558246828,
+     "trades_jahr": 113.3275684931507
+    },
+    {
+     "rendite": 2.6295767722570167,
+     "rueckgang": 21.72625797910221,
+     "treffer": 53.52113667620037,
+     "schnitt_r": 0.044694567963920837,
+     "trades_jahr": 110.14681996086105
+    },
+    {
+     "rendite": 7.462194774632547,
+     "rueckgang": 21.501856354912942,
+     "treffer": 57.046026962358056,
+     "schnitt_r": 0.07881445020413885,
+     "trades_jahr": 120.9399217221135
+    }
+   ],
+   "2022-01-01": [
+    {
+     "rendite": 7.9338497610035725,
+     "rueckgang": 10.530453713525006,
+     "treffer": 55.86666464947139,
+     "schnitt_r": 0.11145897505249931,
+     "trades_jahr": 100.3836100439078
+    },
+    {
+     "rendite": 2.1182164334984686,
+     "rueckgang": 14.308677999698954,
+     "treffer": 52.68268195158328,
+     "schnitt_r": 0.02545266600032408,
+     "trades_jahr": 100.03279363336992
+    },
+    {
+     "rendite": 5.535691377512689,
+     "rueckgang": 9.467978669966923,
+     "treffer": 55.028830075678,
+     "schnitt_r": 0.09651281815642473,
+     "trades_jahr": 103.64119099890229
+    },
+    {
+     "rendite": 1.2490865490937004,
+     "rueckgang": 16.30632323969142,
+     "treffer": 53.344105196266945,
+     "schnitt_r": 0.030259963544411062,
+     "trades_jahr": 95.39700535126234
+    },
+    {
+     "rendite": 3.1229197826975197,
+     "rueckgang": 15.671945148174885,
+     "treffer": 53.793020282591236,
+     "schnitt_r": 0.06658167386460716,
+     "trades_jahr": 100.55901824917672
+    },
+    {
+     "rendite": -0.4940648148472032,
+     "rueckgang": 17.244253322745184,
+     "treffer": 48.94482864991724,
+     "schnitt_r": 0.0033365639637688294,
+     "trades_jahr": 100.6592515093304
+    },
+    {
+     "rendite": 1.446350812830749,
+     "rueckgang": 13.617991136028554,
+     "treffer": 53.34793374720365,
+     "schnitt_r": 0.031513663837490505,
+     "trades_jahr": 100.0077353183315
+    },
+    {
+     "rendite": 2.528252995186171,
+     "rueckgang": 14.943630181620659,
+     "treffer": 53.30798537751231,
+     "schnitt_r": 0.04869631686041395,
+     "trades_jahr": 100.95995128979143
+    }
+   ]
+  },
+  "idee": {
+   "2010-01-01": [
+    {
+     "rendite": 10.145614231850525,
+     "rueckgang": 16.75006109399999,
+     "treffer": 57.475713296679146,
+     "schnitt_r": 0.12736882032825053,
+     "trades_jahr": 125.51710002744235
+    },
+    {
+     "rendite": 15.39008133215807,
+     "rueckgang": 14.991898455973619,
+     "treffer": 59.06738151971952,
+     "schnitt_r": 0.16355379521843263,
+     "trades_jahr": 126.04332464324916
+    },
+    {
+     "rendite": 13.334972726664494,
+     "rueckgang": 10.683855296391396,
+     "treffer": 57.58725187984011,
+     "schnitt_r": 0.139640760845826,
+     "trades_jahr": 117.87431394072448
+    },
+    {
+     "rendite": 10.91616130089555,
+     "rueckgang": 16.740619639269653,
+     "treffer": 55.262416091937396,
+     "schnitt_r": 0.1284336050872052,
+     "trades_jahr": 122.20940244237102
+    },
+    {
+     "rendite": 9.975100365324927,
+     "rueckgang": 21.641563828914663,
+     "treffer": 54.887388364704506,
+     "schnitt_r": 0.1142620693833737,
+     "trades_jahr": 121.8084694017563
+    },
+    {
+     "rendite": 9.163116730187122,
+     "rueckgang": 10.83827328065223,
+     "treffer": 55.65527096964659,
+     "schnitt_r": 0.12127636646880549,
+     "trades_jahr": 126.01826632821076
+    },
+    {
+     "rendite": 9.617585429347567,
+     "rueckgang": 14.880898030437242,
+     "treffer": 56.95056393704523,
+     "schnitt_r": 0.09558662961573211,
+     "trades_jahr": 121.10683658068056
+    },
+    {
+     "rendite": 11.933659080830791,
+     "rueckgang": 16.729501336147344,
+     "treffer": 57.729770618381096,
+     "schnitt_r": 0.12519011839686256,
+     "trades_jahr": 126.56954925905598
+    }
+   ],
+   "2015-01-01": [
+    {
+     "rendite": 3.992541369741473,
+     "rueckgang": 14.401212181653689,
+     "treffer": 54.24463292221536,
+     "schnitt_r": 0.051658478077405055,
+     "trades_jahr": 116.31175391389432
+    },
+    {
+     "rendite": -0.5446365555690794,
+     "rueckgang": 26.97172990922746,
+     "treffer": 52.66987077313439,
+     "schnitt_r": 0.0068546284746259425,
+     "trades_jahr": 107.82380136986302
+    },
+    {
+     "rendite": 4.731401240252037,
+     "rueckgang": 22.312695768724474,
+     "treffer": 55.52399647760313,
+     "schnitt_r": 0.06358658023787007,
+     "trades_jahr": 120.33236301369864
+    },
+    {
+     "rendite": 2.2474197114187633,
+     "rueckgang": 19.409394884402914,
+     "treffer": 54.36639688784405,
+     "schnitt_r": 0.028849812732458555,
+     "trades_jahr": 112.11245107632095
+    },
+    {
+     "rendite": 6.744045220625794,
+     "rueckgang": 16.39045101434037,
+     "treffer": 56.393661727840964,
+     "schnitt_r": 0.07377709652862073,
+     "trades_jahr": 113.63134784735813
+    },
+    {
+     "rendite": 1.9432958791216093,
+     "rueckgang": 22.197293459440196,
+     "treffer": 54.820882166326484,
+     "schnitt_r": 0.03556343387658591,
+     "trades_jahr": 110.98668052837573
+    },
+    {
+     "rendite": 3.8877245747424016,
+     "rueckgang": 21.20552289135346,
+     "treffer": 53.814003599809794,
+     "schnitt_r": 0.04236513314758517,
+     "trades_jahr": 106.51933708414873
+    },
+    {
+     "rendite": 6.339198761917575,
+     "rueckgang": 23.658275642946755,
+     "treffer": 56.77666666359384,
+     "schnitt_r": 0.08339397589510128,
+     "trades_jahr": 116.57979452054795
+    }
+   ],
+   "2022-01-01": [
+    {
+     "rendite": 3.353106434727904,
+     "rueckgang": 12.327135491494733,
+     "treffer": 54.70351446771919,
+     "schnitt_r": 0.06483200357614076,
+     "trades_jahr": 96.92556256860593
+    },
+    {
+     "rendite": 2.9519573581212626,
+     "rueckgang": 14.12269888641881,
+     "treffer": 53.0051992246374,
+     "schnitt_r": 0.03918460829087482,
+     "trades_jahr": 96.34922132272229
+    },
+    {
+     "rendite": 3.3195557519016763,
+     "rueckgang": 10.32226057814652,
+     "treffer": 55.54423027896161,
+     "schnitt_r": 0.06992763158554416,
+     "trades_jahr": 99.8824437431394
+    },
+    {
+     "rendite": 1.0785049291803128,
+     "rueckgang": 12.637690873437444,
+     "treffer": 53.987662308857054,
+     "schnitt_r": 0.042633638439587715,
+     "trades_jahr": 92.79094058726673
+    },
+    {
+     "rendite": 2.850917200794462,
+     "rueckgang": 15.203307556410284,
+     "treffer": 53.691403680945086,
+     "schnitt_r": 0.04782098778565475,
+     "trades_jahr": 97.35155392425904
+    },
+    {
+     "rendite": 0.5550309419774219,
+     "rueckgang": 13.463555604815669,
+     "treffer": 51.650536419322776,
+     "schnitt_r": 0.026684238565308084,
+     "trades_jahr": 97.65225370472007
+    },
+    {
+     "rendite": -0.3252990753440585,
+     "rueckgang": 14.850413589460352,
+     "treffer": 52.17399418436294,
+     "schnitt_r": 0.025595164612495565,
+     "trades_jahr": 91.63825809549945
+    },
+    {
+     "rendite": 4.501199588595947,
+     "rueckgang": 12.74072193684988,
+     "treffer": 56.0968558878582,
+     "schnitt_r": 0.08193363310912852,
+     "trades_jahr": 93.89350644895717
+    }
+   ]
+  },
+  "zufall": []
+ },
+ "sekunden": 342
+}

@@ -3,7 +3,7 @@ tags: [lernen, forschung, uebersicht]
 ---
 # 🔬 Was der Bot schon weiß
 
-Stand: 18.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: 25.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz ändert der Bot nie. Zurück zur [[Start|Startseite]] · neue Ideen des Forschungs-Bots: [[Notizen/Forschung – Tagebuch]] · was der Bot aus den eigenen Trades lernt: [[Lehren]].
 
@@ -24,7 +24,7 @@ Alle Ideen, die mit echten Kursen geprüft wurden, auf einen Blick. Diese Notiz 
 pie showData
     title Geprüfte Ideen
     "übernommen" : 6
-    "nicht übernommen" : 90
+    "nicht übernommen" : 91
 ```
 
 ## ✅ Steckt im Bot
@@ -132,6 +132,7 @@ pie showData
 | Sommerpause: keine neuen Käufe von Mai bis Oktober („Sell in May“) | −2,4 / −7,3 / −5,1 Pkt, halb so viele Trades bei gleicher Trefferquote, zufällige Pausen gleich gut | [[Notizen/Forschung – Tagebuch]] |
 | Ruhe vor dem Ausbruch: nur kaufen, wenn die Tagesspanne zuletzt kleiner war (Crabel, NR7) | −2,8 / −1,1 / −4,3 Pkt, 2015–21 mehr Rückgang, liegt mitten im Zufall; auf fairen S&P-500-Listen (14.12.) +0,5 / −0,9 / +1,2 Pkt, nur 5 / 2 / 5 von 8 Listen besser | [[Notizen/Forschung – Tagebuch]] |
 | Saison je Aktie: nicht kaufen in Monaten, in denen die Aktie früher meist schwächer lief (Heston & Sadka) | −4,5 / −1,1 / −1,4 Pkt, 2010–14 schlechter als jeder Zufall, gleiche Trefferquote bei weniger Gewinn je Trade; auf fairen S&P-500-Listen −2,2 / −1,1 / −2,2 Pkt, nur 1 / 2 / 3 von 8 Listen besser | [[Notizen/Forschung – Tagebuch]] |
+| Frosch im Kochtopf: nur kaufen, wenn die Aktie im letzten Jahr an mehr Tagen stieg als fiel (Da, Gurun & Warachka) | −3,8 / −0,1 / +0,6 Pkt, 2010–14 schlechter als jeder Zufall, nur 4–9 % weniger Trades; auf fairen S&P-500-Listen +0,2 / −0,3 / −0,2 Pkt, nur 5 / 3 / 3 von 8 Listen besser | [[Notizen/Forschung – Tagebuch]] |
 
 ## ℹ️ Nur zur Info – der Bot handelt nicht danach
 
