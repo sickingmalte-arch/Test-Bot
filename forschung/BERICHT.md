@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 26.12.2026 14:47 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 26.12.2026 16:45 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 24.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0675 $
 
@@ -38,16 +38,16 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 🟢 1. NFLX · ATR-Ausbruch ↑: Am Mo 28.12. ab 15:30 Uhr (US-Börsenstart) 19 Stück kaufen, Limit 62,32 € (höchster Kaufkurs). Sofort Stop 56,22 € setzen, Ziel 66,67 €. Greift der Stop, verlierst du ca. 99 € (bei Einstieg zum Limit bis 116 €, bei Kurslücken mehr). Spätestens Do 21.01. vor 22:00 Uhr verkaufen (Quartalszahlen Do 21.01. nach Börsenschluss). Ziel-Chance nach Black-Scholes: 33 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 41 % (nur Info – der Stop kann vorher kommen). Musterziel 68,19 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 66,67 €). Boden 54,29 € (13,2 % unter dem Kurs, 4,1 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 60,97 € (−0,8 %: großes Wendetief) · 57,51–58,75 € (−5,7 %: altes Hoch 2×, viel Handel, großes Wendetief) · 56,21 € (−9,5 %: runde Zahl 60 $, viel Handel). Widerstand darüber: 63,22 € (+2,9 %, 1,0 ATR) (nur Info).  
 🟢 2. GOOGL · EMA-Kreuz ↑: Am Mo 28.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 278,62 € (höchster Kaufkurs). Sofort Stop 249,07 € setzen, Ziel 299,73 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 89 €, bei Kurslücken mehr). Spätestens Di 26.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Boden 242,63 € (13,1 % unter dem Kurs, 3,8 ATR, 1-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 270,25–272,52 € (−1,1 %: Kurslücke 2×) · 265,65 € (−3,3 %: viel Handel) · 259,22 € (−5,9 %: großes Wendetief). Widerstand darüber: 282,40 € (+2,9 %, 0,9 ATR). Fallende Trendlinie seit 13.11.: heute bei 277,64 €, Kurs darunter (nur Info).  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+NFLX: Netflix Has Fallen Behind Spotify. Is It Time to Switch Sides? (24/7 Wall St., 26.12. 15:17)  
 NFLX: Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom (Stocktwits, 26.12. 08:19)  
-NFLX: Spotify Cuts 5% of Staff, Citing the “Biggest Shift Since Piracy.” The Stock Is Up 6.6% in 2026 (TIKR, 25.12. 12:18)  
-GOOGL: If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy (Motley Fool, 26.12. 13:50)  
-GOOGL: Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown (TIKR, 26.12. 13:20)  
-AAPL: Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning (24/7 Wall St., 26.12. 14:18)  
-AAPL: Should You Sell Apple Stock Like Warren Buffett Did? (Motley Fool, 26.12. 12:47)  
+GOOGL: 4 Forever Stocks to Buy Right Now for 2027 (Motley Fool, 26.12. 16:05)  
+GOOGL: Opinion: US Hyperscalers to Spend “Around $1.7 Trillion” in 2027, per Morgan Stanley’s Serena Tang. So Who Collects the Most? (TIKR, 26.12. 15:50)  
+AAPL: Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day (Yahoo Finance, 26.12. 15:00)  
+AAPL: Who Should Control Access to AI? Nadim Kobeissi Says Not the AI Labs (Unchained, 26.12. 15:15)  
 XOM: Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip? (24/7 Wall St., 24.12. 18:13)  
 XOM: Why ExxonMobil's Low Debt Matters in a Volatile Energy Market (Zacks, 24.12. 15:14)  
+COST: Costco's $489 million windfall is showing up in shopping carts (TheStreet, 26.12. 15:33)  
 COST: The 4 Best Stocks to Hold If the Market Gets Rough in 2027 (Motley Fool, 26.12. 08:46)  
-COST: If I Were in My 20s, I'd Build a Portfolio Around These 3 Growth Stocks (Motley Fool, 26.12. 04:20)  
 EMA-Kreuz ↑: EMA 9 kreuzt heute die EMA 21 nach oben (neuer Aufwärtstrend), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 ATR-Ausbruch ↑: Schluss erstmals mehr als 2 ATR über der EMA 20 (Keltner-Kanal – Bewegung größer als das normale Schwanken), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
