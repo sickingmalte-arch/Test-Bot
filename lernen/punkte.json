@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026 04:11 Uhr",
+ "stand": "26.12.2026 12:05 Uhr",
  "tag": "2026-12-24",
  "monat": "2026-12",
  "anteil": 0.3,
@@ -2359,7 +2359,7 @@
    },
    "RSG": {
     "strategie": "ruecksetzer_long",
-    "punkte": 0.707,
+    "punkte": 0.6992,
     "rang": 98,
     "beste": true,
     "watchlist": false
