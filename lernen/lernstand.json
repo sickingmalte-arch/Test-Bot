@@ -1,5 +1,5 @@
 {
- "stand": "25.12.2026 12:35 Uhr",
+ "stand": "26.12.2026 04:11 Uhr",
  "tag": "2026-12-24",
  "monat": "2026-12",
  "aktien": 524,
@@ -7,6 +7,7 @@
  "schwelle": 0.5687879126036602,
  "warnungen": [
   "Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).",
+  "Die Kurse vom 25.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 24.12.2026; der nächste Lauf holt sie nach.",
   "Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort."
  ],
  "gelernt": [
@@ -459,7 +460,7 @@
    },
    {
     "fuenftel": 2,
-    "R": 0.027313506369614618,
+    "R": 0.027313506369614625,
     "n": 4788,
     "treffer": 0.5238095238095238
    },
