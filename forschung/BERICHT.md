@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Fr 25.12.2026 18:50 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 26.12.2026 14:47 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 24.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0716 $
+## 📈 SWING-SCANNER · Daten bis 24.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0675 $
 
 2× 🟢 KAUFEN · 3× ⏸ WARTEN · 19× BEOBACHTEN  
 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mi 23.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).  
@@ -11,7 +11,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | Ticker | Signal | Strategie | Kurs | Limit | Stop | Ziel | CRV | Stück | Einsatz | Risiko | Zahlen | News |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [NFLX](https://www.tradingview.com/chart/?symbol=NFLX) | 🟢 KAUFEN | ATR-Ausbruch ↑ | 61,44 | 62,32 | 56,22 | 66,67 | 1,0 | 19 | 1.167 | 99 | Do 21.01. |  |
-| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | 🟢 KAUFEN | EMA-Kreuz ↑ | 274,40 | 278,62 | 249,07 | 299,73 | 1,0 | 3 | 823 | 76 | Mi 03.02. | 📰 Aktienrückkauf |
+| [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | 🟢 KAUFEN | EMA-Kreuz ↑ | 274,40 | 278,62 | 249,07 | 299,73 | 1,0 | 3 | 823 | 76 | Mi 03.02. |  |
 | [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | ⏸ WARTEN | MACD-Wende ↑ pausiert | 323,82 | – | – | – | – | – | – | – | Do 28.01. |  |
 | [XOM](https://www.tradingview.com/chart/?symbol=XOM) | ⏸ WARTEN | Trendlinien-Ausbruch ↑ pausiert | 150,04 | – | – | – | – | – | – | – | Fr 29.01. |  |
 | [COST](https://www.tradingview.com/chart/?symbol=COST) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 985,34 | – | – | – | – | – | – | – | Do 04.03. |  |
@@ -36,18 +36,18 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | [LLY](https://www.tradingview.com/chart/?symbol=LLY) | BEOBACHTEN |  | 1.264,50 | – | – | – | – | – | – | – | Mi 03.02. |  |
 
 🟢 1. NFLX · ATR-Ausbruch ↑: Am Mo 28.12. ab 15:30 Uhr (US-Börsenstart) 19 Stück kaufen, Limit 62,32 € (höchster Kaufkurs). Sofort Stop 56,22 € setzen, Ziel 66,67 €. Greift der Stop, verlierst du ca. 99 € (bei Einstieg zum Limit bis 116 €, bei Kurslücken mehr). Spätestens Do 21.01. vor 22:00 Uhr verkaufen (Quartalszahlen Do 21.01. nach Börsenschluss). Ziel-Chance nach Black-Scholes: 33 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 41 % (nur Info – der Stop kann vorher kommen). Musterziel 68,19 € (Ausbruch: Höhe der Seitwärtsphase nach oben verlängert; der Bot verkauft trotzdem am Ziel 66,67 €). Boden 54,29 € (13,2 % unter dem Kurs, 4,1 ATR, 2-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 60,97 € (−0,8 %: großes Wendetief) · 57,51–58,75 € (−5,7 %: altes Hoch 2×, viel Handel, großes Wendetief) · 56,21 € (−9,5 %: runde Zahl 60 $, viel Handel). Widerstand darüber: 63,22 € (+2,9 %, 1,0 ATR) (nur Info).  
-🟢 2. GOOGL · EMA-Kreuz ↑: Am Mo 28.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 278,62 € (höchster Kaufkurs). Sofort Stop 249,07 € setzen, Ziel 299,73 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 89 €, bei Kurslücken mehr). Spätestens Di 26.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Nachrichten der letzten Tage: 1 gut, 0 schlecht. Boden 242,63 € (13,1 % unter dem Kurs, 3,8 ATR, 1-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 270,25–272,52 € (−1,1 %: Kurslücke 2×) · 265,65 € (−3,3 %: viel Handel) · 259,22 € (−5,9 %: großes Wendetief). Widerstand darüber: 282,40 € (+2,9 %, 0,9 ATR). Fallende Trendlinie seit 13.11.: heute bei 277,64 €, Kurs darunter (nur Info).  
+🟢 2. GOOGL · EMA-Kreuz ↑: Am Mo 28.12. ab 15:30 Uhr (US-Börsenstart) 3 Stück kaufen, Limit 278,62 € (höchster Kaufkurs). Sofort Stop 249,07 € setzen, Ziel 299,73 €. Greift der Stop, verlierst du ca. 76 € (bei Einstieg zum Limit bis 89 €, bei Kurslücken mehr). Spätestens Di 26.01. vor 22:00 Uhr verkaufen (20 Handelstage). Ziel-Chance nach Black-Scholes: 42 % in 20 Handelstagen, bei ähnlichen Signalen bisher wirklich erreicht: 48 % (nur Info – der Stop kann vorher kommen). Boden 242,63 € (13,1 % unter dem Kurs, 3,8 ATR, 1-mal gedreht, unter der 200-Tage-Linie; Stop darüber). Unterstützung darunter: 270,25–272,52 € (−1,1 %: Kurslücke 2×) · 265,65 € (−3,3 %: viel Handel) · 259,22 € (−5,9 %: großes Wendetief). Widerstand darüber: 282,40 € (+2,9 %, 0,9 ATR). Fallende Trendlinie seit 13.11.: heute bei 277,64 €, Kurs darunter (nur Info).  
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
+NFLX: Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom (Stocktwits, 26.12. 08:19)  
 NFLX: Spotify Cuts 5% of Staff, Citing the “Biggest Shift Since Piracy.” The Stock Is Up 6.6% in 2026 (TIKR, 25.12. 12:18)  
-NFLX: Netflix Stock Fell 33% in 2026. Is It Finally a Buy? (Motley Fool, 25.12. 03:11)  
-GOOGL \[Aktienrückkauf\]: NIQ Q3: Google Partnership and a New Buyback (Motley Fool, 25.12. 15:42)  
-GOOGL: Prediction: This Stock Could Double by the End of 2027 (24/7 Wall St., 25.12. 18:04)  
-AAPL: Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others. (International Business Times, 25.12. 15:34)  
-AAPL: This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection (Simply Wall St., 25.12. 13:37)  
+GOOGL: If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy (Motley Fool, 26.12. 13:50)  
+GOOGL: Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown (TIKR, 26.12. 13:20)  
+AAPL: Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning (24/7 Wall St., 26.12. 14:18)  
+AAPL: Should You Sell Apple Stock Like Warren Buffett Did? (Motley Fool, 26.12. 12:47)  
 XOM: Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip? (24/7 Wall St., 24.12. 18:13)  
 XOM: Why ExxonMobil's Low Debt Matters in a Volatile Energy Market (Zacks, 24.12. 15:14)  
-COST: Most major retailers are closed on Christmas, but not these (TheStreet, 25.12. 15:00)  
-COST: Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem (TIKR, 25.12. 11:02)  
+COST: The 4 Best Stocks to Hold If the Market Gets Rough in 2027 (Motley Fool, 26.12. 08:46)  
+COST: If I Were in My 20s, I'd Build a Portfolio Around These 3 Growth Stocks (Motley Fool, 26.12. 04:20)  
 EMA-Kreuz ↑: EMA 9 kreuzt heute die EMA 21 nach oben (neuer Aufwärtstrend), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 ATR-Ausbruch ↑: Schluss erstmals mehr als 2 ATR über der EMA 20 (Keltner-Kanal – Bewegung größer als das normale Schwanken), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
@@ -71,6 +71,7 @@ Worauf es am meisten achtet: Anteil Aktien über 50-Tage-Linie (je niedriger, de
 Häufigste Fehler (alle Signale, 12 Monate): Branche schwach 14 %, Zeitstopp ohne Schwung 14 %, Absturz des Gesamtmarkts 10 %, Quartalszahlen 10 %.  
 Fehler-Analyse der letzten Verluste im Übungsdepot: INTU -0,3 R: Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung · MSFT -0,8 R: Absturz des Gesamtmarkts, Branche schwach · JPM -0,7 R: Absturz des Gesamtmarkts  
 ⚠️ Daten des Lern-Laufs: Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).  
+⚠️ Daten des Lern-Laufs: Die Kurse vom 25.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 24.12.2026; der nächste Lauf holt sie nach.  
 ⚠️ Daten des Lern-Laufs: Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort.  
 Alles dazu: /home/runner/work/Test-Bot/Test-Bot/lernen/LERNEN.md · ehrlicher Rückblick: /home/runner/work/Test-Bot/Test-Bot/lernen/RUECKBLICK.md  
 
