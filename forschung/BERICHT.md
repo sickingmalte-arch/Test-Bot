@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 26.12.2026 16:45 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 26.12.2026 17:54 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 24.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0675 $
 
@@ -14,7 +14,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | [GOOGL](https://www.tradingview.com/chart/?symbol=GOOGL) | 🟢 KAUFEN | EMA-Kreuz ↑ | 274,40 | 278,62 | 249,07 | 299,73 | 1,0 | 3 | 823 | 76 | Mi 03.02. |  |
 | [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | ⏸ WARTEN | MACD-Wende ↑ pausiert | 323,82 | – | – | – | – | – | – | – | Do 28.01. |  |
 | [XOM](https://www.tradingview.com/chart/?symbol=XOM) | ⏸ WARTEN | Trendlinien-Ausbruch ↑ pausiert | 150,04 | – | – | – | – | – | – | – | Fr 29.01. |  |
-| [COST](https://www.tradingview.com/chart/?symbol=COST) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 985,34 | – | – | – | – | – | – | – | Do 04.03. |  |
+| [COST](https://www.tradingview.com/chart/?symbol=COST) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 985,34 | – | – | – | – | – | – | – | Do 04.03. | 📰 Warnung (Bilanz/Insolvenz/Delisting) |
 | [SE](https://www.tradingview.com/chart/?symbol=SE) | BEOBACHTEN |  | 71,96 | – | – | – | – | – | – | – | Di 02.03. |  |
 | [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 12,42 | – | – | – | – | – | – | – | Mo 01.03. |  |
 | [NOW](https://www.tradingview.com/chart/?symbol=NOW) | BEOBACHTEN |  | 75,19 | – | – | – | – | – | – | – | Mi 27.01. |  |
@@ -40,14 +40,14 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
 NFLX: Netflix Has Fallen Behind Spotify. Is It Time to Switch Sides? (24/7 Wall St., 26.12. 15:17)  
 NFLX: Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom (Stocktwits, 26.12. 08:19)  
-GOOGL: 4 Forever Stocks to Buy Right Now for 2027 (Motley Fool, 26.12. 16:05)  
-GOOGL: Opinion: US Hyperscalers to Spend “Around $1.7 Trillion” in 2027, per Morgan Stanley’s Serena Tang. So Who Collects the Most? (TIKR, 26.12. 15:50)  
+GOOGL: The Calculator Company Is Beating Every Magnificent Seven Stock in 2026 (24/7 Wall St., 26.12. 17:27)  
+GOOGL: Meet President Donald Trump's 3 Largest Stock Holdings (Motley Fool, 26.12. 17:26)  
 AAPL: Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day (Yahoo Finance, 26.12. 15:00)  
-AAPL: Who Should Control Access to AI? Nadim Kobeissi Says Not the AI Labs (Unchained, 26.12. 15:15)  
+AAPL: The Calculator Company Is Beating Every Magnificent Seven Stock in 2026 (24/7 Wall St., 26.12. 17:27)  
 XOM: Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip? (24/7 Wall St., 24.12. 18:13)  
 XOM: Why ExxonMobil's Low Debt Matters in a Volatile Energy Market (Zacks, 24.12. 15:14)  
+COST \[Warnung (Bilanz/Insolvenz/Delisting)\]: Costco and Nordstrom supplier files for Chapter 11 bankruptcy (TheStreet, 26.12. 17:33)  
 COST: Costco's $489 million windfall is showing up in shopping carts (TheStreet, 26.12. 15:33)  
-COST: The 4 Best Stocks to Hold If the Market Gets Rough in 2027 (Motley Fool, 26.12. 08:46)  
 EMA-Kreuz ↑: EMA 9 kreuzt heute die EMA 21 nach oben (neuer Aufwärtstrend), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 ATR-Ausbruch ↑: Schluss erstmals mehr als 2 ATR über der EMA 20 (Keltner-Kanal – Bewegung größer als das normale Schwanken), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
