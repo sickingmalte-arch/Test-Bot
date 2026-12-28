@@ -175,6 +175,28 @@
    "verhaeltnis": 1.6112853131024256,
    "modell_geld_guenstig": 0.46552224816476295,
    "modell_geld_teuer": 0.8553258874670102
+  },
+  {
+   "datum": "2026-12-28",
+   "ticker": "GOOGL",
+   "strategie": "ema_kreuz_long",
+   "kurs": 288.91,
+   "ziel": 319.94657091394936,
+   "stop": 265.8734364102694,
+   "basis": 320.0,
+   "verfall": "2027-01-22",
+   "tage": 25,
+   "geld": 1.18,
+   "brief": 1.32,
+   "letzter": 1.3,
+   "umsatz": 42.0,
+   "offene": 1173.0,
+   "iv_yahoo": 0.31055376953124997,
+   "rv20": 0.40262793662019497,
+   "iv_mitte": 0.3089737949614002,
+   "verhaeltnis": 0.7673928380505297,
+   "modell_geld_guenstig": 2.8331968215328254,
+   "modell_geld_teuer": 5.00137026133601
   }
  ],
  "ausgelassen": [
