@@ -20,8 +20,8 @@ tags:
 ### So endeten die Trades
 
 - Ziel: 117× (28 %), Ø +0,97 R
-- Zeitstopp: 110× (26 %), Ø +0,01 R
-- Stop: 82× (19 %), Ø -0,98 R
+- Zeitstopp: 109× (26 %), Ø +0,01 R
+- Stop: 83× (20 %), Ø -0,98 R
 - vor Quartalszahlen: 80× (19 %), Ø -0,02 R
 - Stop (Kurslücke): 17× (4 %), Ø -1,11 R
 - Ziel (Kurslücke): 16× (4 %), Ø +1,05 R
