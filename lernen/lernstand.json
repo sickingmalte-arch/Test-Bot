@@ -1,13 +1,12 @@
 {
- "stand": "26.12.2026 12:05 Uhr",
- "tag": "2026-12-24",
+ "stand": "29.12.2026 06:01 Uhr",
+ "tag": "2026-12-28",
  "monat": "2026-12",
  "aktien": 524,
  "anteil": 0.3,
  "schwelle": 0.5687879126036602,
  "warnungen": [
   "Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).",
-  "Die Kurse vom 25.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 24.12.2026; der nächste Lauf holt sie nach.",
   "Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort."
  ],
  "gelernt": [
@@ -450,105 +449,105 @@
  "training": 482625,
  "training_bis": "2026-11-30",
  "guete": {
-  "auc": 0.5155105519901247,
+  "auc": 0.5148160547446055,
   "fuenftel": [
    {
     "fuenftel": 1,
-    "R": -0.04428419043754793,
-    "n": 4788,
-    "treffer": 0.47953216374269003
+    "R": -0.04224357886038825,
+    "n": 4800,
+    "treffer": 0.480625
    },
    {
     "fuenftel": 2,
-    "R": 0.027313506369614625,
-    "n": 4788,
-    "treffer": 0.5238095238095238
+    "R": 0.028557338248208584,
+    "n": 4800,
+    "treffer": 0.525625
    },
    {
     "fuenftel": 3,
-    "R": -0.008241927695809271,
-    "n": 4788,
-    "treffer": 0.5056390977443609
+    "R": -0.010476616409877746,
+    "n": 4800,
+    "treffer": 0.50375
    },
    {
     "fuenftel": 4,
-    "R": -0.02144727959469304,
-    "n": 4788,
-    "treffer": 0.5071010860484545
+    "R": -0.0207841080244222,
+    "n": 4800,
+    "treffer": 0.5079166666666667
    },
    {
     "fuenftel": 5,
-    "R": -0.009951462036920714,
-    "n": 4788,
-    "treffer": 0.5225563909774437
+    "R": -0.010200883073189912,
+    "n": 4800,
+    "treffer": 0.5222916666666667
    }
   ],
   "auc_je_jahr": {
    "2025": 0.4742589459986988,
-   "2026": 0.5182370156046068
+   "2026": 0.5173778039233109
   },
-  "n": 23940
+  "n": 24000
  },
  "fehler": {
   "tabelle": [
    {
     "grund": "branche",
     "text": "Branche schwach",
-    "alle": 0.14158833837820614,
+    "alle": 0.1414494596312778,
     "ausgewaehlt": 0.1587323747033366
    },
    {
     "grund": "zeit",
     "text": "Zeitstopp ohne Schwung",
-    "alle": 0.1368886410705751,
+    "alle": 0.13739669421487602,
     "ausgewaehlt": 0.14128158592768394
    },
    {
     "grund": "markt",
     "text": "Absturz des Gesamtmarkts",
-    "alle": 0.09925123466624183,
+    "alle": 0.09988874761602035,
     "ausgewaehlt": 0.08306575457210666
    },
    {
     "grund": "zahlen",
     "text": "Quartalszahlen",
-    "alle": 0.09905209494981679,
+    "alle": 0.09881595677050223,
     "ausgewaehlt": 0.05793661873516683
    },
    {
     "grund": "normal",
     "text": "Normales Auf und Ab (kein besonderer Grund)",
-    "alle": 0.09208220487494026,
+    "alle": 0.09186268277177369,
     "ausgewaehlt": 0.10582158313555773
    },
    {
     "grund": "stop_eng",
     "text": "Stop zu eng (Kurs war danach schnell wieder über dem Einstieg)",
-    "alle": 0.04325314640751952,
+    "alle": 0.04322949777495232,
     "ausgewaehlt": 0.05193354739634232
    },
    {
     "grund": "zu_spaet",
     "text": "Signal zu spät (Aktie war schon weit gelaufen)",
-    "alle": 0.03823482555360841,
+    "alle": 0.03814367450731087,
     "ausgewaehlt": 0.024710316906324165
    },
    {
     "grund": "kursluecke",
     "text": "Kurslücke unter den Stop (über Nacht)",
-    "alle": 0.03026923689660666,
+    "alle": 0.030197075651621105,
     "ausgewaehlt": 0.03867094792684629
    },
    {
     "grund": "nachricht",
     "text": "Plötzlicher Einbruch nur dieser Aktie (vermutlich eine Nachricht)",
-    "alle": 0.010434921140672297,
+    "alle": 0.010410044500953591,
     "ausgewaehlt": 0.006701102889850622
    }
   ],
-  "n_alle": 25108,
+  "n_alle": 25168,
   "n_ausgewaehlt": 7163,
-  "verlust_alle": 0.48976421857575275,
+  "verlust_alle": 0.4894707565162111,
   "verlust_ausgewaehlt": 0.490855786681558
  },
  "bot_trades": [

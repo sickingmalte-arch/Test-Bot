@@ -1,16 +1,15 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 26.12.2026 12:05 Uhr · Kurse bis 24.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 29.12.2026 06:01 Uhr · Kurse bis 28.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
 ## ⚠️ Daten
 
 - ⚠️ Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).
-- ⚠️ Die Kurse vom 25.12.2026 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 24.12.2026; der nächste Lauf holt sie nach.
 - ⚠️ Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort.
 
-## 📋 Kauf-Signale vom 24.12.2026 mit Punktzahl
+## 📋 Kauf-Signale vom 28.12.2026 mit Punktzahl
 
 Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = besser als so viel Prozent der Signale der 12 Monate davor. ✅ = unter den besten 30 % (Kauf-Schwelle diesen Monat: 57 %).
 
@@ -18,47 +17,45 @@ Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = 
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| COST | Rücksetzer | 68 % | 97 | ✅ |
-| NFLX | ATR-Ausbruch | 68 % | 97 | ✅ |
-| AAPL | MACD-Wende | 66 % | 94 | ✅ |
-| XOM | Trendlinien-Ausbruch | 65 % | 92 | ✅ |
-| GOOGL | EMA-Kreuz | 64 % | 90 | ✅ |
+| AMD | Rücksetzer | 61 % | 85 | ✅ |
+| COST | Rücksetzer | 56 % | 64 | – |
+| TSLA | Rücksetzer | 51 % | 34 | – |
 
-**Ganzer Markt – die 15 besten von 113 Signalen** (nur zum Lernen und Vergleichen):
+**Ganzer Markt – die 15 besten von 80 Signalen** (nur zum Lernen und Vergleichen):
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| DTE | MACD-Wende | 74 % | 99 | ✅ |
-| CMS | MACD-Wende | 74 % | 99 | ✅ |
-| VICI | MACD-Wende | 74 % | 99 | ✅ |
-| LNT | Rücksetzer | 73 % | 99 | ✅ |
-| O | EMA-Kreuz | 73 % | 99 | ✅ |
-| NDSN | Rücksetzer | 72 % | 99 | ✅ |
-| D | MACD-Wende | 72 % | 99 | ✅ |
-| INVH | Squeeze-Ausbruch | 72 % | 99 | ✅ |
-| XEL | MACD-Wende | 72 % | 99 | ✅ |
-| AEP | MACD-Wende | 72 % | 99 | ✅ |
-| HSIC | EMA-Kreuz | 71 % | 98 | ✅ |
-| VMRK | ATR-Ausbruch | 71 % | 98 | ✅ |
-| PSA | Rücksetzer | 71 % | 98 | ✅ |
-| GD | Trendlinien-Ausbruch | 71 % | 98 | ✅ |
-| UDR | ATR-Ausbruch | 70 % | 98 | ✅ |
+| REG | Rücksetzer | 67 % | 95 | ✅ |
+| VICI | EMA-Kreuz | 65 % | 93 | ✅ |
+| MRNA | RSI-2-Rücksetzer | 65 % | 92 | ✅ |
+| WEC | MACD-Wende | 64 % | 91 | ✅ |
+| O | MACD-Wende | 63 % | 90 | ✅ |
+| FRT | MACD-Wende | 63 % | 90 | ✅ |
+| CMS | EMA-Kreuz | 63 % | 89 | ✅ |
+| D | EMA-Kreuz | 62 % | 88 | ✅ |
+| ED | Rücksetzer | 62 % | 87 | ✅ |
+| HSIC | Rücksetzer | 61 % | 86 | ✅ |
+| FIX | Rücksetzer | 61 % | 86 | ✅ |
+| SPG | Rücksetzer | 61 % | 85 | ✅ |
+| AMD | Rücksetzer | 61 % | 85 | ✅ |
+| WM | EMA-Kreuz | 61 % | 84 | ✅ |
+| DAL | Rücksetzer | 60 % | 83 | ✅ |
 
 ## 🧠 Was das Modell gelernt hat
 
 Modell für 2026-12: trainiert am Monatsanfang mit **482.625 abgeschlossenen gedachten Trades** (alle Kauf-Signale aller Aktien seit 2008, Ergebnis bekannt bis 2026-11-30).
 
-**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (23940 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
+**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (24000 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
 
 | Punktzahl | Trefferquote | Ø Ergebnis |
 |---|---:|---:|
 | bestes Fünftel | 52 % | -0,01 R |
 | 2. Fünftel | 51 % | -0,02 R |
-| Mitte | 51 % | -0,01 R |
-| 4. Fünftel | 52 % | +0,03 R |
+| Mitte | 50 % | -0,01 R |
+| 4. Fünftel | 53 % | +0,03 R |
 | schlechtestes Fünftel | 48 % | -0,04 R |
 
-Trennschärfe (AUC): 0,52 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Börsenkurse brauchbar.
+Trennschärfe (AUC): 0,51 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Börsenkurse brauchbar.
 
 **Worauf es am meisten achtet** (Modell bis 2025-12-01, geprüft an den 12 Monaten danach: Wie viel schlechter wird die Vorhersage, wenn man das Merkmal durcheinanderwürfelt?):
 
@@ -79,7 +76,7 @@ Trennschärfe (AUC): 0,52 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Bö
 
 ## 🔎 Häufigste Fehler
 
-Alle gedachten Trades der letzten 12 Monate: 25108 Signale, davon verloren 49 %. Von den 7163 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
+Alle gedachten Trades der letzten 12 Monate: 25168 Signale, davon verloren 49 %. Von den 7163 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
 
 | Warum verloren? | bei allen Signalen | bei ✅ |
 |---|---:|---:|
@@ -87,7 +84,7 @@ Alle gedachten Trades der letzten 12 Monate: 25108 Signale, davon verloren 49 %.
 | Zeitstopp ohne Schwung | 14 % | 14 % |
 | Absturz des Gesamtmarkts | 10 % | 8 % ↓ |
 | Quartalszahlen | 10 % | 6 % ↓ |
-| Normales Auf und Ab (kein besonderer Grund) | 9 % | 11 % |
+| Normales Auf und Ab (kein besonderer Grund) | 9 % | 11 % ↑ |
 | Stop zu eng (Kurs war danach schnell wieder über dem Einstieg) | 4 % | 5 % ↑ |
 | Signal zu spät (Aktie war schon weit gelaufen) | 4 % | 2 % ↓ |
 | Kurslücke unter den Stop (über Nacht) | 3 % | 4 % ↑ |
