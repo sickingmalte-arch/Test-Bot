@@ -1,6 +1,6 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 29.12.2026 13:37 Uhr · Kurse bis 28.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 30.12.2026 04:40 Uhr · Kurse bis 29.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
@@ -9,7 +9,7 @@ Stand: 29.12.2026 13:37 Uhr · Kurse bis 28.12.2026 · 524 Aktien (S&P 500, Nasd
 - ⚠️ Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).
 - ⚠️ Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort.
 
-## 📋 Kauf-Signale vom 28.12.2026 mit Punktzahl
+## 📋 Kauf-Signale vom 29.12.2026 mit Punktzahl
 
 Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = besser als so viel Prozent der Signale der 12 Monate davor. ✅ = unter den besten 30 % (Kauf-Schwelle diesen Monat: 57 %).
 
@@ -17,35 +17,35 @@ Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = 
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| AMD | Rücksetzer | 61 % | 85 | ✅ |
-| COST | Rücksetzer | 56 % | 64 | – |
-| TSLA | Rücksetzer | 51 % | 34 | – |
+| COST | Rücksetzer | 55 % | 61 | – |
+| TSLA | Rücksetzer | 52 % | 41 | – |
+| SE | Rücksetzer | 52 % | 38 | – |
 
-**Ganzer Markt – die 15 besten von 80 Signalen** (nur zum Lernen und Vergleichen):
+**Ganzer Markt – die 15 besten von 77 Signalen** (nur zum Lernen und Vergleichen):
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| REG | Rücksetzer | 67 % | 95 | ✅ |
-| VICI | EMA-Kreuz | 65 % | 93 | ✅ |
-| MRNA | RSI-2-Rücksetzer | 65 % | 92 | ✅ |
-| WEC | MACD-Wende | 64 % | 91 | ✅ |
-| O | MACD-Wende | 63 % | 90 | ✅ |
-| FRT | MACD-Wende | 63 % | 90 | ✅ |
-| CMS | EMA-Kreuz | 63 % | 89 | ✅ |
-| D | EMA-Kreuz | 62 % | 88 | ✅ |
-| ED | Rücksetzer | 62 % | 87 | ✅ |
-| HSIC | Rücksetzer | 61 % | 86 | ✅ |
-| FIX | Rücksetzer | 61 % | 86 | ✅ |
-| SPG | Rücksetzer | 61 % | 85 | ✅ |
-| AMD | Rücksetzer | 61 % | 85 | ✅ |
-| WM | EMA-Kreuz | 61 % | 84 | ✅ |
-| DAL | Rücksetzer | 60 % | 83 | ✅ |
+| DUK | MACD-Wende | 66 % | 94 | ✅ |
+| KIM | MACD-Wende | 65 % | 93 | ✅ |
+| BE | Rücksetzer | 64 % | 91 | ✅ |
+| XEL | EMA-Kreuz | 63 % | 89 | ✅ |
+| SPG | Rücksetzer | 63 % | 89 | ✅ |
+| FIX | Rücksetzer | 62 % | 87 | ✅ |
+| ES | MACD-Wende | 61 % | 86 | ✅ |
+| ED | MACD-Wende | 61 % | 85 | ✅ |
+| EXR | MACD-Wende | 61 % | 85 | ✅ |
+| LII | Rücksetzer | 61 % | 84 | ✅ |
+| BXP | Rücksetzer | 61 % | 84 | ✅ |
+| ZTS | Rücksetzer | 60 % | 83 | ✅ |
+| WM | MACD-Wende | 60 % | 83 | ✅ |
+| KHC | MACD-Wende | 59 % | 78 | ✅ |
+| JBHT | Rücksetzer | 59 % | 77 | ✅ |
 
 ## 🧠 Was das Modell gelernt hat
 
 Modell für 2026-12: trainiert am Monatsanfang mit **482.625 abgeschlossenen gedachten Trades** (alle Kauf-Signale aller Aktien seit 2008, Ergebnis bekannt bis 2026-11-30).
 
-**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (24000 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
+**Trennt es gute von schlechten Signalen?** Letzte 12 Monate (24061 gedachte Trades, jeder Monat mit dem Modell, das damals galt – also ohne Blick in die Zukunft):
 
 | Punktzahl | Trefferquote | Ø Ergebnis |
 |---|---:|---:|
@@ -76,7 +76,7 @@ Trennschärfe (AUC): 0,51 – 0,50 wäre Münzwurf, ab etwa 0,55 ist es für Bö
 
 ## 🔎 Häufigste Fehler
 
-Alle gedachten Trades der letzten 12 Monate: 25168 Signale, davon verloren 49 %. Von den 7163 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
+Alle gedachten Trades der letzten 12 Monate: 25231 Signale, davon verloren 49 %. Von den 7163 Signalen mit ✅ verloren 49 %. Lernt das Modell aus den Fehlern, kommen sie bei ✅ seltener vor:
 
 | Warum verloren? | bei allen Signalen | bei ✅ |
 |---|---:|---:|
