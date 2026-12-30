@@ -4,7 +4,7 @@ typ: "start"
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # 🧠 Gehirn des Swing-Bots
 
-Stand: Kurse bis Mo 28.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
+Stand: Kurse bis Di 29.12.2026 · Simulation mit Spielgeld, keine Anlageberatung.
 
 ```mermaid
 flowchart TB
@@ -18,7 +18,7 @@ flowchart TB
     s1["⏸ RSI-2-Rücksetzer ↑<br/>Ø -0,06 R"]
     s2["✅ Gegenbewegung ↑<br/>Ø +0,23 R"]
     s3["⏸ MACD-Wende ↑<br/>Ø -0,12 R"]
-    s4["⏸ Rücksetzer ↑<br/>Ø -0,11 R"]
+    s4["⏸ Rücksetzer ↑<br/>Ø -0,09 R"]
     s5["✅ Squeeze-Ausbruch ↑<br/>Ø +0,15 R"]
     s6["✅ EMA-Kreuz ↑<br/>Ø -0,02 R"]
     s7["✅ ATR-Ausbruch ↑<br/>Ø -0,07 R"]
@@ -28,9 +28,9 @@ flowchart TB
     s2 ~~~ s7
     s3 ~~~ s8
   end
-  tb["📓 Tagebuch<br/>3.373 gedachte Trades"]
+  tb["📓 Tagebuch<br/>3.369 gedachte Trades"]
   sig["🎯 Signale heute<br/>0 kaufen · 3 warten"]
-  depot["📒 Übungsdepot<br/>9.835 € (-1,6 %)<br/>6 offen"]
+  depot["📒 Übungsdepot<br/>9.810 € (-1,9 %)<br/>6 offen"]
   lehren["🎓 Lehren<br/>13 abgeschlossene Trades"]
   kurse --> KERN
   termine -->|Sperre| KERN
@@ -63,16 +63,16 @@ flowchart TB
 > - Er **liest [[Meine Regeln]]**: Dort kannst du Aktien sperren und Strategien ausschalten (Kästchen anhaken, dann hochladen – siehe Anleitung).
 > - **Eigene Gedanken** schreibst du am besten in die Trade-Notizen (unter „Meine Gedanken“) oder in eigene Notizen im Ordner `gehirn/Notizen` – die ändert der Bot nie. Die übrigen Seiten schreibt er bei jedem Lauf neu.
 
-## Heute: [[Tage/2026-12-28]] · Diese Woche: [[Wochen/2026-W53|Woche 53]]
+## Heute: [[Tage/2026-12-29]] · Diese Woche: [[Wochen/2026-W53|Woche 53]]
 
 - Signale: keine
-- 🔴 Markt: Nasdaq-100 (QQQ) schloss am Do 24.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).
+- 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mo 28.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).
 
 ## Übungsdepot
 
-- 9.835,46 € (-1,6 % seit 2026-10-20) · 6 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
+- 9.810,22 € (-1,9 % seit 2026-10-20) · 6 offen · 13 Trades · Ø -0,04 R · Treffer 54 %
 - Letzte Trades: [[Trades/2026-11-06 XOM RSI-2-Rücksetzer Long|XOM +0,4 R]], [[Trades/2026-11-06 AMZN EMA-Kreuz Long|AMZN +0,1 R]], [[Trades/2026-11-06 COST Ausbruch Long|COST +1,9 R]], [[Trades/2026-10-30 JPM Squeeze-Ausbruch Long|JPM -0,7 R]], [[Trades/2026-11-05 MSFT Ausbruch Long|MSFT -0,8 R]]
-- Rückblick 12 Monate: +1,7 % (alle Aktien kaufen und halten: -0,3 %)
+- Rückblick 12 Monate: +3,0 % (alle Aktien kaufen und halten: -1,2 %)
 
 ## Was der Bot gelernt hat → [[Lehren]]
 

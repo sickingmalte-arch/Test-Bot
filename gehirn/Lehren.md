@@ -18,7 +18,7 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 - [[Strategien/Rückfall Short|Rückfall ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,12 R)
 - [[Strategien/MACD-Wende Short|MACD-Wende ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,11 R)
+- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,09 R)
 - [[Strategien/Erholung Short|Erholung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: ✅ aktiv (Ø +0,15 R über die letzten 60 Trades)
 - [[Strategien/Squeeze-Abbruch Short|Squeeze-Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
@@ -35,22 +35,22 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3373 Trades · Ø +0,11 R · Treffer 57 %
+- Insgesamt: 3369 Trades · Ø +0,11 R · Treffer 57 %
 - Ziel: 1083× (32 %), Ø +0,92 R
 - Zeitstopp: 797× (24 %), Ø +0,03 R
-- Stop: 663× (20 %), Ø -0,99 R
-- vor Quartalszahlen: 552× (16 %), Ø -0,00 R
+- Stop: 662× (20 %), Ø -0,99 R
+- vor Quartalszahlen: 549× (16 %), Ø -0,01 R
 - Ziel (Kurslücke): 151× (4 %), Ø +1,09 R
 - Stop (Kurslücke): 127× (4 %), Ø -1,12 R
-- Long: 3373 Trades · Ø +0,11 R · Treffer 57 %
+- Long: 3369 Trades · Ø +0,11 R · Treffer 57 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
 1. [[Aktien/NBIS|NBIS]]: 72 Trades · Ø +0,29 R · Treffer 64 %
-2. [[Aktien/NVDA|NVDA]]: 159 Trades · Ø +0,26 R · Treffer 69 %
+2. [[Aktien/NVDA|NVDA]]: 158 Trades · Ø +0,27 R · Treffer 68 %
 3. [[Aktien/GOOGL|GOOGL]]: 151 Trades · Ø +0,26 R · Treffer 62 %
 …
-22. [[Aktien/MELI|MELI]]: 147 Trades · Ø -0,04 R · Treffer 50 %
+22. [[Aktien/MELI|MELI]]: 146 Trades · Ø -0,05 R · Treffer 49 %
 23. [[Aktien/SOFI|SOFI]]: 124 Trades · Ø -0,05 R · Treffer 48 %
 24. [[Aktien/CRWV|CRWV]]: 30 Trades · Ø -0,19 R · Treffer 47 %
 - Hinweis: Selbst 20–50 Trades je Aktie sind wenig. Sperren kannst du eine Aktie in [[Meine Regeln]].
@@ -58,7 +58,7 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 ### Trefferquote je Aktie (Ziel: über 50 %)
 
 - 18 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
-- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 46 % (136 Trades, Ø -0,02 R), [[Aktien/CRWV|CRWV]] 47 % (30 Trades, Ø -0,19 R), [[Aktien/SOFI|SOFI]] 48 % (124 Trades, Ø -0,05 R), [[Aktien/LLY|LLY]] 48 % (160 Trades, Ø +0,01 R), [[Aktien/MELI|MELI]] 50 % (147 Trades, Ø -0,04 R), [[Aktien/NOW|NOW]] 50 % (148 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
+- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 46 % (136 Trades, Ø -0,02 R), [[Aktien/CRWV|CRWV]] 47 % (30 Trades, Ø -0,19 R), [[Aktien/SOFI|SOFI]] 48 % (124 Trades, Ø -0,05 R), [[Aktien/LLY|LLY]] 48 % (160 Trades, Ø +0,01 R), [[Aktien/MELI|MELI]] 49 % (146 Trades, Ø -0,05 R), [[Aktien/NOW|NOW]] 50 % (148 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
 
 ## 📐 Selbstkontrolle: Ziel-Chance nach Black-Scholes
 
@@ -67,11 +67,11 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
 | unter 30 % | 626 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1253 | 35 % | 41 % | 56 % | +0,09 R |
+| 30–40 % | 1249 | 35 % | 41 % | 56 % | +0,09 R |
 | 40–50 % | 979 | 45 % | 48 % | 57 % | +0,14 R |
 | ab 50 % | 508 | 55 % | 50 % | 56 % | +0,11 R |
 
-- Zusammen: 3366 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3362 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 56 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -81,8 +81,8 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
 | bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1057 | 56 % | +0,11 R |
-| bärisches Kerzenmuster am Signaltag | 594 | 58 % | +0,14 R |
-| kein Kerzenmuster | 1722 | 57 % | +0,11 R |
+| bärisches Kerzenmuster am Signaltag | 593 | 58 % | +0,14 R |
+| kein Kerzenmuster | 1719 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -122,7 +122,7 @@ Der Lern-Lauf spielt jedes Kauf-Signal aller Aktien aus S&P 500 und Nasdaq-100 a
 
 ### Häufigste Fehler aller Kauf-Signale (12 Monate)
 
-Von 25168 gedachten Trades verloren 49 %; von den 7163 mit der besten Punktzahl 49 %.
+Von 25231 gedachten Trades verloren 49 %; von den 7163 mit der besten Punktzahl 49 %.
 
 - Branche schwach: 14 % aller Signale · bei den besten 16 %
 - Zeitstopp ohne Schwung: 14 % aller Signale · bei den besten 14 %
