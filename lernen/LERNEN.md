@@ -1,15 +1,16 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 30.12.2026 12:56 Uhr · Kurse bis 29.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 31.12.2026 04:48 Uhr · Kurse bis 30.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
 ## ⚠️ Daten
 
 - ⚠️ Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).
+- ⚠️ Alte Kurse (nicht bis 30.12.2026) bei 1 Aktien: AMCR – sie werden heute nicht gehandelt.
 - ⚠️ Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort.
 
-## 📋 Kauf-Signale vom 29.12.2026 mit Punktzahl
+## 📋 Kauf-Signale vom 30.12.2026 mit Punktzahl
 
 Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = besser als so viel Prozent der Signale der 12 Monate davor. ✅ = unter den besten 30 % (Kauf-Schwelle diesen Monat: 57 %).
 
@@ -17,29 +18,32 @@ Punktzahl = vom Modell geschätzte Chance, dass der Trade im Plus endet. Rang = 
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| COST | Rücksetzer | 55 % | 61 | – |
-| TSLA | Rücksetzer | 52 % | 41 | – |
-| SE | Rücksetzer | 52 % | 38 | – |
+| CRWV | Rücksetzer | 63 % | 88 | ✅ |
+| COST | Rücksetzer | 60 % | 82 | ✅ |
+| META | RSI-2-Rücksetzer | 54 % | 56 | – |
+| TSLA | Rücksetzer | 53 % | 46 | – |
+| NFLX | Rücksetzer | 53 % | 43 | – |
+| PLTR | Trendlinien-Ausbruch | 50 % | 26 | – |
 
-**Ganzer Markt – die 15 besten von 77 Signalen** (nur zum Lernen und Vergleichen):
+**Ganzer Markt – die 15 besten von 91 Signalen** (nur zum Lernen und Vergleichen):
 
 | Aktie | Strategie | Punktzahl | Rang | |
 |---|---|---:|---:|---|
-| DUK | MACD-Wende | 66 % | 94 | ✅ |
-| KIM | MACD-Wende | 65 % | 93 | ✅ |
-| BE | Rücksetzer | 64 % | 91 | ✅ |
-| XEL | EMA-Kreuz | 63 % | 89 | ✅ |
-| SPG | Rücksetzer | 63 % | 89 | ✅ |
-| FIX | Rücksetzer | 62 % | 87 | ✅ |
-| ES | MACD-Wende | 61 % | 86 | ✅ |
-| ED | MACD-Wende | 61 % | 85 | ✅ |
-| EXR | MACD-Wende | 61 % | 85 | ✅ |
-| LII | Rücksetzer | 61 % | 84 | ✅ |
-| BXP | Rücksetzer | 61 % | 84 | ✅ |
-| ZTS | Rücksetzer | 60 % | 83 | ✅ |
-| WM | MACD-Wende | 60 % | 83 | ✅ |
-| KHC | MACD-Wende | 59 % | 78 | ✅ |
-| JBHT | Rücksetzer | 59 % | 77 | ✅ |
+| DUK | Rücksetzer | 65 % | 93 | ✅ |
+| WEC | Rücksetzer | 65 % | 92 | ✅ |
+| PSA | RSI-2-Rücksetzer | 63 % | 89 | ✅ |
+| VMRK | Rücksetzer | 63 % | 89 | ✅ |
+| AMT | RSI-2-Rücksetzer | 63 % | 89 | ✅ |
+| CRWV | Rücksetzer | 63 % | 88 | ✅ |
+| CL | RSI-2-Rücksetzer | 61 % | 86 | ✅ |
+| ESS | Rücksetzer | 61 % | 85 | ✅ |
+| MAS | RSI-2-Rücksetzer | 61 % | 85 | ✅ |
+| MAA | Rücksetzer | 61 % | 85 | ✅ |
+| INVH | Rücksetzer | 61 % | 84 | ✅ |
+| WM | Rücksetzer | 60 % | 83 | ✅ |
+| COST | Rücksetzer | 60 % | 82 | ✅ |
+| CCI | RSI-2-Rücksetzer | 60 % | 82 | ✅ |
+| FIX | Rücksetzer | 60 % | 81 | ✅ |
 
 ## 🧠 Was das Modell gelernt hat
 

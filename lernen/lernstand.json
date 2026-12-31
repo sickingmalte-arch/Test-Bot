@@ -1,12 +1,13 @@
 {
- "stand": "30.12.2026 12:56 Uhr",
- "tag": "2026-12-29",
+ "stand": "31.12.2026 04:48 Uhr",
+ "tag": "2026-12-30",
  "monat": "2026-12",
  "aktien": 524,
  "anteil": 0.3,
  "schwelle": 0.5687879126036602,
  "warnungen": [
   "Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).",
+  "Alte Kurse (nicht bis 30.12.2026) bei 1 Aktien: AMCR – sie werden heute nicht gehandelt.",
   "Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort."
  ],
  "gelernt": [
@@ -453,31 +454,31 @@
   "fuenftel": [
    {
     "fuenftel": 1,
-    "R": -0.04253268685762234,
+    "R": -0.04253268767161263,
     "n": 4813,
     "treffer": 0.4814045293995429
    },
    {
     "fuenftel": 2,
-    "R": 0.03050135234975842,
+    "R": 0.03050135188661132,
     "n": 4812,
     "treffer": 0.5263923524522028
    },
    {
     "fuenftel": 3,
-    "R": -0.0100037038993147,
+    "R": -0.01000370420228105,
     "n": 4812,
     "treffer": 0.5037406483790524
    },
    {
     "fuenftel": 4,
-    "R": -0.021221884717961177,
+    "R": -0.021221883996136556,
     "n": 4812,
     "treffer": 0.5078969243557773
    },
    {
     "fuenftel": 5,
-    "R": -0.01001454370038892,
+    "R": -0.010014543517806377,
     "n": 4812,
     "treffer": 0.5224438902743143
    }
