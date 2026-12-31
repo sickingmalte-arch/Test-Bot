@@ -10,7 +10,7 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=AMD)
 
-**Stand Di 29.12. 2026:** BEOBACHTEN
+**Stand Mi 30.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Di 02.02.
 
 ## Übungsdepot

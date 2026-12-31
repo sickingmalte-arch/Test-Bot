@@ -7,20 +7,20 @@ tags:
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # EMA-Kreuz ↑
 
-**Status:** ✅ aktiv (Ø -0,02 R über die letzten 60 Trades)
+**Status:** ✅ aktiv (Ø -0,01 R über die letzten 60 Trades)
 
 **Regel:** EMA 9 kreuzt heute die EMA 21 nach oben (neuer Aufwärtstrend), über der 50-Tage-Linie. Stop −3 ATR, Ziel +3 ATR
 
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
-- Letzte 60 Trades: Ø -0,02 R · Treffer 45 % · ± Zufall 0,20 R
-- Ganze Geschichte: 353 Trades · Ø +0,07 R · Treffer 55 %
+- Letzte 60 Trades: Ø -0,01 R · Treffer 47 % · ± Zufall 0,20 R
+- Ganze Geschichte: 354 Trades · Ø +0,07 R · Treffer 55 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
 - Zeitstopp: 105× (30 %), Ø +0,02 R
-- Ziel: 87× (25 %), Ø +0,98 R
+- Ziel: 88× (25 %), Ø +0,98 R
 - vor Quartalszahlen: 68× (19 %), Ø +0,10 R
 - Stop: 67× (19 %), Ø -1,01 R
 - Stop (Kurslücke): 13× (4 %), Ø -1,19 R

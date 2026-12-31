@@ -22,7 +22,7 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 - [[Strategien/Erholung Short|Erholung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: ✅ aktiv (Ø +0,15 R über die letzten 60 Trades)
 - [[Strategien/Squeeze-Abbruch Short|Squeeze-Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: ✅ aktiv (Ø -0,02 R über die letzten 60 Trades)
+- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: ✅ aktiv (Ø -0,01 R über die letzten 60 Trades)
 - [[Strategien/EMA-Kreuz Short|EMA-Kreuz ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: ✅ aktiv (Ø -0,07 R über die letzten 60 Trades)
 - [[Strategien/ATR-Abbruch Short|ATR-Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
@@ -35,14 +35,14 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3369 Trades · Ø +0,11 R · Treffer 57 %
+- Insgesamt: 3368 Trades · Ø +0,11 R · Treffer 57 %
 - Ziel: 1083× (32 %), Ø +0,92 R
 - Zeitstopp: 797× (24 %), Ø +0,03 R
 - Stop: 662× (20 %), Ø -0,99 R
 - vor Quartalszahlen: 549× (16 %), Ø -0,01 R
-- Ziel (Kurslücke): 151× (4 %), Ø +1,09 R
+- Ziel (Kurslücke): 150× (4 %), Ø +1,09 R
 - Stop (Kurslücke): 127× (4 %), Ø -1,12 R
-- Long: 3369 Trades · Ø +0,11 R · Treffer 57 %
+- Long: 3368 Trades · Ø +0,11 R · Treffer 57 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -58,7 +58,7 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 ### Trefferquote je Aktie (Ziel: über 50 %)
 
 - 18 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
-- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 46 % (136 Trades, Ø -0,02 R), [[Aktien/CRWV|CRWV]] 47 % (30 Trades, Ø -0,19 R), [[Aktien/SOFI|SOFI]] 48 % (124 Trades, Ø -0,05 R), [[Aktien/LLY|LLY]] 48 % (160 Trades, Ø +0,01 R), [[Aktien/MELI|MELI]] 49 % (146 Trades, Ø -0,05 R), [[Aktien/NOW|NOW]] 50 % (148 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
+- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 46 % (135 Trades, Ø -0,03 R), [[Aktien/CRWV|CRWV]] 47 % (30 Trades, Ø -0,19 R), [[Aktien/SOFI|SOFI]] 48 % (124 Trades, Ø -0,05 R), [[Aktien/LLY|LLY]] 48 % (160 Trades, Ø +0,01 R), [[Aktien/MELI|MELI]] 49 % (146 Trades, Ø -0,05 R), [[Aktien/NOW|NOW]] 50 % (148 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
 
 ## 📐 Selbstkontrolle: Ziel-Chance nach Black-Scholes
 
@@ -67,11 +67,11 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
 | unter 30 % | 626 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1249 | 35 % | 41 % | 56 % | +0,09 R |
+| 30–40 % | 1247 | 35 % | 41 % | 56 % | +0,09 R |
 | 40–50 % | 979 | 45 % | 48 % | 57 % | +0,14 R |
 | ab 50 % | 508 | 55 % | 50 % | 56 % | +0,11 R |
 
-- Zusammen: 3362 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3360 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 56 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -80,8 +80,8 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1057 | 56 % | +0,11 R |
-| bärisches Kerzenmuster am Signaltag | 593 | 58 % | +0,14 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1054 | 56 % | +0,11 R |
+| bärisches Kerzenmuster am Signaltag | 595 | 58 % | +0,14 R |
 | kein Kerzenmuster | 1719 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
