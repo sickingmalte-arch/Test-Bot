@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026 04:48 Uhr",
+ "stand": "31.12.2026 13:23 Uhr",
  "tag": "2026-12-30",
  "monat": "2026-12",
  "aktien": 524,
@@ -7,7 +7,6 @@
  "schwelle": 0.5687879126036602,
  "warnungen": [
   "Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).",
-  "Alte Kurse (nicht bis 30.12.2026) bei 1 Aktien: AMCR – sie werden heute nicht gehandelt.",
   "Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort."
  ],
  "gelernt": [
