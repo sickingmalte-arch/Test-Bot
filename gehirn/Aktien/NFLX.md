@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=NFLX)
 
-**Stand Mi 30.12. 2026:** ⏸ WARTEN – Rücksetzer ↑ pausiert
+**Stand Do 31.12. 2026:** ⏸ WARTEN – Rücksetzer ↑ pausiert
 **Nächste Quartalszahlen:** Do 21.01.
 
 ## Übungsdepot

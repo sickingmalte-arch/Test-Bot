@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=META)
 
-**Stand Mi 30.12. 2026:** ⏸ WARTEN – RSI-2-Rücksetzer ↑ pausiert
+**Stand Do 31.12. 2026:** ⏸ WARTEN – RSI-2-Rücksetzer ↑ pausiert
 **Nächste Quartalszahlen:** Mi 27.01.
 
 ## Übungsdepot

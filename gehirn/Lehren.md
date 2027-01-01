@@ -35,14 +35,14 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3368 Trades · Ø +0,11 R · Treffer 57 %
-- Ziel: 1083× (32 %), Ø +0,92 R
-- Zeitstopp: 797× (24 %), Ø +0,03 R
-- Stop: 662× (20 %), Ø -0,99 R
+- Insgesamt: 3369 Trades · Ø +0,11 R · Treffer 57 %
+- Ziel: 1082× (32 %), Ø +0,92 R
+- Zeitstopp: 798× (24 %), Ø +0,03 R
+- Stop: 663× (20 %), Ø -0,99 R
 - vor Quartalszahlen: 549× (16 %), Ø -0,01 R
 - Ziel (Kurslücke): 150× (4 %), Ø +1,09 R
 - Stop (Kurslücke): 127× (4 %), Ø -1,12 R
-- Long: 3368 Trades · Ø +0,11 R · Treffer 57 %
+- Long: 3369 Trades · Ø +0,11 R · Treffer 57 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
@@ -67,11 +67,11 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
 | unter 30 % | 626 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1247 | 35 % | 41 % | 56 % | +0,09 R |
-| 40–50 % | 979 | 45 % | 48 % | 57 % | +0,14 R |
+| 30–40 % | 1248 | 35 % | 41 % | 56 % | +0,09 R |
+| 40–50 % | 980 | 45 % | 48 % | 57 % | +0,14 R |
 | ab 50 % | 508 | 55 % | 50 % | 56 % | +0,11 R |
 
-- Zusammen: 3360 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3362 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 56 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -80,9 +80,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1054 | 56 % | +0,11 R |
-| bärisches Kerzenmuster am Signaltag | 595 | 58 % | +0,14 R |
-| kein Kerzenmuster | 1719 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1052 | 56 % | +0,11 R |
+| bärisches Kerzenmuster am Signaltag | 593 | 58 % | +0,14 R |
+| kein Kerzenmuster | 1724 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
