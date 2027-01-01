@@ -1,6 +1,6 @@
 # 🔮 Kronos-Versuch (nach vorne)
 
-Stand 31.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Varianten: small-256 (Kronos-small, Rückblick 256, Temperatur 1,0); small-64 (Kronos-small, Rückblick 64, Temperatur 1,0); small-64-T15 (Kronos-small, Rückblick 64, Temperatur 1,5); base-256 (Kronos-base, Rückblick 256, Temperatur 1,0, nur 3 Signale am Tag). Dazu abgeleitet: Mittel aller Varianten, Mittel ½ + Zufall ½, Mittel geeicht (Schwankung). Nur eine Messung – der Bot kauft nicht danach.
+Stand 01.01.2027 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Varianten: small-256 (Kronos-small, Rückblick 256, Temperatur 1,0); small-64 (Kronos-small, Rückblick 64, Temperatur 1,0); small-64-T15 (Kronos-small, Rückblick 64, Temperatur 1,5); base-256 (Kronos-base, Rückblick 256, Temperatur 1,0, nur 3 Signale am Tag). Dazu abgeleitet: Mittel aller Varianten, Mittel ½ + Zufall ½, Mittel geeicht (Schwankung). Nur eine Messung – der Bot kauft nicht danach.
 
 **Fragen:** (1) Sagt Kronos besser voraus, ob zuerst das Ziel oder zuerst der Stop kommt, als ein Zufallsweg ohne Richtung – und als die Ziel-Chance, die der Bot schon anzeigt? (2) Sagt Kronos die Schwankung der nächsten 20 Tage besser voraus, als einfach die letzten 20 Tage fortzuschreiben?
 
@@ -33,24 +33,24 @@ Stand 31.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Variant
 
 ## 2. Alle Aktien der Watchlist täglich (small-64, small-64-T15, Stop −2 ATR, Ziel +2 ATR)
 
-Gerechnet: 840 an 35 Tagen · ausgewertet: 360 an 15 Tagen · offen: 480. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
+Gerechnet: 864 an 36 Tagen · ausgewertet: 384 an 16 Tagen · offen: 480. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
 
 **Richtung: Ziel oder Stop zuerst?** (Fehler = Brier-Wert, kleiner ist besser)
 
 | Vorhersage | Anzahl | Brier Kronos | Brier Zufallsweg | Unterschied (98-%-Intervall) | Ø Chance Kronos | wirklich Ziel zuerst | Urteil gegen Zufallsweg |
 |---|---:|---:|---:|---|---:|---:|---|
-| small-64 | 360 | 0,449 | 0,215 | +0,234 (+0,162 bis +0,285) | 61% | 22% | nicht besser |
-| small-64-T15 | 360 | 0,408 | 0,215 | +0,193 (+0,137 bis +0,235) | 60% | 22% | nicht besser |
-| Mittel aller Varianten | 360 | 0,422 | 0,215 | +0,206 (+0,143 bis +0,254) | 60% | 22% | nicht besser |
-| Mittel ½ + Zufall ½ | 360 | 0,273 | 0,215 | +0,058 (+0,024 bis +0,082) | 51% | 22% | nicht besser |
+| small-64 | 384 | 0,450 | 0,214 | +0,235 (+0,167 bis +0,283) | 60% | 22% | nicht besser |
+| small-64-T15 | 384 | 0,408 | 0,214 | +0,194 (+0,141 bis +0,234) | 59% | 22% | nicht besser |
+| Mittel aller Varianten | 384 | 0,421 | 0,214 | +0,207 (+0,148 bis +0,251) | 60% | 22% | nicht besser |
+| Mittel ½ + Zufall ½ | 384 | 0,274 | 0,214 | +0,060 (+0,027 bis +0,082) | 50% | 22% | nicht besser |
 
 **Schwankung: mittlere Tagesspanne der nächsten 20 Tage** (Fehler = mittlere Abweichung; „Rangfolge“ = Spearman-Korrelation mit der echten Spanne, ohne Urteil)
 
 | Vorhersage | Anzahl | Fehler Kronos | Fehler „letzte 20 Tage“ | Unterschied (98-%-Intervall) | Ø Kronos | Ø echt | Rangfolge Kronos / letzte 20 T. | Urteil |
 |---|---:|---:|---:|---|---:|---:|---:|---|
-| small-64 | 360 | 1,25 % | 0,78 % | +0,47 (+0,28 bis +0,66) | 5,43 % | 4,61 % | +0,90 / +0,91 | nicht besser |
-| small-64-T15 | 360 | 4,35 % | 0,78 % | +3,57 (+2,94 bis +4,22) | 8,94 % | 4,61 % | +0,87 / +0,91 | nicht besser |
-| Mittel aller Varianten | 360 | 2,64 % | 0,78 % | +1,86 (+1,39 bis +2,34) | 7,18 % | 4,61 % | +0,89 / +0,91 | nicht besser |
+| small-64 | 384 | 1,31 % | 0,83 % | +0,47 (+0,30 bis +0,65) | 5,46 % | 4,56 % | +0,90 / +0,91 | nicht besser |
+| small-64-T15 | 384 | 4,48 % | 0,83 % | +3,64 (+3,04 bis +4,21) | 9,02 % | 4,56 % | +0,87 / +0,91 | nicht besser |
+| Mittel aller Varianten | 384 | 2,74 % | 0,83 % | +1,91 (+1,46 bis +2,34) | 7,24 % | 4,56 % | +0,88 / +0,91 | nicht besser |
 
 ## Alle Kauf-Signale
 
