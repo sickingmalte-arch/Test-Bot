@@ -695,5 +695,17 @@
    0.6
   ],
   "besteht": false
+ },
+ {
+  "datum": "2027-01-01",
+  "datei": "dividenden_monat",
+  "name": "Dividenden-Monat: Dividendenzahler nur in Monaten kaufen, in denen eine Ausschüttung erwartet wird",
+  "urteil": "nicht überall besser · faire Listen: nicht besser",
+  "plus": [
+   -1.7,
+   0.3,
+   -0.3
+  ],
+  "besteht": false
  }
 ]
