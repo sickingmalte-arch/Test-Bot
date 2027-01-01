@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Fr 01.01.2027 18:30 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Fr 01.01.2027 19:54 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 31.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0552 $
 
@@ -40,12 +40,12 @@ SE: Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% 
 SE: Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading (MT Newswires, 31.12. 16:49)  
 NFLX: GTN or NFLX: Which Is the Better Value Stock Right Now? (Zacks, 01.01. 16:40)  
 NFLX: Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don’t Have (24/7 Wall St., 01.01. 12:17)  
+AAPL: Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying (24/7 Wall St., 01.01. 18:45)  
 AAPL: Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027 (24/7 Wall St., 01.01. 17:07)  
-AAPL: Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down (24/7 Wall St., 01.01. 16:12)  
 AMZN: Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000 (24/7 Wall St., 01.01. 18:11)  
 AMZN: I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock. (Motley Fool, 01.01. 17:35)  
+META: AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027 (Motley Fool, 01.01. 19:40)  
 META: AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD? (TIKR, 01.01. 18:07)  
-META: Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta (TIKR, 01.01. 16:36)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
 📰 Schlagzeilen: Spricht eine erkannte Meldung der letzten Tage gegen ein Signal (⚠️, z. B. Herabstufung, Kapitalerhöhung, Ermittlungen, Übernahme), wartet der Bot (⏸ WARTEN – Nachricht) und kauft auch im Papier-Depot nicht. Die Wortsuche versteht keinen Zusammenhang – vor dem Kauf selbst lesen. Rückwirkend lässt sich diese Regel nicht testen; im Rückblick gilt sie nur für den letzten Tag.  
