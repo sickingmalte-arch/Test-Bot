@@ -10,7 +10,7 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=PLTR)
 
-**Stand Do 24.12. 2026:** BEOBACHTEN
+**Stand Do 31.12. 2026:** BEOBACHTEN
 **Nächste Quartalszahlen:** Mo 01.02.
 
 ## Übungsdepot
@@ -19,14 +19,14 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 165 Trades · Ø +0,20 R · Treffer 62 %
+- **Alle Strategien zusammen:** 166 Trades · Ø +0,20 R · Treffer 63 %
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: 22 Trades · Ø +0,12 R · Treffer 50 %
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 27 Trades · Ø +0,10 R · Treffer 59 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 6 Trades · Ø +0,76 R · Treffer 100 %
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 23 Trades · Ø +0,26 R · Treffer 70 %
 - [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 27 Trades · Ø +0,11 R · Treffer 52 %
 - [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 13 Trades · Ø +0,08 R · Treffer 62 %
-- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 15 Trades · Ø +0,27 R · Treffer 73 %
+- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 16 Trades · Ø +0,32 R · Treffer 75 %
 - [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 22 Trades · Ø +0,16 R · Treffer 59 %
 - [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 10 Trades · Ø +0,54 R · Treffer 80 %
 

@@ -10,7 +10,7 @@ Branche: Kommunikation (höchstens 2 Positionen aus einer Branche zugleich)
 
 [Chart bei TradingView](https://www.tradingview.com/chart/?symbol=NFLX)
 
-**Stand Do 24.12. 2026:** 🟢 KAUFEN – ATR-Ausbruch ↑ · Limit 62,32 · Stop 56,22 · Ziel 66,67 €
+**Stand Do 31.12. 2026:** ⏸ WARTEN – Rücksetzer ↑ pausiert
 **Nächste Quartalszahlen:** Do 21.01.
 
 ## Übungsdepot

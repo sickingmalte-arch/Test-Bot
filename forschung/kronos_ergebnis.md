@@ -1,6 +1,6 @@
 # 🔮 Kronos-Versuch (nach vorne)
 
-Stand 25.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Varianten: small-256 (Kronos-small, Rückblick 256, Temperatur 1,0); small-64 (Kronos-small, Rückblick 64, Temperatur 1,0); small-64-T15 (Kronos-small, Rückblick 64, Temperatur 1,5); base-256 (Kronos-base, Rückblick 256, Temperatur 1,0, nur 3 Signale am Tag). Dazu abgeleitet: Mittel aller Varianten, Mittel ½ + Zufall ½, Mittel geeicht (Schwankung). Nur eine Messung – der Bot kauft nicht danach.
+Stand 01.01.2027 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Varianten: small-256 (Kronos-small, Rückblick 256, Temperatur 1,0); small-64 (Kronos-small, Rückblick 64, Temperatur 1,0); small-64-T15 (Kronos-small, Rückblick 64, Temperatur 1,5); base-256 (Kronos-base, Rückblick 256, Temperatur 1,0, nur 3 Signale am Tag). Dazu abgeleitet: Mittel aller Varianten, Mittel ½ + Zufall ½, Mittel geeicht (Schwankung). Nur eine Messung – der Bot kauft nicht danach.
 
 **Fragen:** (1) Sagt Kronos besser voraus, ob zuerst das Ziel oder zuerst der Stop kommt, als ein Zufallsweg ohne Richtung – und als die Ziel-Chance, die der Bot schon anzeigt? (2) Sagt Kronos die Schwankung der nächsten 20 Tage besser voraus, als einfach die letzten 20 Tage fortzuschreiben?
 
@@ -33,24 +33,24 @@ Stand 25.12.2026 · 50 Zukünfte je Signal und Variante, 20 Handelstage. Variant
 
 ## 2. Alle Aktien der Watchlist täglich (small-64, small-64-T15, Stop −2 ATR, Ziel +2 ATR)
 
-Gerechnet: 768 an 32 Tagen · ausgewertet: 288 an 12 Tagen · offen: 480. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
+Gerechnet: 864 an 36 Tagen · ausgewertet: 384 an 16 Tagen · offen: 480. Aktien am selben Tag laufen ähnlich – deshalb zählt die Zahl der Tage, und das Intervall zieht ganze Tage.
 
 **Richtung: Ziel oder Stop zuerst?** (Fehler = Brier-Wert, kleiner ist besser)
 
 | Vorhersage | Anzahl | Brier Kronos | Brier Zufallsweg | Unterschied (98-%-Intervall) | Ø Chance Kronos | wirklich Ziel zuerst | Urteil gegen Zufallsweg |
 |---|---:|---:|---:|---|---:|---:|---|
-| small-64 | 288 | 0,450 | 0,210 | +0,240 (+0,152 bis +0,298) | 60% | 18% | noch zu wenig Tage (12 von 15) |
-| small-64-T15 | 288 | 0,412 | 0,210 | +0,201 (+0,132 bis +0,247) | 59% | 18% | noch zu wenig Tage (12 von 15) |
-| Mittel aller Varianten | 288 | 0,425 | 0,210 | +0,214 (+0,136 bis +0,266) | 60% | 18% | noch zu wenig Tage (12 von 15) |
-| Mittel ½ + Zufall ½ | 288 | 0,272 | 0,210 | +0,061 (+0,018 bis +0,088) | 51% | 18% | noch zu wenig Tage (12 von 15) |
+| small-64 | 384 | 0,450 | 0,214 | +0,235 (+0,167 bis +0,283) | 60% | 22% | nicht besser |
+| small-64-T15 | 384 | 0,408 | 0,214 | +0,194 (+0,141 bis +0,234) | 59% | 22% | nicht besser |
+| Mittel aller Varianten | 384 | 0,421 | 0,214 | +0,207 (+0,148 bis +0,251) | 60% | 22% | nicht besser |
+| Mittel ½ + Zufall ½ | 384 | 0,274 | 0,214 | +0,060 (+0,027 bis +0,082) | 50% | 22% | nicht besser |
 
 **Schwankung: mittlere Tagesspanne der nächsten 20 Tage** (Fehler = mittlere Abweichung; „Rangfolge“ = Spearman-Korrelation mit der echten Spanne, ohne Urteil)
 
 | Vorhersage | Anzahl | Fehler Kronos | Fehler „letzte 20 Tage“ | Unterschied (98-%-Intervall) | Ø Kronos | Ø echt | Rangfolge Kronos / letzte 20 T. | Urteil |
 |---|---:|---:|---:|---|---:|---:|---:|---|
-| small-64 | 288 | 1,04 % | 0,64 % | +0,40 (+0,20 bis +0,60) | 5,25 % | 4,75 % | +0,91 / +0,93 | noch zu wenig Tage (12 von 15) |
-| small-64-T15 | 288 | 3,86 % | 0,64 % | +3,22 (+2,68 bis +3,74) | 8,59 % | 4,75 % | +0,88 / +0,93 | noch zu wenig Tage (12 von 15) |
-| Mittel aller Varianten | 288 | 2,25 % | 0,64 % | +1,61 (+1,19 bis +2,04) | 6,92 % | 4,75 % | +0,90 / +0,93 | noch zu wenig Tage (12 von 15) |
+| small-64 | 384 | 1,31 % | 0,83 % | +0,47 (+0,30 bis +0,65) | 5,46 % | 4,56 % | +0,90 / +0,91 | nicht besser |
+| small-64-T15 | 384 | 4,48 % | 0,83 % | +3,64 (+3,04 bis +4,21) | 9,02 % | 4,56 % | +0,87 / +0,91 | nicht besser |
+| Mittel aller Varianten | 384 | 2,74 % | 0,83 % | +1,91 (+1,46 bis +2,34) | 7,24 % | 4,56 % | +0,88 / +0,91 | nicht besser |
 
 ## Alle Kauf-Signale
 

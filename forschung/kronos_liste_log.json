@@ -10106,6 +10106,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.38,
    "vola_prozent": 4.473
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 5,
+  "echt": {
+   "tagesspanne_prozent": 3.773,
+   "vola_prozent": 3.494
   }
  },
  {
@@ -10135,6 +10141,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 1.653,
    "vola_prozent": 1.347
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 12,
+  "echt": {
+   "tagesspanne_prozent": 1.608,
+   "vola_prozent": 1.177
   }
  },
  {
@@ -10164,6 +10176,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.735,
    "vola_prozent": 3.072
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 9,
+  "echt": {
+   "tagesspanne_prozent": 4.142,
+   "vola_prozent": 2.375
   }
  },
  {
@@ -10193,6 +10211,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.472,
    "vola_prozent": 6.852
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 5.321,
+   "vola_prozent": 3.039
   }
  },
  {
@@ -10222,6 +10246,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.93,
    "vola_prozent": 7.2
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 11,
+  "echt": {
+   "tagesspanne_prozent": 3.87,
+   "vola_prozent": 2.48
   }
  },
  {
@@ -10251,6 +10281,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.172,
    "vola_prozent": 3.843
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 3.368,
+   "vola_prozent": 1.389
   }
  },
  {
@@ -10280,6 +10316,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 10.689,
    "vola_prozent": 9.846
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 8.575,
+   "vola_prozent": 6.492
   }
  },
  {
@@ -10309,6 +10351,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 10.801,
    "vola_prozent": 10.401
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 8.361,
+   "vola_prozent": 6.989
   }
  },
  {
@@ -10338,6 +10386,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.378,
    "vola_prozent": 3.692
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 3.044,
+   "vola_prozent": 1.851
   }
  },
  {
@@ -10367,6 +10421,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.227,
    "vola_prozent": 10.662
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 9.583,
+   "vola_prozent": 6.552
   }
  },
  {
@@ -10396,6 +10456,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.807,
    "vola_prozent": 2.012
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 18,
+  "echt": {
+   "tagesspanne_prozent": 3.105,
+   "vola_prozent": 1.86
   }
  },
  {
@@ -10425,6 +10491,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.311,
    "vola_prozent": 1.766
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 13,
+  "echt": {
+   "tagesspanne_prozent": 1.855,
+   "vola_prozent": 1.275
   }
  },
  {
@@ -10454,6 +10526,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.283,
    "vola_prozent": 7.892
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 18,
+  "echt": {
+   "tagesspanne_prozent": 8.858,
+   "vola_prozent": 6.573
   }
  },
  {
@@ -10483,6 +10561,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.073,
    "vola_prozent": 3.715
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 4.214,
+   "vola_prozent": 2.717
   }
  },
  {
@@ -10512,6 +10596,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.924,
    "vola_prozent": 7.798
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 14,
+  "echt": {
+   "tagesspanne_prozent": 4.311,
+   "vola_prozent": 4.336
   }
  },
  {
@@ -10541,6 +10631,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.149,
    "vola_prozent": 2.351
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 2.564,
+   "vola_prozent": 2.327
   }
  },
  {
@@ -10570,6 +10666,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.545,
    "vola_prozent": 2.794
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 2.525,
+   "vola_prozent": 1.846
   }
  },
  {
@@ -10599,6 +10701,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.244,
    "vola_prozent": 2.902
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 3,
+  "echt": {
+   "tagesspanne_prozent": 3.24,
+   "vola_prozent": 2.35
   }
  },
  {
@@ -10628,6 +10736,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.345,
    "vola_prozent": 3.746
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 2.908,
+   "vola_prozent": 2.521
   }
  },
  {
@@ -10657,6 +10771,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.116,
    "vola_prozent": 8.438
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 5.674,
+   "vola_prozent": 5.303
   }
  },
  {
@@ -10686,6 +10806,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.165,
    "vola_prozent": 4.371
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 4,
+  "echt": {
+   "tagesspanne_prozent": 4.248,
+   "vola_prozent": 2.947
   }
  },
  {
@@ -10715,6 +10841,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.306,
    "vola_prozent": 1.973
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 13,
+  "echt": {
+   "tagesspanne_prozent": 1.939,
+   "vola_prozent": 1.411
   }
  },
  {
@@ -10744,6 +10876,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.152,
    "vola_prozent": 2.331
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 15,
+  "echt": {
+   "tagesspanne_prozent": 2.274,
+   "vola_prozent": 1.194
   }
  },
  {
@@ -10773,6 +10911,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.345,
    "vola_prozent": 1.955
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 4,
+  "echt": {
+   "tagesspanne_prozent": 1.649,
+   "vola_prozent": 1.77
   }
  },
  {
@@ -10802,6 +10946,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.554,
    "vola_prozent": 4.476
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 3,
+  "echt": {
+   "tagesspanne_prozent": 3.513,
+   "vola_prozent": 3.482
   }
  },
  {
@@ -10831,6 +10981,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.152,
    "vola_prozent": 2.356
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 16,
+  "echt": {
+   "tagesspanne_prozent": 2.191,
+   "vola_prozent": 1.241
   }
  },
  {
@@ -10860,6 +11016,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.336,
    "vola_prozent": 1.917
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 3,
+  "echt": {
+   "tagesspanne_prozent": 1.589,
+   "vola_prozent": 1.774
   }
  },
  {
@@ -10889,6 +11051,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 1.664,
    "vola_prozent": 1.322
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 11,
+  "echt": {
+   "tagesspanne_prozent": 1.581,
+   "vola_prozent": 1.185
   }
  },
  {
@@ -10918,6 +11086,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.012,
    "vola_prozent": 3.16
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 11,
+  "echt": {
+   "tagesspanne_prozent": 3.794,
+   "vola_prozent": 2.326
   }
  },
  {
@@ -10947,6 +11121,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.601,
    "vola_prozent": 6.629
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 4.935,
+   "vola_prozent": 3.039
   }
  },
  {
@@ -10976,6 +11156,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.022,
    "vola_prozent": 7.23
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 10,
+  "echt": {
+   "tagesspanne_prozent": 3.657,
+   "vola_prozent": 2.587
   }
  },
  {
@@ -11005,6 +11191,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.215,
    "vola_prozent": 3.862
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 3.295,
+   "vola_prozent": 1.293
   }
  },
  {
@@ -11034,6 +11226,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 10.922,
    "vola_prozent": 9.65
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 5,
+  "echt": {
+   "tagesspanne_prozent": 8.194,
+   "vola_prozent": 6.487
   }
  },
  {
@@ -11063,6 +11261,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.108,
    "vola_prozent": 10.144
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 7.837,
+   "vola_prozent": 6.954
   }
  },
  {
@@ -11092,6 +11296,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.55,
    "vola_prozent": 3.715
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 14,
+  "echt": {
+   "tagesspanne_prozent": 2.837,
+   "vola_prozent": 1.844
   }
  },
  {
@@ -11121,6 +11331,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.566,
    "vola_prozent": 10.499
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 9.456,
+   "vola_prozent": 6.798
   }
  },
  {
@@ -11150,6 +11366,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.929,
    "vola_prozent": 2.025
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 18,
+  "echt": {
+   "tagesspanne_prozent": 2.962,
+   "vola_prozent": 1.866
   }
  },
  {
@@ -11179,6 +11401,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.421,
    "vola_prozent": 1.751
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 11,
+  "echt": {
+   "tagesspanne_prozent": 1.738,
+   "vola_prozent": 1.292
   }
  },
  {
@@ -11208,6 +11436,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.764,
    "vola_prozent": 8.33
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 17,
+  "echt": {
+   "tagesspanne_prozent": 8.304,
+   "vola_prozent": 6.291
   }
  },
  {
@@ -11237,6 +11471,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.345,
    "vola_prozent": 3.549
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 3.812,
+   "vola_prozent": 2.697
   }
  },
  {
@@ -11266,6 +11506,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 6.104,
    "vola_prozent": 7.813
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 4.133,
+   "vola_prozent": 4.267
   }
  },
  {
@@ -11295,6 +11541,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.229,
    "vola_prozent": 2.359
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 2.446,
+   "vola_prozent": 2.348
   }
  },
  {
@@ -11324,6 +11576,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.695,
    "vola_prozent": 2.872
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 4,
+  "echt": {
+   "tagesspanne_prozent": 2.353,
+   "vola_prozent": 1.656
   }
  },
  {
@@ -11353,6 +11611,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.473,
    "vola_prozent": 2.994
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 2.987,
+   "vola_prozent": 2.291
   }
  },
  {
@@ -11382,6 +11646,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.487,
    "vola_prozent": 3.729
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 3,
+  "echt": {
+   "tagesspanne_prozent": 2.753,
+   "vola_prozent": 2.471
   }
  },
  {
@@ -11411,6 +11681,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.414,
    "vola_prozent": 8.368
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 16,
+  "echt": {
+   "tagesspanne_prozent": 5.361,
+   "vola_prozent": 5.293
   }
  },
  {
@@ -11440,6 +11716,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.427,
    "vola_prozent": 4.406
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 3,
+  "echt": {
+   "tagesspanne_prozent": 3.906,
+   "vola_prozent": 2.956
   }
  },
  {
@@ -11469,6 +11751,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.363,
    "vola_prozent": 1.951
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 11,
+  "echt": {
+   "tagesspanne_prozent": 1.834,
+   "vola_prozent": 1.426
   }
  },
  {
@@ -11498,6 +11786,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.416,
    "vola_prozent": 1.733
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 9,
+  "echt": {
+   "tagesspanne_prozent": 1.761,
+   "vola_prozent": 1.275
   }
  },
  {
@@ -11527,6 +11821,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.68,
    "vola_prozent": 4.628
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 3.455,
+   "vola_prozent": 3.319
   }
  },
  {
@@ -11556,6 +11856,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.943,
    "vola_prozent": 1.908
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 14,
+  "echt": {
+   "tagesspanne_prozent": 2.163,
+   "vola_prozent": 1.241
   }
  },
  {
@@ -11585,6 +11891,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 1.674,
    "vola_prozent": 1.315
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 9,
+  "echt": {
+   "tagesspanne_prozent": 1.546,
+   "vola_prozent": 1.157
   }
  },
  {
@@ -11614,6 +11926,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.915,
    "vola_prozent": 3.231
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 19,
+  "echt": {
+   "tagesspanne_prozent": 3.769,
+   "vola_prozent": 2.267
   }
  },
  {
@@ -11643,6 +11961,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.631,
    "vola_prozent": 6.675
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 11,
+  "echt": {
+   "tagesspanne_prozent": 4.78,
+   "vola_prozent": 3.023
   }
  },
  {
@@ -11672,6 +11996,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.574,
    "vola_prozent": 2.871
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 3.614,
+   "vola_prozent": 2.567
   }
  },
  {
@@ -11701,6 +12031,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.131,
    "vola_prozent": 3.847
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 3.26,
+   "vola_prozent": 1.353
   }
  },
  {
@@ -11730,6 +12066,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 10.982,
    "vola_prozent": 9.699
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 16,
+  "echt": {
+   "tagesspanne_prozent": 8.088,
+   "vola_prozent": 6.468
   }
  },
  {
@@ -11759,6 +12101,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.172,
    "vola_prozent": 10.315
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 7.696,
+   "vola_prozent": 6.885
   }
  },
  {
@@ -11788,6 +12136,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.592,
    "vola_prozent": 3.873
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 2.761,
+   "vola_prozent": 1.589
   }
  },
  {
@@ -11817,6 +12171,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.55,
    "vola_prozent": 10.63
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 9.485,
+   "vola_prozent": 6.693
   }
  },
  {
@@ -11846,6 +12206,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.926,
    "vola_prozent": 2.11
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 18,
+  "echt": {
+   "tagesspanne_prozent": 2.989,
+   "vola_prozent": 1.854
   }
  },
  {
@@ -11875,6 +12241,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.805,
    "vola_prozent": 8.369
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 16,
+  "echt": {
+   "tagesspanne_prozent": 8.188,
+   "vola_prozent": 6.356
   }
  },
  {
@@ -11904,6 +12276,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.3,
    "vola_prozent": 3.525
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 13,
+  "echt": {
+   "tagesspanne_prozent": 3.721,
+   "vola_prozent": 2.674
   }
  },
  {
@@ -11933,6 +12311,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 6.247,
    "vola_prozent": 7.831
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 12,
+  "echt": {
+   "tagesspanne_prozent": 4.075,
+   "vola_prozent": 4.261
   }
  },
  {
@@ -11962,6 +12346,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.142,
    "vola_prozent": 2.368
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 5,
+  "echt": {
+   "tagesspanne_prozent": 2.387,
+   "vola_prozent": 2.341
   }
  },
  {
@@ -11991,6 +12381,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.668,
    "vola_prozent": 2.84
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 2.274,
+   "vola_prozent": 1.475
   }
  },
  {
@@ -12020,6 +12416,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.456,
    "vola_prozent": 3.041
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 10,
+  "echt": {
+   "tagesspanne_prozent": 2.937,
+   "vola_prozent": 2.276
   }
  },
  {
@@ -12049,6 +12451,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.52,
    "vola_prozent": 2.35
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 2,
+  "echt": {
+   "tagesspanne_prozent": 2.649,
+   "vola_prozent": 2.486
   }
  },
  {
@@ -12078,6 +12486,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.619,
    "vola_prozent": 8.477
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 5.222,
+   "vola_prozent": 5.228
   }
  },
  {
@@ -12107,6 +12521,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.464,
    "vola_prozent": 4.597
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 9,
+  "echt": {
+   "tagesspanne_prozent": 3.773,
+   "vola_prozent": 2.84
   }
  },
  {
@@ -12136,6 +12556,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.37,
    "vola_prozent": 1.984
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 7,
+  "echt": {
+   "tagesspanne_prozent": 1.811,
+   "vola_prozent": 1.348
   }
  },
  {
@@ -12165,6 +12591,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.294,
    "vola_prozent": 1.944
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 10,
+  "echt": {
+   "tagesspanne_prozent": 1.573,
+   "vola_prozent": 1.758
   }
  },
  {
@@ -12194,6 +12626,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.304,
    "vola_prozent": 1.734
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 9,
+  "echt": {
+   "tagesspanne_prozent": 1.709,
+   "vola_prozent": 1.251
   }
  },
  {
@@ -12223,6 +12661,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.522,
    "vola_prozent": 2.834
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 2.208,
+   "vola_prozent": 1.44
   }
  },
  {
@@ -12252,6 +12696,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.926,
    "vola_prozent": 1.774
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 12,
+  "echt": {
+   "tagesspanne_prozent": 2.092,
+   "vola_prozent": 1.243
   }
  },
  {
@@ -12281,6 +12731,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.889,
    "vola_prozent": 3.212
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 3.813,
+   "vola_prozent": 2.364
   }
  },
  {
@@ -12310,6 +12766,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.472,
    "vola_prozent": 6.752
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 10,
+  "echt": {
+   "tagesspanne_prozent": 4.731,
+   "vola_prozent": 2.918
   }
  },
  {
@@ -12339,6 +12801,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.404,
    "vola_prozent": 2.786
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 8,
+  "echt": {
+   "tagesspanne_prozent": 3.58,
+   "vola_prozent": 2.563
   }
  },
  {
@@ -12368,6 +12836,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.131,
    "vola_prozent": 3.742
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 3.243,
+   "vola_prozent": 1.359
   }
  },
  {
@@ -12397,6 +12871,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.276,
    "vola_prozent": 9.717
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 7.869,
+   "vola_prozent": 6.31
   }
  },
  {
@@ -12426,6 +12906,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.339,
    "vola_prozent": 10.36
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 7.493,
+   "vola_prozent": 6.77
   }
  },
  {
@@ -12455,6 +12941,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.561,
    "vola_prozent": 3.856
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 2.785,
+   "vola_prozent": 1.61
   }
  },
  {
@@ -12484,6 +12976,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 11.872,
    "vola_prozent": 10.862
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 9.244,
+   "vola_prozent": 6.385
   }
  },
  {
@@ -12513,6 +13011,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.972,
    "vola_prozent": 2.125
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 18,
+  "echt": {
+   "tagesspanne_prozent": 2.968,
+   "vola_prozent": 1.938
   }
  },
  {
@@ -12542,6 +13046,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 12.023,
    "vola_prozent": 8.551
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 12,
+  "echt": {
+   "tagesspanne_prozent": 8.006,
+   "vola_prozent": 6.187
   }
  },
  {
@@ -12571,6 +13081,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.189,
    "vola_prozent": 3.457
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 12,
+  "echt": {
+   "tagesspanne_prozent": 3.773,
+   "vola_prozent": 2.731
   }
  },
  {
@@ -12600,6 +13116,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 6.264,
    "vola_prozent": 7.836
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 11,
+  "echt": {
+   "tagesspanne_prozent": 3.995,
+   "vola_prozent": 4.248
   }
  },
  {
@@ -12629,6 +13151,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.134,
    "vola_prozent": 2.359
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 4,
+  "echt": {
+   "tagesspanne_prozent": 2.348,
+   "vola_prozent": 2.334
   }
  },
  {
@@ -12658,6 +13186,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.482,
    "vola_prozent": 3.022
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 9,
+  "echt": {
+   "tagesspanne_prozent": 2.84,
+   "vola_prozent": 2.306
   }
  },
  {
@@ -12687,6 +13221,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 3.708,
    "vola_prozent": 2.809
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 9,
+  "echt": {
+   "tagesspanne_prozent": 2.451,
+   "vola_prozent": 1.959
   }
  },
  {
@@ -12716,6 +13256,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 4.627,
    "vola_prozent": 4.682
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 5,
+  "echt": {
+   "tagesspanne_prozent": 3.385,
+   "vola_prozent": 3.217
   }
  },
  {
@@ -12745,6 +13291,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 8.467,
    "vola_prozent": 8.163
+  },
+  "ergebnis": "zeit",
+  "tag_ausgang": 20,
+  "echt": {
+   "tagesspanne_prozent": 5.192,
+   "vola_prozent": 5.249
   }
  },
  {
@@ -12774,6 +13326,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 5.283,
    "vola_prozent": 4.418
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 3.672,
+   "vola_prozent": 2.748
   }
  },
  {
@@ -12803,6 +13361,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.294,
    "vola_prozent": 1.95
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 6,
+  "echt": {
+   "tagesspanne_prozent": 1.765,
+   "vola_prozent": 1.348
   }
  },
  {
@@ -12832,6 +13396,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.257,
    "vola_prozent": 1.869
+  },
+  "ergebnis": "stop",
+  "tag_ausgang": 9,
+  "echt": {
+   "tagesspanne_prozent": 1.561,
+   "vola_prozent": 1.76
   }
  },
  {
@@ -12861,6 +13431,12 @@
   "letzte_20_tage": {
    "tagesspanne_prozent": 1.683,
    "vola_prozent": 1.378
+  },
+  "ergebnis": "ziel",
+  "tag_ausgang": 4,
+  "echt": {
+   "tagesspanne_prozent": 1.5,
+   "vola_prozent": 1.113
   }
  },
  {
@@ -23316,150 +23892,14 @@
     "p_stop": 0.62,
     "tagesspanne_prozent": 3.04,
     "vola_prozent": 1.859,
-    "mitte_20": 1.64,
-    "faecher": {
-     "q10": [
-      -3.41,
-      -4.32,
-      -4.87,
-      -4.98,
-      -5.9,
-      -6.75,
-      -7.86,
-      -8.26,
-      -8.41,
-      -8.79,
-      -8.87,
-      -9.05,
-      -10.19,
-      -8.86,
-      -8.88,
-      -10.13,
-      -10.93,
-      -9.89,
-      -9.72,
-      -9.09
-     ],
-     "mitte": [
-      -1.6,
-      -1.68,
-      -1.97,
-      -1.73,
-      -1.16,
-      -0.63,
-      -1.55,
-      -0.2,
-      -1.11,
-      -0.41,
-      0.77,
-      0.73,
-      0.26,
-      1.28,
-      0.69,
-      2.19,
-      1.93,
-      2.22,
-      2.65,
-      1.64
-     ],
-     "q90": [
-      0.39,
-      1.02,
-      1.78,
-      2.05,
-      4.47,
-      4.64,
-      4.77,
-      5.02,
-      4.74,
-      5.56,
-      7.13,
-      5.16,
-      5.23,
-      5.59,
-      5.43,
-      5.57,
-      6.14,
-      6.71,
-      7.02,
-      5.66
-     ]
-    }
+    "mitte_20": 1.64
    },
    "small-64-T15": {
     "p_ziel": 0.2,
     "p_stop": 0.8,
     "tagesspanne_prozent": 5.296,
     "vola_prozent": 3.664,
-    "mitte_20": -5.88,
-    "faecher": {
-     "q10": [
-      -4.01,
-      -6.48,
-      -8.7,
-      -7.71,
-      -8.24,
-      -8.09,
-      -9.99,
-      -9.7,
-      -10.71,
-      -9.96,
-      -10.24,
-      -12.13,
-      -10.05,
-      -11.55,
-      -9.98,
-      -10.53,
-      -10.92,
-      -9.63,
-      -11.67,
-      -11.1
-     ],
-     "mitte": [
-      -1.87,
-      -2.73,
-      -2.66,
-      -0.58,
-      -1.39,
-      -3.57,
-      -3.29,
-      -3.87,
-      -3.86,
-      -3.78,
-      -3.09,
-      -3.15,
-      -2.91,
-      -3.71,
-      -3.41,
-      -4.74,
-      -3.75,
-      -3.72,
-      -5.05,
-      -5.88
-     ],
-     "q90": [
-      1.16,
-      1.21,
-      4.11,
-      3.6,
-      6.08,
-      7.28,
-      6.14,
-      5.0,
-      4.66,
-      6.32,
-      4.96,
-      4.12,
-      5.91,
-      4.9,
-      4.74,
-      5.37,
-      6.99,
-      7.52,
-      6.24,
-      4.96
-     ]
-    }
+    "mitte_20": -5.88
    }
   },
   "p_ziel_zufall": 0.486,
@@ -23481,150 +23921,14 @@
     "p_stop": 0.88,
     "tagesspanne_prozent": 3.367,
     "vola_prozent": 1.94,
-    "mitte_20": -3.19,
-    "faecher": {
-     "q10": [
-      -3.17,
-      -4.36,
-      -6.01,
-      -6.55,
-      -6.96,
-      -7.78,
-      -6.96,
-      -8.6,
-      -7.95,
-      -8.19,
-      -8.56,
-      -8.7,
-      -9.0,
-      -8.58,
-      -7.42,
-      -7.44,
-      -8.14,
-      -7.7,
-      -6.45,
-      -7.15
-     ],
-     "mitte": [
-      -1.65,
-      -1.83,
-      -3.34,
-      -3.71,
-      -2.83,
-      -2.89,
-      -3.4,
-      -3.8,
-      -3.67,
-      -3.69,
-      -3.88,
-      -3.83,
-      -4.18,
-      -4.11,
-      -4.68,
-      -5.01,
-      -4.94,
-      -4.5,
-      -3.47,
-      -3.19
-     ],
-     "q90": [
-      -0.04,
-      1.36,
-      1.13,
-      1.81,
-      2.36,
-      1.94,
-      1.97,
-      2.56,
-      2.16,
-      2.35,
-      2.89,
-      2.36,
-      2.96,
-      1.85,
-      3.05,
-      3.06,
-      3.59,
-      3.3,
-      6.85,
-      10.72
-     ]
-    }
+    "mitte_20": -3.19
    },
    "small-64-T15": {
     "p_ziel": 0.22,
     "p_stop": 0.78,
     "tagesspanne_prozent": 7.064,
     "vola_prozent": 4.831,
-    "mitte_20": -0.63,
-    "faecher": {
-     "q10": [
-      -4.69,
-      -5.67,
-      -5.29,
-      -6.46,
-      -7.55,
-      -9.26,
-      -8.37,
-      -7.15,
-      -8.76,
-      -9.29,
-      -9.49,
-      -9.46,
-      -9.39,
-      -8.92,
-      -7.17,
-      -8.95,
-      -8.81,
-      -7.47,
-      -6.39,
-      -6.41
-     ],
-     "mitte": [
-      -1.64,
-      -1.81,
-      -1.53,
-      -1.3,
-      -0.76,
-      0.33,
-      -0.83,
-      -1.04,
-      -2.18,
-      -2.21,
-      -2.14,
-      -1.27,
-      -2.72,
-      -1.64,
-      -2.2,
-      -1.38,
-      0.27,
-      0.21,
-      -0.32,
-      -0.63
-     ],
-     "q90": [
-      2.46,
-      1.93,
-      5.56,
-      10.78,
-      15.31,
-      11.47,
-      11.35,
-      13.37,
-      13.71,
-      12.27,
-      13.54,
-      14.48,
-      14.27,
-      15.71,
-      12.37,
-      14.54,
-      15.76,
-      13.44,
-      11.01,
-      14.31
-     ]
-    }
+    "mitte_20": -0.63
    }
   },
   "p_ziel_zufall": 0.503,
@@ -23646,150 +23950,14 @@
     "p_stop": 0.34,
     "tagesspanne_prozent": 1.91,
     "vola_prozent": 1.038,
-    "mitte_20": 0.21,
-    "faecher": {
-     "q10": [
-      -1.72,
-      -2.34,
-      -2.82,
-      -2.51,
-      -2.76,
-      -1.2,
-      -0.92,
-      -1.2,
-      -1.05,
-      -0.98,
-      -0.82,
-      -1.25,
-      -0.76,
-      -1.02,
-      -0.95,
-      -1.4,
-      -1.6,
-      -1.75,
-      -1.69,
-      -2.13
-     ],
-     "mitte": [
-      -0.47,
-      -0.41,
-      -0.31,
-      0.07,
-      0.51,
-      0.65,
-      1.21,
-      1.57,
-      1.3,
-      1.54,
-      1.44,
-      1.59,
-      1.15,
-      0.77,
-      1.2,
-      1.04,
-      1.18,
-      0.45,
-      0.5,
-      0.21
-     ],
-     "q90": [
-      0.51,
-      0.78,
-      1.47,
-      2.52,
-      3.14,
-      2.73,
-      2.8,
-      3.0,
-      2.87,
-      3.2,
-      3.18,
-      2.76,
-      2.55,
-      2.45,
-      2.72,
-      2.34,
-      2.55,
-      2.35,
-      2.95,
-      2.44
-     ]
-    }
+    "mitte_20": 0.21
    },
    "small-64-T15": {
     "p_ziel": 0.38,
     "p_stop": 0.62,
     "tagesspanne_prozent": 2.783,
     "vola_prozent": 1.73,
-    "mitte_20": -1.82,
-    "faecher": {
-     "q10": [
-      -1.96,
-      -3.04,
-      -3.15,
-      -2.44,
-      -2.67,
-      -1.91,
-      -2.04,
-      -2.58,
-      -2.5,
-      -2.41,
-      -2.56,
-      -2.39,
-      -2.71,
-      -3.1,
-      -2.67,
-      -2.5,
-      -2.58,
-      -2.77,
-      -2.46,
-      -3.77
-     ],
-     "mitte": [
-      -0.26,
-      -0.36,
-      -0.55,
-      -0.35,
-      0.18,
-      0.54,
-      0.54,
-      0.01,
-      -0.16,
-      0.61,
-      0.74,
-      0.92,
-      0.61,
-      -0.03,
-      -0.2,
-      -0.49,
-      -0.21,
-      -0.86,
-      -0.61,
-      -1.82
-     ],
-     "q90": [
-      0.72,
-      0.89,
-      1.63,
-      2.01,
-      2.82,
-      3.18,
-      2.88,
-      3.77,
-      2.75,
-      3.08,
-      2.87,
-      2.92,
-      2.65,
-      3.02,
-      1.97,
-      1.38,
-      2.22,
-      1.08,
-      1.3,
-      1.96
-     ]
-    }
+    "mitte_20": -1.82
    }
   },
   "p_ziel_zufall": 0.498,
@@ -23811,150 +23979,14 @@
     "p_stop": 0.76,
     "tagesspanne_prozent": 2.151,
     "vola_prozent": 1.283,
-    "mitte_20": 0.75,
-    "faecher": {
-     "q10": [
-      -1.11,
-      -2.58,
-      -3.39,
-      -3.9,
-      -3.3,
-      -3.58,
-      -4.97,
-      -5.41,
-      -5.85,
-      -5.49,
-      -4.76,
-      -4.5,
-      -4.33,
-      -4.33,
-      -4.05,
-      -3.8,
-      -3.45,
-      -3.5,
-      -3.16,
-      -2.94
-     ],
-     "mitte": [
-      0.11,
-      -0.35,
-      -1.13,
-      -2.1,
-      -1.64,
-      -0.85,
-      -1.62,
-      -2.15,
-      -2.33,
-      -2.28,
-      -2.09,
-      -2.22,
-      -1.61,
-      -1.54,
-      -1.49,
-      -0.99,
-      -0.82,
-      -0.92,
-      0.15,
-      0.75
-     ],
-     "q90": [
-      1.07,
-      0.99,
-      1.24,
-      1.06,
-      1.72,
-      2.14,
-      1.97,
-      1.95,
-      1.6,
-      3.15,
-      4.5,
-      5.28,
-      6.77,
-      7.73,
-      7.66,
-      6.4,
-      7.11,
-      8.47,
-      9.69,
-      9.31
-     ]
-    }
+    "mitte_20": 0.75
    },
    "small-64-T15": {
     "p_ziel": 0.44,
     "p_stop": 0.56,
     "tagesspanne_prozent": 3.984,
     "vola_prozent": 3.087,
-    "mitte_20": 1.89,
-    "faecher": {
-     "q10": [
-      -1.19,
-      -2.2,
-      -3.26,
-      -4.06,
-      -3.14,
-      -3.5,
-      -3.99,
-      -5.05,
-      -5.74,
-      -4.89,
-      -5.21,
-      -4.3,
-      -4.11,
-      -4.41,
-      -4.64,
-      -2.58,
-      -3.66,
-      -2.97,
-      -3.4,
-      -3.2
-     ],
-     "mitte": [
-      0.35,
-      0.74,
-      0.84,
-      -0.17,
-      0.29,
-      1.0,
-      0.3,
-      0.96,
-      0.57,
-      -0.39,
-      1.49,
-      0.1,
-      2.3,
-      2.76,
-      0.85,
-      1.24,
-      1.18,
-      2.09,
-      2.13,
-      1.89
-     ],
-     "q90": [
-      3.26,
-      3.44,
-      4.54,
-      4.64,
-      4.67,
-      5.69,
-      8.02,
-      8.57,
-      8.13,
-      8.32,
-      8.67,
-      9.27,
-      9.68,
-      8.18,
-      6.49,
-      7.84,
-      6.94,
-      6.32,
-      7.14,
-      8.15
-     ]
-    }
+    "mitte_20": 1.89
    }
   },
   "p_ziel_zufall": 0.495,
@@ -23976,150 +24008,14 @@
     "p_stop": 0.3,
     "tagesspanne_prozent": 1.783,
     "vola_prozent": 1.327,
-    "mitte_20": 0.57,
-    "faecher": {
-     "q10": [
-      -0.9,
-      -1.63,
-      -2.26,
-      -3.38,
-      -3.2,
-      -2.84,
-      -1.82,
-      -2.5,
-      -1.69,
-      -1.06,
-      -1.82,
-      -0.41,
-      -0.68,
-      -1.69,
-      -1.9,
-      -1.63,
-      -2.24,
-      -3.31,
-      -1.81,
-      -4.02
-     ],
-     "mitte": [
-      0.7,
-      -0.26,
-      0.11,
-      0.64,
-      1.32,
-      2.13,
-      2.54,
-      2.09,
-      2.46,
-      2.51,
-      2.96,
-      2.86,
-      3.02,
-      2.87,
-      2.76,
-      1.8,
-      1.6,
-      1.13,
-      1.32,
-      0.57
-     ],
-     "q90": [
-      1.2,
-      2.54,
-      3.6,
-      4.0,
-      4.8,
-      4.78,
-      5.29,
-      5.01,
-      5.0,
-      5.27,
-      6.33,
-      6.03,
-      5.23,
-      5.13,
-      4.93,
-      4.31,
-      4.09,
-      3.68,
-      3.89,
-      3.34
-     ]
-    }
+    "mitte_20": 0.57
    },
    "small-64-T15": {
     "p_ziel": 0.4,
     "p_stop": 0.6,
     "tagesspanne_prozent": 3.544,
     "vola_prozent": 2.727,
-    "mitte_20": -4.87,
-    "faecher": {
-     "q10": [
-      -2.28,
-      -2.81,
-      -3.24,
-      -5.21,
-      -6.58,
-      -6.36,
-      -7.74,
-      -7.78,
-      -8.6,
-      -7.93,
-      -7.41,
-      -8.29,
-      -8.73,
-      -8.98,
-      -9.17,
-      -9.1,
-      -9.71,
-      -10.28,
-      -10.97,
-      -11.8
-     ],
-     "mitte": [
-      -0.53,
-      -0.61,
-      -0.59,
-      -0.0,
-      0.78,
-      2.31,
-      1.61,
-      1.3,
-      0.27,
-      1.06,
-      -1.12,
-      -0.55,
-      -1.27,
-      -1.2,
-      -2.13,
-      -2.72,
-      -2.62,
-      -2.27,
-      -3.64,
-      -4.87
-     ],
-     "q90": [
-      1.17,
-      2.57,
-      3.79,
-      4.56,
-      4.73,
-      5.06,
-      4.18,
-      5.46,
-      4.35,
-      4.97,
-      4.09,
-      5.06,
-      5.17,
-      4.31,
-      3.71,
-      3.81,
-      2.76,
-      2.41,
-      1.69,
-      0.1
-     ]
-    }
+    "mitte_20": -4.87
    }
   },
   "p_ziel_zufall": 0.485,
@@ -24141,150 +24037,14 @@
     "p_stop": 0.98,
     "tagesspanne_prozent": 5.125,
     "vola_prozent": 2.793,
-    "mitte_20": -8.62,
-    "faecher": {
-     "q10": [
-      -5.07,
-      -6.93,
-      -10.44,
-      -11.73,
-      -12.22,
-      -11.53,
-      -12.6,
-      -14.52,
-      -15.53,
-      -16.92,
-      -17.07,
-      -18.44,
-      -17.33,
-      -15.76,
-      -16.36,
-      -17.38,
-      -15.7,
-      -15.89,
-      -13.86,
-      -14.17
-     ],
-     "mitte": [
-      -3.14,
-      -3.38,
-      -4.76,
-      -5.57,
-      -6.87,
-      -8.01,
-      -8.85,
-      -9.8,
-      -11.21,
-      -11.03,
-      -12.28,
-      -11.35,
-      -12.28,
-      -11.31,
-      -11.07,
-      -11.3,
-      -10.95,
-      -10.36,
-      -10.3,
-      -8.62
-     ],
-     "q90": [
-      -1.52,
-      -0.95,
-      -1.15,
-      -0.67,
-      0.21,
-      1.09,
-      1.62,
-      -0.56,
-      0.58,
-      -2.18,
-      -2.52,
-      -4.79,
-      -4.9,
-      -5.01,
-      -4.55,
-      -4.52,
-      -4.69,
-      -5.0,
-      -4.86,
-      -4.27
-     ]
-    }
+    "mitte_20": -8.62
    },
    "small-64-T15": {
     "p_ziel": 0.22,
     "p_stop": 0.78,
     "tagesspanne_prozent": 10.088,
     "vola_prozent": 6.632,
-    "mitte_20": -2.39,
-    "faecher": {
-     "q10": [
-      -8.08,
-      -8.4,
-      -12.5,
-      -15.67,
-      -13.68,
-      -15.74,
-      -18.05,
-      -17.32,
-      -17.76,
-      -16.5,
-      -16.27,
-      -15.2,
-      -15.91,
-      -14.41,
-      -13.73,
-      -15.02,
-      -15.76,
-      -13.04,
-      -11.12,
-      -12.84
-     ],
-     "mitte": [
-      -3.55,
-      -3.24,
-      -4.87,
-      -4.01,
-      -5.15,
-      -2.82,
-      -5.28,
-      -6.42,
-      -6.2,
-      -5.38,
-      -5.18,
-      -7.71,
-      -6.52,
-      -5.35,
-      -5.39,
-      -4.14,
-      -4.32,
-      -4.55,
-      -1.79,
-      -2.39
-     ],
-     "q90": [
-      2.4,
-      4.7,
-      1.29,
-      3.54,
-      6.34,
-      9.53,
-      8.25,
-      13.47,
-      7.16,
-      8.07,
-      13.18,
-      8.97,
-      10.81,
-      15.09,
-      16.39,
-      14.91,
-      13.95,
-      17.17,
-      15.11,
-      10.11
-     ]
-    }
+    "mitte_20": -2.39
    }
   },
   "p_ziel_zufall": 0.488,
@@ -24306,150 +24066,14 @@
     "p_stop": 0.26,
     "tagesspanne_prozent": 7.403,
     "vola_prozent": 5.075,
-    "mitte_20": 27.71,
-    "faecher": {
-     "q10": [
-      -1.74,
-      -2.36,
-      -4.68,
-      -3.22,
-      -2.98,
-      -3.2,
-      -2.74,
-      -2.67,
-      -0.92,
-      -1.5,
-      -0.75,
-      1.28,
-      0.78,
-      0.21,
-      3.73,
-      4.09,
-      6.56,
-      6.42,
-      7.99,
-      11.01
-     ],
-     "mitte": [
-      2.36,
-      2.82,
-      3.6,
-      5.6,
-      6.22,
-      6.06,
-      5.07,
-      8.41,
-      9.45,
-      8.29,
-      9.47,
-      11.15,
-      10.29,
-      10.26,
-      11.33,
-      13.56,
-      15.42,
-      19.15,
-      21.79,
-      27.71
-     ],
-     "q90": [
-      7.01,
-      8.73,
-      12.39,
-      16.06,
-      17.83,
-      20.23,
-      21.76,
-      18.86,
-      22.81,
-      26.5,
-      21.63,
-      21.58,
-      20.95,
-      22.95,
-      25.13,
-      24.94,
-      31.41,
-      32.24,
-      42.01,
-      44.86
-     ]
-    }
+    "mitte_20": 27.71
    },
    "small-64-T15": {
     "p_ziel": 0.62,
     "p_stop": 0.38,
     "tagesspanne_prozent": 23.111,
     "vola_prozent": 14.836,
-    "mitte_20": 44.73,
-    "faecher": {
-     "q10": [
-      -3.31,
-      -6.25,
-      -2.4,
-      -2.65,
-      -1.97,
-      -4.96,
-      -14.5,
-      -8.88,
-      -5.94,
-      -0.76,
-      4.51,
-      3.23,
-      4.16,
-      3.85,
-      5.55,
-      9.2,
-      5.87,
-      5.94,
-      1.49,
-      3.94
-     ],
-     "mitte": [
-      2.54,
-      4.24,
-      6.3,
-      10.95,
-      15.69,
-      8.69,
-      18.0,
-      20.41,
-      23.74,
-      26.07,
-      23.01,
-      21.39,
-      23.58,
-      29.29,
-      31.97,
-      35.73,
-      40.1,
-      35.99,
-      40.61,
-      44.73
-     ],
-     "q90": [
-      15.04,
-      18.41,
-      28.46,
-      35.33,
-      47.54,
-      64.7,
-      53.24,
-      64.02,
-      76.5,
-      84.53,
-      78.76,
-      79.91,
-      99.2,
-      117.95,
-      79.81,
-      93.12,
-      87.2,
-      91.71,
-      99.73,
-      82.89
-     ]
-    }
+    "mitte_20": 44.73
    }
   },
   "p_ziel_zufall": 0.521,
@@ -24471,150 +24095,14 @@
     "p_stop": 0.5,
     "tagesspanne_prozent": 5.344,
     "vola_prozent": 3.459,
-    "mitte_20": 16.55,
-    "faecher": {
-     "q10": [
-      -4.98,
-      -5.2,
-      -8.11,
-      -8.67,
-      -8.32,
-      -6.99,
-      -5.45,
-      -4.47,
-      -5.5,
-      -5.09,
-      -4.69,
-      -3.76,
-      -4.06,
-      -4.88,
-      -0.85,
-      -2.65,
-      -3.2,
-      2.0,
-      2.75,
-      4.74
-     ],
-     "mitte": [
-      -3.61,
-      -3.01,
-      -3.72,
-      -3.54,
-      -2.02,
-      -1.75,
-      -1.84,
-      -1.9,
-      -0.94,
-      -0.95,
-      0.48,
-      0.77,
-      1.37,
-      3.75,
-      5.1,
-      7.79,
-      9.17,
-      10.24,
-      14.18,
-      16.55
-     ],
-     "q90": [
-      0.09,
-      0.12,
-      1.28,
-      1.14,
-      1.56,
-      2.69,
-      3.33,
-      6.29,
-      4.9,
-      8.03,
-      8.92,
-      7.91,
-      7.76,
-      10.97,
-      10.91,
-      14.16,
-      17.4,
-      21.14,
-      23.6,
-      29.61
-     ]
-    }
+    "mitte_20": 16.55
    },
    "small-64-T15": {
     "p_ziel": 0.2,
     "p_stop": 0.8,
     "tagesspanne_prozent": 14.679,
     "vola_prozent": 10.496,
-    "mitte_20": 23.85,
-    "faecher": {
-     "q10": [
-      -6.74,
-      -6.14,
-      -9.65,
-      -10.08,
-      -7.24,
-      -9.47,
-      -11.36,
-      -10.97,
-      -9.51,
-      -11.42,
-      -6.66,
-      -5.85,
-      -8.46,
-      -17.29,
-      -2.12,
-      2.87,
-      3.33,
-      5.2,
-      5.68,
-      -0.46
-     ],
-     "mitte": [
-      -2.47,
-      -1.77,
-      -2.64,
-      -1.6,
-      0.82,
-      1.87,
-      1.22,
-      3.91,
-      2.73,
-      3.26,
-      3.27,
-      2.49,
-      8.44,
-      6.69,
-      9.75,
-      11.06,
-      13.41,
-      18.5,
-      21.66,
-      23.85
-     ],
-     "q90": [
-      1.32,
-      2.05,
-      8.27,
-      10.05,
-      9.76,
-      10.44,
-      11.94,
-      14.83,
-      14.78,
-      17.09,
-      24.24,
-      17.71,
-      28.76,
-      37.31,
-      29.53,
-      42.61,
-      41.56,
-      33.75,
-      48.07,
-      52.59
-     ]
-    }
+    "mitte_20": 23.85
    }
   },
   "p_ziel_zufall": 0.518,
@@ -24636,150 +24124,14 @@
     "p_stop": 0.88,
     "tagesspanne_prozent": 4.198,
     "vola_prozent": 1.913,
-    "mitte_20": -1.56,
-    "faecher": {
-     "q10": [
-      -2.72,
-      -4.01,
-      -5.59,
-      -6.42,
-      -6.02,
-      -6.29,
-      -6.78,
-      -7.4,
-      -7.94,
-      -7.49,
-      -7.51,
-      -7.75,
-      -7.6,
-      -6.7,
-      -6.81,
-      -6.47,
-      -5.64,
-      -5.85,
-      -5.6,
-      -5.62
-     ],
-     "mitte": [
-      -1.18,
-      -1.33,
-      -2.0,
-      -2.84,
-      -1.75,
-      -2.52,
-      -2.37,
-      -3.48,
-      -4.39,
-      -3.77,
-      -3.34,
-      -4.24,
-      -4.64,
-      -4.56,
-      -3.07,
-      -3.22,
-      -2.49,
-      -2.43,
-      -2.08,
-      -1.56
-     ],
-     "q90": [
-      0.38,
-      0.77,
-      0.48,
-      1.28,
-      1.49,
-      1.83,
-      2.22,
-      1.53,
-      2.87,
-      4.23,
-      3.06,
-      2.06,
-      2.0,
-      2.47,
-      2.76,
-      1.73,
-      1.14,
-      0.93,
-      3.19,
-      3.67
-     ]
-    }
+    "mitte_20": -1.56
    },
    "small-64-T15": {
     "p_ziel": 0.22,
     "p_stop": 0.78,
     "tagesspanne_prozent": 6.427,
     "vola_prozent": 4.102,
-    "mitte_20": 0.43,
-    "faecher": {
-     "q10": [
-      -4.22,
-      -4.99,
-      -7.21,
-      -5.94,
-      -6.26,
-      -5.57,
-      -9.49,
-      -8.71,
-      -9.83,
-      -10.23,
-      -8.17,
-      -8.52,
-      -8.93,
-      -6.79,
-      -6.0,
-      -5.62,
-      -6.51,
-      -6.8,
-      -8.13,
-      -6.03
-     ],
-     "mitte": [
-      -1.06,
-      -1.38,
-      -1.02,
-      -1.1,
-      -1.01,
-      -0.92,
-      -0.93,
-      -1.88,
-      -2.39,
-      -1.62,
-      -1.23,
-      -1.84,
-      -2.47,
-      -1.35,
-      -0.62,
-      -0.27,
-      0.65,
-      -0.64,
-      -0.22,
-      0.43
-     ],
-     "q90": [
-      1.42,
-      1.97,
-      3.42,
-      4.16,
-      7.9,
-      7.2,
-      9.62,
-      6.54,
-      11.46,
-      13.1,
-      10.7,
-      13.25,
-      16.94,
-      17.51,
-      12.74,
-      13.66,
-      15.26,
-      13.57,
-      13.64,
-      16.57
-     ]
-    }
+    "mitte_20": 0.43
    }
   },
   "p_ziel_zufall": 0.525,
@@ -24801,150 +24153,14 @@
     "p_stop": 0.74,
     "tagesspanne_prozent": 10.421,
     "vola_prozent": 6.182,
-    "mitte_20": -14.66,
-    "faecher": {
-     "q10": [
-      -7.16,
-      -9.64,
-      -12.89,
-      -13.66,
-      -14.86,
-      -17.51,
-      -19.29,
-      -23.45,
-      -25.03,
-      -24.79,
-      -25.77,
-      -23.78,
-      -28.5,
-      -30.08,
-      -27.73,
-      -28.13,
-      -25.04,
-      -30.2,
-      -29.7,
-      -31.29
-     ],
-     "mitte": [
-      -3.22,
-      -2.79,
-      -3.56,
-      -1.88,
-      -0.92,
-      -3.17,
-      -3.15,
-      -7.15,
-      -7.79,
-      -5.68,
-      -6.65,
-      -3.44,
-      -1.19,
-      -5.82,
-      -8.05,
-      -8.77,
-      -10.59,
-      -13.17,
-      -13.76,
-      -14.66
-     ],
-     "q90": [
-      1.88,
-      4.58,
-      4.37,
-      9.07,
-      11.77,
-      16.21,
-      20.58,
-      22.18,
-      23.59,
-      22.59,
-      29.43,
-      35.61,
-      38.28,
-      38.54,
-      32.43,
-      30.69,
-      28.23,
-      29.38,
-      30.1,
-      23.68
-     ]
-    }
+    "mitte_20": -14.66
    },
    "small-64-T15": {
     "p_ziel": 0.28,
     "p_stop": 0.72,
     "tagesspanne_prozent": 20.864,
     "vola_prozent": 15.305,
-    "mitte_20": -10.37,
-    "faecher": {
-     "q10": [
-      -9.61,
-      -14.42,
-      -22.93,
-      -27.65,
-      -24.04,
-      -26.94,
-      -27.6,
-      -29.17,
-      -33.32,
-      -32.89,
-      -29.94,
-      -33.34,
-      -37.09,
-      -31.32,
-      -31.72,
-      -31.55,
-      -30.51,
-      -36.64,
-      -34.56,
-      -28.89
-     ],
-     "mitte": [
-      -3.47,
-      -4.0,
-      -8.01,
-      -5.13,
-      -2.45,
-      -4.17,
-      -5.17,
-      -7.41,
-      -11.11,
-      -10.3,
-      -8.58,
-      -6.97,
-      -3.72,
-      -6.83,
-      -11.16,
-      -13.86,
-      -16.07,
-      -13.28,
-      -8.8,
-      -10.37
-     ],
-     "q90": [
-      5.24,
-      12.39,
-      13.88,
-      11.68,
-      21.84,
-      24.64,
-      23.98,
-      26.92,
-      21.32,
-      34.13,
-      41.07,
-      38.46,
-      40.56,
-      42.6,
-      28.06,
-      17.46,
-      31.0,
-      14.81,
-      27.59,
-      19.45
-     ]
-    }
+    "mitte_20": -10.37
    }
   },
   "p_ziel_zufall": 0.526,
@@ -24966,150 +24182,14 @@
     "p_stop": 0.72,
     "tagesspanne_prozent": 11.768,
     "vola_prozent": 7.473,
-    "mitte_20": 10.11,
-    "faecher": {
-     "q10": [
-      -7.05,
-      -10.48,
-      -15.22,
-      -15.98,
-      -16.8,
-      -13.06,
-      -15.73,
-      -17.23,
-      -17.59,
-      -15.83,
-      -14.56,
-      -15.96,
-      -22.19,
-      -21.41,
-      -20.88,
-      -13.83,
-      -12.95,
-      -10.98,
-      -13.22,
-      -13.14
-     ],
-     "mitte": [
-      1.96,
-      -1.6,
-      -6.57,
-      -5.63,
-      -3.28,
-      -3.56,
-      -3.99,
-      -2.04,
-      -2.03,
-      -2.71,
-      -2.67,
-      -2.34,
-      -5.72,
-      -5.27,
-      -3.6,
-      -1.52,
-      0.18,
-      1.77,
-      5.34,
-      10.11
-     ],
-     "q90": [
-      11.47,
-      13.3,
-      12.96,
-      14.45,
-      18.72,
-      19.0,
-      17.59,
-      13.92,
-      12.96,
-      13.85,
-      14.46,
-      8.96,
-      8.4,
-      13.29,
-      15.62,
-      16.17,
-      14.73,
-      18.2,
-      20.03,
-      28.97
-     ]
-    }
+    "mitte_20": 10.11
    },
    "small-64-T15": {
     "p_ziel": 0.32,
     "p_stop": 0.68,
     "tagesspanne_prozent": 29.189,
     "vola_prozent": 21.763,
-    "mitte_20": 17.29,
-    "faecher": {
-     "q10": [
-      -14.31,
-      -15.96,
-      -22.34,
-      -19.37,
-      -15.49,
-      -22.76,
-      -20.22,
-      -24.32,
-      -15.31,
-      -12.05,
-      -14.06,
-      -18.48,
-      -34.25,
-      -32.15,
-      -26.07,
-      -19.66,
-      -29.35,
-      -20.16,
-      -13.17,
-      -17.35
-     ],
-     "mitte": [
-      1.83,
-      -0.7,
-      -1.69,
-      0.87,
-      8.42,
-      15.95,
-      1.56,
-      0.15,
-      3.21,
-      -1.2,
-      0.75,
-      0.67,
-      2.37,
-      5.94,
-      5.98,
-      11.31,
-      10.98,
-      19.48,
-      19.32,
-      17.29
-     ],
-     "q90": [
-      11.47,
-      23.44,
-      18.43,
-      45.39,
-      37.0,
-      37.65,
-      48.67,
-      31.59,
-      35.56,
-      66.94,
-      59.21,
-      52.35,
-      41.35,
-      51.26,
-      51.3,
-      44.72,
-      59.97,
-      83.45,
-      67.37,
-      81.05
-     ]
-    }
+    "mitte_20": 17.29
    }
   },
   "p_ziel_zufall": 0.535,
@@ -25131,150 +24211,14 @@
     "p_stop": 0.76,
     "tagesspanne_prozent": 3.654,
     "vola_prozent": 2.051,
-    "mitte_20": -2.4,
-    "faecher": {
-     "q10": [
-      -2.73,
-      -3.66,
-      -5.11,
-      -6.3,
-      -6.73,
-      -6.26,
-      -6.53,
-      -7.03,
-      -8.03,
-      -9.02,
-      -8.36,
-      -8.79,
-      -9.45,
-      -8.83,
-      -8.93,
-      -8.64,
-      -7.86,
-      -7.56,
-      -7.67,
-      -6.58
-     ],
-     "mitte": [
-      -1.14,
-      -1.38,
-      -1.9,
-      -2.09,
-      -1.18,
-      -1.86,
-      -1.84,
-      -1.84,
-      -2.87,
-      -3.68,
-      -2.97,
-      -3.95,
-      -4.7,
-      -4.77,
-      -3.85,
-      -3.43,
-      -3.19,
-      -2.77,
-      -2.67,
-      -2.4
-     ],
-     "q90": [
-      0.45,
-      1.23,
-      4.09,
-      4.09,
-      4.43,
-      4.59,
-      4.65,
-      5.57,
-      7.72,
-      8.88,
-      10.72,
-      9.89,
-      9.34,
-      12.08,
-      13.35,
-      11.53,
-      12.97,
-      13.9,
-      12.86,
-      11.93
-     ]
-    }
+    "mitte_20": -2.4
    },
    "small-64-T15": {
     "p_ziel": 0.24,
     "p_stop": 0.76,
     "tagesspanne_prozent": 7.237,
     "vola_prozent": 5.328,
-    "mitte_20": 4.75,
-    "faecher": {
-     "q10": [
-      -4.23,
-      -6.17,
-      -6.91,
-      -8.63,
-      -9.05,
-      -7.76,
-      -9.01,
-      -10.66,
-      -12.22,
-      -11.25,
-      -8.52,
-      -9.56,
-      -9.58,
-      -10.33,
-      -9.78,
-      -9.61,
-      -9.16,
-      -6.24,
-      -7.62,
-      -6.21
-     ],
-     "mitte": [
-      -0.99,
-      -1.73,
-      -1.78,
-      -1.49,
-      -2.29,
-      -2.16,
-      -1.26,
-      -2.24,
-      -1.34,
-      -2.29,
-      -2.46,
-      -2.35,
-      -1.07,
-      -1.81,
-      -1.05,
-      -1.81,
-      -0.35,
-      2.53,
-      1.78,
-      4.75
-     ],
-     "q90": [
-      1.92,
-      5.82,
-      6.63,
-      5.75,
-      8.21,
-      9.22,
-      9.39,
-      9.47,
-      12.99,
-      12.17,
-      14.06,
-      12.67,
-      12.4,
-      18.12,
-      17.7,
-      15.05,
-      16.29,
-      15.21,
-      13.6,
-      13.97
-     ]
-    }
+    "mitte_20": 4.75
    }
   },
   "p_ziel_zufall": 0.494,
@@ -25296,150 +24240,14 @@
     "p_stop": 0.8,
     "tagesspanne_prozent": 17.525,
     "vola_prozent": 8.643,
-    "mitte_20": 12.24,
-    "faecher": {
-     "q10": [
-      -12.86,
-      -17.18,
-      -19.04,
-      -18.03,
-      -19.93,
-      -23.39,
-      -25.96,
-      -23.22,
-      -19.74,
-      -22.58,
-      -22.16,
-      -21.97,
-      -20.42,
-      -19.4,
-      -18.15,
-      -14.17,
-      -21.64,
-      -14.6,
-      -13.18,
-      -10.1
-     ],
-     "mitte": [
-      -5.83,
-      -6.93,
-      -7.75,
-      -6.25,
-      -10.96,
-      -9.4,
-      -9.78,
-      -9.47,
-      -6.3,
-      0.1,
-      -2.98,
-      -5.75,
-      -3.37,
-      0.28,
-      3.81,
-      1.68,
-      2.94,
-      4.36,
-      9.83,
-      12.24
-     ],
-     "q90": [
-      4.22,
-      5.7,
-      2.29,
-      4.98,
-      9.67,
-      12.57,
-      10.68,
-      12.99,
-      12.63,
-      16.52,
-      19.05,
-      24.47,
-      23.06,
-      19.46,
-      21.3,
-      21.89,
-      28.13,
-      26.59,
-      35.72,
-      54.45
-     ]
-    }
+    "mitte_20": 12.24
    },
    "small-64-T15": {
     "p_ziel": 0.22,
     "p_stop": 0.78,
     "tagesspanne_prozent": -56.991,
     "vola_prozent": NaN,
-    "mitte_20": 28.0,
-    "faecher": {
-     "q10": [
-      -22.67,
-      -26.16,
-      -32.62,
-      -30.17,
-      -34.36,
-      -35.92,
-      -35.15,
-      -45.26,
-      -31.7,
-      -30.89,
-      -33.86,
-      -39.64,
-      -33.26,
-      -23.53,
-      -16.98,
-      -24.19,
-      -24.82,
-      -16.12,
-      -13.67,
-      -17.82
-     ],
-     "mitte": [
-      -6.26,
-      -10.32,
-      -8.16,
-      -9.29,
-      -6.71,
-      -6.22,
-      -9.72,
-      -5.82,
-      1.78,
-      2.76,
-      5.81,
-      7.88,
-      2.89,
-      2.59,
-      12.91,
-      17.57,
-      12.0,
-      28.61,
-      29.25,
-      28.0
-     ],
-     "q90": [
-      9.96,
-      20.2,
-      23.73,
-      30.2,
-      29.58,
-      46.24,
-      46.98,
-      70.62,
-      67.73,
-      49.13,
-      58.57,
-      74.29,
-      78.95,
-      81.6,
-      88.33,
-      79.31,
-      107.25,
-      100.66,
-      95.58,
-      99.83
-     ]
-    }
+    "mitte_20": 28.0
    }
   },
   "p_ziel_zufall": 0.512,
@@ -25461,150 +24269,14 @@
     "p_stop": 0.86,
     "tagesspanne_prozent": 13.358,
     "vola_prozent": 6.367,
-    "mitte_20": -4.7,
-    "faecher": {
-     "q10": [
-      -8.09,
-      -12.01,
-      -15.48,
-      -15.12,
-      -15.47,
-      -16.38,
-      -21.62,
-      -23.4,
-      -22.08,
-      -22.71,
-      -23.58,
-      -26.86,
-      -22.1,
-      -23.62,
-      -22.48,
-      -22.86,
-      -21.08,
-      -20.54,
-      -19.56,
-      -15.84
-     ],
-     "mitte": [
-      -2.34,
-      -4.26,
-      -6.45,
-      -7.15,
-      -5.68,
-      -6.93,
-      -10.04,
-      -9.5,
-      -11.64,
-      -9.76,
-      -10.25,
-      -13.13,
-      -14.25,
-      -13.1,
-      -14.11,
-      -14.75,
-      -11.23,
-      -11.09,
-      -6.52,
-      -4.7
-     ],
-     "q90": [
-      3.58,
-      4.73,
-      4.18,
-      4.43,
-      4.18,
-      2.37,
-      2.51,
-      2.72,
-      3.84,
-      1.69,
-      3.17,
-      3.96,
-      2.67,
-      2.56,
-      -1.75,
-      4.71,
-      10.19,
-      14.9,
-      11.44,
-      11.95
-     ]
-    }
+    "mitte_20": -4.7
    },
    "small-64-T15": {
     "p_ziel": 0.24,
     "p_stop": 0.76,
     "tagesspanne_prozent": 26.275,
     "vola_prozent": 16.801,
-    "mitte_20": 4.72,
-    "faecher": {
-     "q10": [
-      -11.39,
-      -19.0,
-      -26.7,
-      -30.53,
-      -19.98,
-      -22.25,
-      -28.31,
-      -29.62,
-      -25.05,
-      -30.58,
-      -33.01,
-      -27.03,
-      -31.59,
-      -23.37,
-      -28.55,
-      -25.59,
-      -28.95,
-      -23.11,
-      -20.2,
-      -18.61
-     ],
-     "mitte": [
-      -2.09,
-      -4.24,
-      0.73,
-      -2.68,
-      -1.34,
-      -3.38,
-      -1.62,
-      -4.38,
-      -4.03,
-      -6.97,
-      -0.74,
-      -1.72,
-      -3.25,
-      -1.14,
-      -5.7,
-      -0.36,
-      -2.23,
-      -0.26,
-      4.15,
-      4.72
-     ],
-     "q90": [
-      5.62,
-      13.71,
-      24.95,
-      33.37,
-      26.61,
-      26.41,
-      23.81,
-      23.6,
-      22.93,
-      32.9,
-      34.27,
-      33.91,
-      39.7,
-      34.72,
-      52.19,
-      49.12,
-      46.73,
-      48.85,
-      70.63,
-      46.86
-     ]
-    }
+    "mitte_20": 4.72
    }
   },
   "p_ziel_zufall": 0.52,
@@ -25626,150 +24298,14 @@
     "p_stop": 0.72,
     "tagesspanne_prozent": 4.746,
     "vola_prozent": 2.554,
-    "mitte_20": 4.31,
-    "faecher": {
-     "q10": [
-      -3.71,
-      -6.23,
-      -6.67,
-      -6.92,
-      -7.03,
-      -6.1,
-      -5.26,
-      -6.53,
-      -5.42,
-      -5.37,
-      -5.39,
-      -5.73,
-      -5.03,
-      -4.69,
-      -4.31,
-      -4.42,
-      -4.15,
-      -3.11,
-      -3.26,
-      -1.91
-     ],
-     "mitte": [
-      -0.78,
-      -1.82,
-      -2.59,
-      -2.28,
-      -1.52,
-      -2.06,
-      -1.52,
-      -1.62,
-      -1.11,
-      -1.46,
-      -1.1,
-      -1.49,
-      -1.75,
-      -1.05,
-      -0.61,
-      0.73,
-      0.86,
-      2.07,
-      3.43,
-      4.31
-     ],
-     "q90": [
-      2.15,
-      1.37,
-      1.7,
-      3.02,
-      4.53,
-      3.06,
-      2.49,
-      3.06,
-      3.56,
-      6.41,
-      6.36,
-      5.88,
-      8.1,
-      5.93,
-      5.54,
-      6.69,
-      7.15,
-      8.85,
-      8.52,
-      11.98
-     ]
-    }
+    "mitte_20": 4.31
    },
    "small-64-T15": {
     "p_ziel": 0.2,
     "p_stop": 0.8,
     "tagesspanne_prozent": 7.868,
     "vola_prozent": 5.47,
-    "mitte_20": 6.92,
-    "faecher": {
-     "q10": [
-      -3.87,
-      -6.19,
-      -5.71,
-      -9.43,
-      -5.13,
-      -5.76,
-      -10.31,
-      -7.29,
-      -6.45,
-      -4.69,
-      -3.4,
-      -3.71,
-      -2.75,
-      -4.05,
-      -5.74,
-      -5.44,
-      -4.36,
-      -5.31,
-      -2.82,
-      -3.22
-     ],
-     "mitte": [
-      -0.95,
-      -1.8,
-      -1.54,
-      -0.63,
-      -0.2,
-      -0.5,
-      -0.3,
-      -0.7,
-      0.53,
-      1.84,
-      3.14,
-      2.46,
-      4.42,
-      2.0,
-      4.02,
-      3.33,
-      4.3,
-      2.46,
-      7.84,
-      6.92
-     ],
-     "q90": [
-      3.6,
-      2.81,
-      5.98,
-      10.65,
-      11.45,
-      14.28,
-      14.76,
-      13.45,
-      14.32,
-      19.25,
-      15.59,
-      19.27,
-      19.46,
-      21.9,
-      19.18,
-      18.38,
-      18.14,
-      18.02,
-      20.65,
-      23.66
-     ]
-    }
+    "mitte_20": 6.92
    }
   },
   "p_ziel_zufall": 0.506,
@@ -25791,150 +24327,14 @@
     "p_stop": 0.86,
     "tagesspanne_prozent": 6.217,
     "vola_prozent": 3.665,
-    "mitte_20": 7.84,
-    "faecher": {
-     "q10": [
-      -6.02,
-      -8.45,
-      -9.35,
-      -9.92,
-      -10.56,
-      -10.77,
-      -12.08,
-      -11.71,
-      -11.47,
-      -11.36,
-      -11.14,
-      -12.17,
-      -10.41,
-      -10.17,
-      -8.76,
-      -8.9,
-      -7.91,
-      -6.34,
-      -6.28,
-      -6.61
-     ],
-     "mitte": [
-      -3.76,
-      -5.31,
-      -5.55,
-      -5.79,
-      -5.53,
-      -7.22,
-      -6.28,
-      -5.93,
-      -6.29,
-      -5.43,
-      -6.3,
-      -5.79,
-      -5.47,
-      -4.51,
-      -3.54,
-      -1.96,
-      -0.0,
-      2.54,
-      5.76,
-      7.84
-     ],
-     "q90": [
-      -0.96,
-      -0.41,
-      0.91,
-      2.51,
-      2.81,
-      5.26,
-      4.31,
-      4.45,
-      3.29,
-      1.83,
-      2.98,
-      1.21,
-      2.67,
-      2.0,
-      2.81,
-      5.33,
-      6.03,
-      12.11,
-      15.84,
-      20.22
-     ]
-    }
+    "mitte_20": 7.84
    },
    "small-64-T15": {
     "p_ziel": 0.22,
     "p_stop": 0.78,
     "tagesspanne_prozent": 14.445,
     "vola_prozent": 12.223,
-    "mitte_20": 15.18,
-    "faecher": {
-     "q10": [
-      -5.88,
-      -10.77,
-      -12.82,
-      -10.96,
-      -10.66,
-      -11.08,
-      -7.59,
-      -9.76,
-      -7.08,
-      -10.08,
-      -8.47,
-      -8.93,
-      -10.05,
-      -5.06,
-      -5.49,
-      -4.84,
-      -9.56,
-      -12.18,
-      -0.87,
-      -4.44
-     ],
-     "mitte": [
-      -3.51,
-      -1.82,
-      -0.3,
-      0.24,
-      -0.27,
-      2.92,
-      2.57,
-      4.45,
-      5.2,
-      7.57,
-      9.97,
-      10.47,
-      11.46,
-      9.32,
-      11.98,
-      13.11,
-      12.61,
-      16.11,
-      21.4,
-      15.18
-     ],
-     "q90": [
-      3.46,
-      7.45,
-      13.93,
-      22.36,
-      27.44,
-      25.0,
-      30.68,
-      42.18,
-      39.12,
-      40.55,
-      35.43,
-      45.08,
-      36.03,
-      46.96,
-      44.59,
-      58.97,
-      62.3,
-      50.0,
-      50.62,
-      53.9
-     ]
-    }
+    "mitte_20": 15.18
    }
   },
   "p_ziel_zufall": 0.46,
@@ -25956,150 +24356,14 @@
     "p_stop": 0.6,
     "tagesspanne_prozent": 3.054,
     "vola_prozent": 1.784,
-    "mitte_20": 4.8,
-    "faecher": {
-     "q10": [
-      -2.27,
-      -2.95,
-      -4.16,
-      -4.7,
-      -3.87,
-      -4.58,
-      -4.19,
-      -4.58,
-      -4.04,
-      -3.5,
-      -3.91,
-      -2.94,
-      -2.41,
-      -2.43,
-      -1.94,
-      -1.33,
-      -1.09,
-      -1.2,
-      -1.07,
-      -1.04
-     ],
-     "mitte": [
-      0.62,
-      -1.06,
-      -1.55,
-      -1.81,
-      -0.83,
-      -0.48,
-      -0.8,
-      -1.57,
-      -1.05,
-      -1.19,
-      -0.55,
-      -0.29,
-      -0.36,
-      -0.1,
-      1.42,
-      1.98,
-      1.84,
-      2.71,
-      3.69,
-      4.8
-     ],
-     "q90": [
-      1.86,
-      2.05,
-      1.55,
-      2.2,
-      3.34,
-      2.82,
-      2.72,
-      2.69,
-      2.66,
-      2.7,
-      2.86,
-      3.17,
-      3.39,
-      3.85,
-      5.16,
-      6.14,
-      5.63,
-      6.3,
-      7.45,
-      9.03
-     ]
-    }
+    "mitte_20": 4.8
    },
    "small-64-T15": {
     "p_ziel": 0.52,
     "p_stop": 0.48,
     "tagesspanne_prozent": 5.125,
     "vola_prozent": 3.865,
-    "mitte_20": 5.82,
-    "faecher": {
-     "q10": [
-      -2.61,
-      -3.25,
-      -4.84,
-      -3.59,
-      -3.1,
-      -3.34,
-      -2.92,
-      -3.28,
-      -4.34,
-      -3.17,
-      -3.27,
-      -3.44,
-      -2.49,
-      -1.72,
-      -1.3,
-      -2.93,
-      -3.28,
-      -1.34,
-      0.1,
-      -0.33
-     ],
-     "mitte": [
-      0.74,
-      -0.05,
-      0.32,
-      0.48,
-      0.57,
-      1.02,
-      1.15,
-      0.49,
-      0.64,
-      2.09,
-      1.63,
-      1.55,
-      1.66,
-      2.29,
-      3.9,
-      4.11,
-      4.42,
-      4.45,
-      6.08,
-      5.82
-     ],
-     "q90": [
-      4.88,
-      7.09,
-      9.38,
-      7.09,
-      6.29,
-      10.78,
-      8.77,
-      9.18,
-      9.02,
-      9.38,
-      9.55,
-      10.69,
-      12.36,
-      11.5,
-      13.17,
-      13.15,
-      12.12,
-      10.59,
-      11.77,
-      13.14
-     ]
-    }
+    "mitte_20": 5.82
    }
   },
   "p_ziel_zufall": 0.499,
@@ -26121,150 +24385,14 @@
     "p_stop": 0.98,
     "tagesspanne_prozent": 2.75,
     "vola_prozent": 1.529,
-    "mitte_20": -6.97,
-    "faecher": {
-     "q10": [
-      -1.44,
-      -2.6,
-      -3.52,
-      -5.08,
-      -5.59,
-      -5.21,
-      -6.06,
-      -6.13,
-      -7.41,
-      -8.78,
-      -8.68,
-      -7.66,
-      -8.26,
-      -8.68,
-      -9.07,
-      -9.22,
-      -9.49,
-      -8.67,
-      -9.38,
-      -9.28
-     ],
-     "mitte": [
-      -0.17,
-      -1.16,
-      -1.51,
-      -2.05,
-      -3.15,
-      -3.78,
-      -3.89,
-      -3.65,
-      -3.88,
-      -5.28,
-      -5.92,
-      -5.84,
-      -6.12,
-      -6.17,
-      -6.35,
-      -6.98,
-      -7.0,
-      -6.79,
-      -6.83,
-      -6.97
-     ],
-     "q90": [
-      0.49,
-      0.36,
-      0.02,
-      -0.8,
-      -1.05,
-      -1.02,
-      -1.81,
-      -1.8,
-      -2.24,
-      -2.85,
-      -3.84,
-      -3.71,
-      -4.19,
-      -3.2,
-      -3.64,
-      -4.0,
-      -2.9,
-      -3.87,
-      -4.82,
-      -4.64
-     ]
-    }
+    "mitte_20": -6.97
    },
    "small-64-T15": {
     "p_ziel": 0.08,
     "p_stop": 0.92,
     "tagesspanne_prozent": 3.998,
     "vola_prozent": 2.415,
-    "mitte_20": -6.76,
-    "faecher": {
-     "q10": [
-      -4.52,
-      -5.15,
-      -6.22,
-      -8.45,
-      -8.62,
-      -8.04,
-      -7.95,
-      -8.78,
-      -9.5,
-      -9.16,
-      -10.14,
-      -8.65,
-      -8.97,
-      -9.27,
-      -9.38,
-      -8.84,
-      -8.66,
-      -9.2,
-      -9.64,
-      -9.29
-     ],
-     "mitte": [
-      -1.14,
-      -2.37,
-      -2.83,
-      -3.6,
-      -3.92,
-      -4.59,
-      -5.33,
-      -4.68,
-      -5.54,
-      -6.56,
-      -6.83,
-      -6.44,
-      -6.85,
-      -6.86,
-      -6.6,
-      -6.83,
-      -6.48,
-      -6.02,
-      -6.76,
-      -6.76
-     ],
-     "q90": [
-      0.74,
-      -0.04,
-      -0.32,
-      -0.83,
-      -1.73,
-      -1.84,
-      -1.92,
-      -1.93,
-      -2.28,
-      -3.55,
-      -4.17,
-      -3.81,
-      -4.74,
-      -4.66,
-      -3.69,
-      -4.26,
-      -2.75,
-      -3.31,
-      -3.59,
-      -4.58
-     ]
-    }
+    "mitte_20": -6.76
    }
   },
   "p_ziel_zufall": 0.526,
@@ -26286,150 +24414,14 @@
     "p_stop": 0.88,
     "tagesspanne_prozent": 3.189,
     "vola_prozent": 2.343,
-    "mitte_20": -10.35,
-    "faecher": {
-     "q10": [
-      -4.32,
-      -4.71,
-      -4.38,
-      -5.52,
-      -4.32,
-      -5.63,
-      -6.07,
-      -6.59,
-      -7.97,
-      -8.7,
-      -9.73,
-      -9.8,
-      -11.26,
-      -12.55,
-      -12.32,
-      -14.04,
-      -12.98,
-      -14.17,
-      -14.69,
-      -16.11
-     ],
-     "mitte": [
-      -1.37,
-      -0.39,
-      -0.56,
-      -0.03,
-      -0.43,
-      -0.93,
-      -1.95,
-      -2.21,
-      -2.89,
-      -3.7,
-      -4.96,
-      -6.23,
-      -6.51,
-      -7.01,
-      -6.99,
-      -7.86,
-      -8.47,
-      -9.32,
-      -9.4,
-      -10.35
-     ],
-     "q90": [
-      0.99,
-      2.93,
-      3.44,
-      3.35,
-      3.6,
-      1.96,
-      2.05,
-      1.22,
-      0.83,
-      0.55,
-      -0.07,
-      -1.17,
-      -2.12,
-      -3.34,
-      -2.01,
-      -2.3,
-      -2.72,
-      -3.33,
-      -3.85,
-      -4.89
-     ]
-    }
+    "mitte_20": -10.35
    },
    "small-64-T15": {
     "p_ziel": 0.12,
     "p_stop": 0.88,
     "tagesspanne_prozent": 5.795,
     "vola_prozent": 4.746,
-    "mitte_20": -12.15,
-    "faecher": {
-     "q10": [
-      -8.71,
-      -10.07,
-      -10.84,
-      -10.91,
-      -12.54,
-      -13.36,
-      -14.06,
-      -14.58,
-      -15.55,
-      -16.51,
-      -15.77,
-      -16.47,
-      -17.05,
-      -16.62,
-      -18.73,
-      -19.47,
-      -17.29,
-      -17.41,
-      -17.27,
-      -18.11
-     ],
-     "mitte": [
-      -3.02,
-      -3.35,
-      -3.41,
-      -5.24,
-      -4.52,
-      -6.82,
-      -7.12,
-      -6.86,
-      -7.85,
-      -8.77,
-      -9.72,
-      -8.68,
-      -9.67,
-      -10.4,
-      -10.92,
-      -10.95,
-      -11.52,
-      -11.01,
-      -11.48,
-      -12.15
-     ],
-     "q90": [
-      1.14,
-      2.08,
-      2.63,
-      2.87,
-      1.62,
-      0.69,
-      -0.68,
-      -1.54,
-      0.03,
-      0.35,
-      -1.97,
-      -1.59,
-      -2.45,
-      -0.63,
-      -0.83,
-      -3.04,
-      -2.8,
-      -4.88,
-      -3.37,
-      -2.47
-     ]
-    }
+    "mitte_20": -12.15
    }
   },
   "p_ziel_zufall": 0.492,
@@ -26451,150 +24443,14 @@
     "p_stop": 0.58,
     "tagesspanne_prozent": 3.461,
     "vola_prozent": 2.462,
-    "mitte_20": -3.5,
-    "faecher": {
-     "q10": [
-      -1.47,
-      -2.12,
-      -2.46,
-      -3.12,
-      -3.22,
-      -3.61,
-      -3.25,
-      -4.53,
-      -5.23,
-      -4.67,
-      -4.98,
-      -6.21,
-      -7.12,
-      -7.98,
-      -9.49,
-      -9.69,
-      -8.66,
-      -8.61,
-      -8.27,
-      -8.74
-     ],
-     "mitte": [
-      0.69,
-      1.14,
-      0.96,
-      1.37,
-      1.32,
-      1.2,
-      0.61,
-      0.66,
-      -0.65,
-      -0.9,
-      -1.3,
-      -2.4,
-      -2.16,
-      -2.14,
-      -2.81,
-      -4.54,
-      -3.22,
-      -3.5,
-      -2.6,
-      -3.5
-     ],
-     "q90": [
-      3.03,
-      4.03,
-      4.28,
-      4.93,
-      5.35,
-      6.16,
-      4.5,
-      3.86,
-      3.81,
-      2.64,
-      2.51,
-      1.8,
-      2.09,
-      2.78,
-      1.31,
-      2.05,
-      3.08,
-      2.93,
-      2.22,
-      1.54
-     ]
-    }
+    "mitte_20": -3.5
    },
    "small-64-T15": {
     "p_ziel": 0.12,
     "p_stop": 0.86,
     "tagesspanne_prozent": 5.301,
     "vola_prozent": 4.005,
-    "mitte_20": -5.15,
-    "faecher": {
-     "q10": [
-      -4.48,
-      -5.09,
-      -5.98,
-      -7.95,
-      -7.5,
-      -7.5,
-      -9.7,
-      -9.05,
-      -8.76,
-      -9.73,
-      -9.11,
-      -10.93,
-      -10.51,
-      -9.92,
-      -10.68,
-      -9.84,
-      -9.81,
-      -8.86,
-      -9.17,
-      -8.36
-     ],
-     "mitte": [
-      0.28,
-      -0.33,
-      -1.63,
-      -1.57,
-      -1.11,
-      -2.48,
-      -3.17,
-      -2.76,
-      -4.19,
-      -4.05,
-      -5.15,
-      -5.56,
-      -5.24,
-      -5.1,
-      -5.19,
-      -5.18,
-      -5.0,
-      -4.89,
-      -5.56,
-      -5.15
-     ],
-     "q90": [
-      3.23,
-      4.55,
-      4.11,
-      3.38,
-      5.02,
-      5.63,
-      4.92,
-      3.25,
-      3.25,
-      3.39,
-      0.75,
-      0.32,
-      -0.14,
-      0.29,
-      0.47,
-      -1.28,
-      -0.71,
-      -1.73,
-      -0.38,
-      -0.3
-     ]
-    }
+    "mitte_20": -5.15
    }
   },
   "p_ziel_zufall": 0.482,
@@ -26616,150 +24472,14 @@
     "p_stop": 0.56,
     "tagesspanne_prozent": 6.588,
     "vola_prozent": 4.422,
-    "mitte_20": 1.07,
-    "faecher": {
-     "q10": [
-      -2.88,
-      -6.91,
-      -7.6,
-      -10.46,
-      -10.43,
-      -10.2,
-      -12.98,
-      -13.37,
-      -16.11,
-      -14.73,
-      -12.65,
-      -10.58,
-      -12.17,
-      -12.02,
-      -11.32,
-      -13.26,
-      -13.55,
-      -11.8,
-      -10.81,
-      -10.64
-     ],
-     "mitte": [
-      -0.3,
-      -0.08,
-      0.66,
-      1.3,
-      1.32,
-      2.64,
-      -0.61,
-      -0.37,
-      0.72,
-      0.54,
-      3.19,
-      -2.66,
-      -0.51,
-      -2.5,
-      -2.34,
-      -2.2,
-      -3.94,
-      -3.46,
-      -1.03,
-      1.07
-     ],
-     "q90": [
-      3.61,
-      4.87,
-      6.44,
-      9.35,
-      13.2,
-      11.61,
-      13.43,
-      15.56,
-      14.14,
-      14.96,
-      23.71,
-      23.94,
-      23.07,
-      25.26,
-      23.79,
-      23.35,
-      27.06,
-      24.85,
-      27.39,
-      27.36
-     ]
-    }
+    "mitte_20": 1.07
    },
    "small-64-T15": {
     "p_ziel": 0.5,
     "p_stop": 0.5,
     "tagesspanne_prozent": 11.756,
     "vola_prozent": 9.31,
-    "mitte_20": -1.24,
-    "faecher": {
-     "q10": [
-      -7.19,
-      -9.32,
-      -11.28,
-      -10.71,
-      -7.01,
-      -8.7,
-      -10.72,
-      -10.5,
-      -12.68,
-      -12.36,
-      -13.43,
-      -13.47,
-      -13.75,
-      -12.29,
-      -13.59,
-      -9.26,
-      -12.23,
-      -10.17,
-      -11.66,
-      -13.95
-     ],
-     "mitte": [
-      -0.16,
-      -0.03,
-      1.55,
-      2.37,
-      4.46,
-      8.46,
-      10.46,
-      9.27,
-      9.37,
-      7.24,
-      7.65,
-      5.76,
-      3.85,
-      8.07,
-      5.64,
-      4.07,
-      4.99,
-      5.68,
-      5.4,
-      -1.24
-     ],
-     "q90": [
-      7.81,
-      9.43,
-      11.72,
-      17.82,
-      18.09,
-      25.13,
-      26.94,
-      23.85,
-      24.7,
-      28.28,
-      23.44,
-      24.54,
-      23.77,
-      23.79,
-      21.5,
-      27.13,
-      22.31,
-      19.39,
-      26.55,
-      25.28
-     ]
-    }
+    "mitte_20": -1.24
    }
   },
   "p_ziel_zufall": 0.516,
@@ -26781,150 +24501,14 @@
     "p_stop": 0.98,
     "tagesspanne_prozent": 3.993,
     "vola_prozent": 2.504,
-    "mitte_20": -10.09,
-    "faecher": {
-     "q10": [
-      -3.92,
-      -2.74,
-      -3.89,
-      -5.44,
-      -5.07,
-      -4.84,
-      -5.2,
-      -7.19,
-      -9.03,
-      -9.0,
-      -12.27,
-      -12.23,
-      -11.87,
-      -11.85,
-      -12.49,
-      -13.56,
-      -13.22,
-      -13.55,
-      -13.95,
-      -15.96
-     ],
-     "mitte": [
-      -0.99,
-      -0.41,
-      -0.52,
-      -1.53,
-      -1.15,
-      -1.27,
-      -1.73,
-      -2.99,
-      -4.65,
-      -4.9,
-      -5.99,
-      -6.62,
-      -6.7,
-      -7.47,
-      -8.3,
-      -8.97,
-      -8.4,
-      -8.62,
-      -9.37,
-      -10.09
-     ],
-     "q90": [
-      0.94,
-      2.07,
-      2.69,
-      2.18,
-      1.53,
-      1.18,
-      1.88,
-      0.91,
-      -1.22,
-      -0.7,
-      -1.22,
-      -2.55,
-      -3.68,
-      -3.45,
-      -4.52,
-      -5.0,
-      -4.5,
-      -5.02,
-      -6.34,
-      -6.24
-     ]
-    }
+    "mitte_20": -10.09
    },
    "small-64-T15": {
     "p_ziel": 0.06,
     "p_stop": 0.94,
     "tagesspanne_prozent": 6.912,
     "vola_prozent": 5.288,
-    "mitte_20": -14.03,
-    "faecher": {
-     "q10": [
-      -6.63,
-      -8.51,
-      -10.85,
-      -13.25,
-      -12.96,
-      -15.15,
-      -15.31,
-      -19.39,
-      -21.92,
-      -19.96,
-      -19.14,
-      -21.24,
-      -19.18,
-      -20.64,
-      -20.49,
-      -20.4,
-      -19.66,
-      -21.04,
-      -21.96,
-      -21.6
-     ],
-     "mitte": [
-      -2.09,
-      -2.37,
-      -3.28,
-      -4.95,
-      -5.31,
-      -5.38,
-      -5.09,
-      -4.93,
-      -8.69,
-      -7.59,
-      -10.37,
-      -10.59,
-      -10.88,
-      -10.58,
-      -11.94,
-      -11.89,
-      -12.84,
-      -14.13,
-      -14.33,
-      -14.03
-     ],
-     "q90": [
-      0.55,
-      3.24,
-      1.83,
-      0.36,
-      -0.18,
-      0.6,
-      1.48,
-      0.05,
-      0.63,
-      -0.79,
-      -1.42,
-      -3.07,
-      -2.95,
-      -6.05,
-      -6.76,
-      -3.72,
-      -6.74,
-      -4.8,
-      -7.22,
-      -5.99
-     ]
-    }
+    "mitte_20": -14.03
    }
   },
   "p_ziel_zufall": 0.516,
@@ -26946,150 +24530,14 @@
     "p_stop": 0.42,
     "tagesspanne_prozent": 2.151,
     "vola_prozent": 1.232,
-    "mitte_20": 2.29,
-    "faecher": {
-     "q10": [
-      -1.16,
-      -2.11,
-      -2.62,
-      -3.27,
-      -2.81,
-      -2.06,
-      -2.01,
-      -2.11,
-      -2.18,
-      -1.53,
-      -1.87,
-      -1.72,
-      -1.5,
-      -1.46,
-      -1.23,
-      -1.25,
-      -1.54,
-      -0.47,
-      -0.21,
-      0.52
-     ],
-     "mitte": [
-      0.2,
-      0.14,
-      -0.21,
-      -0.46,
-      0.05,
-      -0.19,
-      -0.22,
-      -0.34,
-      -0.37,
-      0.18,
-      0.37,
-      0.34,
-      0.66,
-      0.72,
-      0.62,
-      0.97,
-      0.9,
-      1.05,
-      1.58,
-      2.29
-     ],
-     "q90": [
-      1.6,
-      2.01,
-      1.77,
-      2.16,
-      2.6,
-      3.52,
-      2.89,
-      2.87,
-      2.57,
-      4.32,
-      4.12,
-      3.14,
-      2.9,
-      3.13,
-      4.55,
-      3.57,
-      3.19,
-      3.8,
-      4.68,
-      4.91
-     ]
-    }
+    "mitte_20": 2.29
    },
    "small-64-T15": {
     "p_ziel": 0.46,
     "p_stop": 0.54,
     "tagesspanne_prozent": 3.532,
     "vola_prozent": 2.47,
-    "mitte_20": 1.72,
-    "faecher": {
-     "q10": [
-      -1.84,
-      -3.25,
-      -2.86,
-      -2.6,
-      -2.49,
-      -1.49,
-      -1.34,
-      -2.29,
-      -1.7,
-      -1.74,
-      -2.09,
-      -1.16,
-      -0.92,
-      -2.68,
-      -1.42,
-      -2.27,
-      -2.05,
-      -2.17,
-      -1.87,
-      -1.42
-     ],
-     "mitte": [
-      0.17,
-      -0.04,
-      0.23,
-      0.53,
-      0.43,
-      1.51,
-      0.88,
-      1.41,
-      0.65,
-      1.28,
-      1.81,
-      2.1,
-      2.39,
-      1.55,
-      2.26,
-      0.77,
-      1.28,
-      0.71,
-      1.31,
-      1.72
-     ],
-     "q90": [
-      2.03,
-      3.22,
-      3.2,
-      4.32,
-      3.91,
-      4.61,
-      4.66,
-      4.53,
-      7.35,
-      8.08,
-      6.41,
-      8.59,
-      8.32,
-      8.08,
-      7.05,
-      7.82,
-      8.34,
-      7.47,
-      7.21,
-      7.58
-     ]
-    }
+    "mitte_20": 1.72
    }
   },
   "p_ziel_zufall": 0.462,
@@ -27111,156 +24559,6068 @@
     "p_stop": 0.48,
     "tagesspanne_prozent": 2.976,
     "vola_prozent": 1.487,
-    "mitte_20": 3.64,
-    "faecher": {
-     "q10": [
-      -2.48,
-      -3.03,
-      -4.0,
-      -3.8,
-      -4.13,
-      -4.99,
-      -4.91,
-      -7.77,
-      -8.49,
-      -8.84,
-      -8.4,
-      -9.41,
-      -10.61,
-      -10.54,
-      -9.3,
-      -10.05,
-      -10.03,
-      -10.01,
-      -10.01,
-      -9.84
-     ],
-     "mitte": [
-      -1.47,
-      -1.1,
-      -1.08,
-      -0.94,
-      0.6,
-      1.75,
-      1.67,
-      2.58,
-      2.72,
-      3.05,
-      3.22,
-      3.82,
-      3.6,
-      4.1,
-      4.13,
-      3.5,
-      3.73,
-      3.17,
-      3.7,
-      3.64
-     ],
-     "q90": [
-      0.81,
-      1.77,
-      3.11,
-      3.15,
-      3.72,
-      5.42,
-      6.32,
-      6.6,
-      7.55,
-      7.98,
-      7.53,
-      7.96,
-      7.01,
-      7.44,
-      7.6,
-      6.52,
-      6.18,
-      7.65,
-      7.77,
-      7.43
-     ]
-    }
+    "mitte_20": 3.64
    },
    "small-64-T15": {
     "p_ziel": 0.24,
     "p_stop": 0.76,
     "tagesspanne_prozent": 4.939,
     "vola_prozent": 3.399,
-    "mitte_20": -4.67,
-    "faecher": {
-     "q10": [
-      -3.9,
-      -5.73,
-      -4.67,
-      -6.46,
-      -6.23,
-      -6.46,
-      -7.8,
-      -7.46,
-      -8.03,
-      -9.41,
-      -8.75,
-      -9.68,
-      -9.86,
-      -9.94,
-      -9.71,
-      -9.03,
-      -10.06,
-      -10.67,
-      -9.47,
-      -10.82
-     ],
-     "mitte": [
-      -1.51,
-      -1.4,
-      -0.87,
-      -1.0,
-      -0.85,
-      -0.76,
-      -0.32,
-      -1.57,
-      -0.38,
-      -2.52,
-      -0.72,
-      -1.11,
-      -1.51,
-      0.38,
-      -0.97,
-      -2.52,
-      -4.09,
-      -3.48,
-      -1.83,
-      -4.67
-     ],
-     "q90": [
-      1.22,
-      2.22,
-      3.02,
-      4.48,
-      6.11,
-      7.58,
-      5.67,
-      5.62,
-      7.48,
-      8.45,
-      6.68,
-      8.49,
-      7.61,
-      7.36,
-      7.45,
-      7.05,
-      7.28,
-      5.21,
-      6.57,
-      4.31
-     ]
-    }
+    "mitte_20": -4.67
    }
   },
   "p_ziel_zufall": 0.505,
   "letzte_20_tage": {
    "tagesspanne_prozent": 2.191,
    "vola_prozent": 1.241
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "TSLA",
+  "kurs_usd": 385.83,
+  "atr_prozent": 3.73,
+  "stop_abstand": -7.47,
+  "ziel_abstand": 7.47,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.4,
+    "p_stop": 0.48,
+    "tagesspanne_prozent": 3.732,
+    "vola_prozent": 2.583,
+    "mitte_20": -2.57
+   },
+   "small-64-T15": {
+    "p_ziel": 0.24,
+    "p_stop": 0.74,
+    "tagesspanne_prozent": 5.417,
+    "vola_prozent": 3.786,
+    "mitte_20": -3.45
+   }
+  },
+  "p_ziel_zufall": 0.5,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.455,
+   "vola_prozent": 3.319
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "AMD",
+  "kurs_usd": 484.13,
+  "atr_prozent": 5.93,
+  "stop_abstand": -11.87,
+  "ziel_abstand": 11.87,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.16,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 6.69,
+    "vola_prozent": 4.177,
+    "mitte_20": 1.05
+   },
+   "small-64-T15": {
+    "p_ziel": 0.3,
+    "p_stop": 0.7,
+    "tagesspanne_prozent": 12.2,
+    "vola_prozent": 8.667,
+    "mitte_20": 3.61
+   }
+  },
+  "p_ziel_zufall": 0.526,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 5.222,
+   "vola_prozent": 5.228
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "COST",
+  "kurs_usd": 1053.08,
+  "atr_prozent": 1.59,
+  "stop_abstand": -3.19,
+  "ziel_abstand": 3.19,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.92,
+    "p_stop": 0.08,
+    "tagesspanne_prozent": 1.818,
+    "vola_prozent": 1.318,
+    "mitte_20": -1.22
+   },
+   "small-64-T15": {
+    "p_ziel": 0.72,
+    "p_stop": 0.28,
+    "tagesspanne_prozent": 3.599,
+    "vola_prozent": 2.796,
+    "mitte_20": -4.66
+   }
+  },
+  "p_ziel_zufall": 0.489,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.546,
+   "vola_prozent": 1.157
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "SE",
+  "kurs_usd": 76.22,
+  "atr_prozent": 3.74,
+  "stop_abstand": -7.48,
+  "ziel_abstand": 7.48,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.26,
+    "p_stop": 0.74,
+    "tagesspanne_prozent": 5.299,
+    "vola_prozent": 2.6,
+    "mitte_20": -8.09
+   },
+   "small-64-T15": {
+    "p_ziel": 0.22,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 9.695,
+    "vola_prozent": 6.484,
+    "mitte_20": -2.88
+   }
+  },
+  "p_ziel_zufall": 0.519,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.769,
+   "vola_prozent": 2.267
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "HIMS",
+  "kurs_usd": 12.83,
+  "atr_prozent": 5.31,
+  "stop_abstand": -10.61,
+  "ziel_abstand": 10.61,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.86,
+    "p_stop": 0.14,
+    "tagesspanne_prozent": 6.912,
+    "vola_prozent": 4.73,
+    "mitte_20": 32.99
+   },
+   "small-64-T15": {
+    "p_ziel": 0.42,
+    "p_stop": 0.58,
+    "tagesspanne_prozent": 23.843,
+    "vola_prozent": 16.167,
+    "mitte_20": 49.28
+   }
+  },
+  "p_ziel_zufall": 0.512,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.78,
+   "vola_prozent": 3.023
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "NOW",
+  "kurs_usd": 79.62,
+  "atr_prozent": 3.65,
+  "stop_abstand": -7.3,
+  "ziel_abstand": 7.3,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.54,
+    "p_stop": 0.42,
+    "tagesspanne_prozent": 4.935,
+    "vola_prozent": 3.133,
+    "mitte_20": 12.42
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 13.53,
+    "vola_prozent": 10.45,
+    "mitte_20": 14.83
+   }
+  },
+  "p_ziel_zufall": 0.528,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.614,
+   "vola_prozent": 2.567
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "INTU",
+  "kurs_usd": 279.92,
+  "atr_prozent": 2.95,
+  "stop_abstand": -5.89,
+  "ziel_abstand": 5.89,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.14,
+    "p_stop": 0.84,
+    "tagesspanne_prozent": 4.153,
+    "vola_prozent": 1.852,
+    "mitte_20": -1.08
+   },
+   "small-64-T15": {
+    "p_ziel": 0.36,
+    "p_stop": 0.64,
+    "tagesspanne_prozent": 6.453,
+    "vola_prozent": 4.112,
+    "mitte_20": 1.06
+   }
+  },
+  "p_ziel_zufall": 0.502,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.26,
+   "vola_prozent": 1.353
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "CRWV",
+  "kurs_usd": 57.79,
+  "atr_prozent": 7.25,
+  "stop_abstand": -14.5,
+  "ziel_abstand": 14.5,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.46,
+    "p_stop": 0.54,
+    "tagesspanne_prozent": 10.417,
+    "vola_prozent": 6.518,
+    "mitte_20": -6.14
+   },
+   "small-64-T15": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 19.688,
+    "vola_prozent": 14.83,
+    "mitte_20": -10.66
+   }
+  },
+  "p_ziel_zufall": 0.524,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 8.088,
+   "vola_prozent": 6.468
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "NBIS",
+  "kurs_usd": 93.86,
+  "atr_prozent": 7.83,
+  "stop_abstand": -15.65,
+  "ziel_abstand": 15.65,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.28,
+    "p_stop": 0.72,
+    "tagesspanne_prozent": 12.598,
+    "vola_prozent": 7.036,
+    "mitte_20": 7.06
+   },
+   "small-64-T15": {
+    "p_ziel": 0.42,
+    "p_stop": 0.58,
+    "tagesspanne_prozent": 28.079,
+    "vola_prozent": 20.428,
+    "mitte_20": 13.23
+   }
+  },
+  "p_ziel_zufall": 0.521,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 7.696,
+   "vola_prozent": 6.885
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "MELI",
+  "kurs_usd": 1515.59,
+  "atr_prozent": 3.03,
+  "stop_abstand": -6.05,
+  "ziel_abstand": 6.05,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.24,
+    "p_stop": 0.74,
+    "tagesspanne_prozent": 3.667,
+    "vola_prozent": 1.951,
+    "mitte_20": -1.65
+   },
+   "small-64-T15": {
+    "p_ziel": 0.36,
+    "p_stop": 0.64,
+    "tagesspanne_prozent": 7.501,
+    "vola_prozent": 5.581,
+    "mitte_20": 3.92
+   }
+  },
+  "p_ziel_zufall": 0.495,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.761,
+   "vola_prozent": 1.589
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "IREN",
+  "kurs_usd": 13.97,
+  "atr_prozent": 9.14,
+  "stop_abstand": -18.29,
+  "ziel_abstand": 18.29,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.18,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 17.214,
+    "vola_prozent": 8.632,
+    "mitte_20": 5.2
+   },
+   "small-64-T15": {
+    "p_ziel": 0.14,
+    "p_stop": 0.86,
+    "tagesspanne_prozent": -17.068,
+    "vola_prozent": NaN,
+    "mitte_20": 34.21
+   }
+  },
+  "p_ziel_zufall": 0.515,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 9.485,
+   "vola_prozent": 6.693
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "NFLX",
+  "kurs_usd": 64.6,
+  "atr_prozent": 2.96,
+  "stop_abstand": -5.91,
+  "ziel_abstand": 5.91,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.58,
+    "p_stop": 0.34,
+    "tagesspanne_prozent": 2.853,
+    "vola_prozent": 1.72,
+    "mitte_20": 2.72
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 4.827,
+    "vola_prozent": 3.354,
+    "mitte_20": -1.38
+   }
+  },
+  "p_ziel_zufall": 0.496,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.989,
+   "vola_prozent": 1.854
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "AAPL",
+  "kurs_usd": 343.76,
+  "atr_prozent": 1.84,
+  "stop_abstand": -3.68,
+  "ziel_abstand": 3.68,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.6,
+    "p_stop": 0.4,
+    "tagesspanne_prozent": 1.997,
+    "vola_prozent": 1.126,
+    "mitte_20": 0.38
+   },
+   "small-64-T15": {
+    "p_ziel": 0.46,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 2.836,
+    "vola_prozent": 1.739,
+    "mitte_20": -0.02
+   }
+  },
+  "p_ziel_zufall": 0.505,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.761,
+   "vola_prozent": 1.275
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "ASTS",
+  "kurs_usd": 26.5,
+  "atr_prozent": 9.78,
+  "stop_abstand": -19.55,
+  "ziel_abstand": 19.55,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.1,
+    "p_stop": 0.84,
+    "tagesspanne_prozent": 13.878,
+    "vola_prozent": 7.156,
+    "mitte_20": 7.02
+   },
+   "small-64-T15": {
+    "p_ziel": 0.22,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 26.969,
+    "vola_prozent": 17.246,
+    "mitte_20": 15.44
+   }
+  },
+  "p_ziel_zufall": 0.506,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 8.188,
+   "vola_prozent": 6.356
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "SOFI",
+  "kurs_usd": 13.15,
+  "atr_prozent": 4.03,
+  "stop_abstand": -8.06,
+  "ziel_abstand": 8.06,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.24,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 4.849,
+    "vola_prozent": 2.362,
+    "mitte_20": 3.95
+   },
+   "small-64-T15": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 7.897,
+    "vola_prozent": 5.345,
+    "mitte_20": 7.24
+   }
+  },
+  "p_ziel_zufall": 0.505,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.721,
+   "vola_prozent": 2.674
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "NVDA",
+  "kurs_usd": 141.85,
+  "atr_prozent": 4.59,
+  "stop_abstand": -9.17,
+  "ziel_abstand": 9.17,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.08,
+    "p_stop": 0.9,
+    "tagesspanne_prozent": 6.151,
+    "vola_prozent": 3.565,
+    "mitte_20": 3.08
+   },
+   "small-64-T15": {
+    "p_ziel": 0.24,
+    "p_stop": 0.76,
+    "tagesspanne_prozent": 14.334,
+    "vola_prozent": 10.543,
+    "mitte_20": 15.24
+   }
+  },
+  "p_ziel_zufall": 0.489,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.075,
+   "vola_prozent": 4.256
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "MSFT",
+  "kurs_usd": 463.73,
+  "atr_prozent": 2.83,
+  "stop_abstand": -5.65,
+  "ziel_abstand": 5.65,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.26,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 2.817,
+    "vola_prozent": 1.731,
+    "mitte_20": 4.2
+   },
+   "small-64-T15": {
+    "p_ziel": 0.58,
+    "p_stop": 0.42,
+    "tagesspanne_prozent": 5.017,
+    "vola_prozent": 3.547,
+    "mitte_20": 4.99
+   }
+  },
+  "p_ziel_zufall": 0.493,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.387,
+   "vola_prozent": 2.341
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "AMZN",
+  "kurs_usd": 274.04,
+  "atr_prozent": 2.22,
+  "stop_abstand": -4.44,
+  "ziel_abstand": 4.44,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.0,
+    "p_stop": 1.0,
+    "tagesspanne_prozent": 2.712,
+    "vola_prozent": 1.549,
+    "mitte_20": -6.84
+   },
+   "small-64-T15": {
+    "p_ziel": 0.0,
+    "p_stop": 1.0,
+    "tagesspanne_prozent": 4.234,
+    "vola_prozent": 2.464,
+    "mitte_20": -7.15
+   }
+  },
+  "p_ziel_zufall": 0.51,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.274,
+   "vola_prozent": 1.475
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "META",
+  "kurs_usd": 729.11,
+  "atr_prozent": 3.12,
+  "stop_abstand": -6.25,
+  "ziel_abstand": 6.25,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.16,
+    "p_stop": 0.8,
+    "tagesspanne_prozent": 3.28,
+    "vola_prozent": 2.255,
+    "mitte_20": -8.66
+   },
+   "small-64-T15": {
+    "p_ziel": 0.22,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 6.141,
+    "vola_prozent": 4.635,
+    "mitte_20": -9.5
+   }
+  },
+  "p_ziel_zufall": 0.496,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.937,
+   "vola_prozent": 2.268
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "GOOGL",
+  "kurs_usd": 290.16,
+  "atr_prozent": 2.78,
+  "stop_abstand": -5.55,
+  "ziel_abstand": 5.55,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.12,
+    "p_stop": 0.88,
+    "tagesspanne_prozent": 3.386,
+    "vola_prozent": 1.95,
+    "mitte_20": -2.23
+   },
+   "small-64-T15": {
+    "p_ziel": 0.3,
+    "p_stop": 0.7,
+    "tagesspanne_prozent": 7.174,
+    "vola_prozent": 5.606,
+    "mitte_20": 2.86
+   }
+  },
+  "p_ziel_zufall": 0.488,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.649,
+   "vola_prozent": 2.487
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "PLTR",
+  "kurs_usd": 206.82,
+  "atr_prozent": 3.71,
+  "stop_abstand": -7.42,
+  "ziel_abstand": 7.42,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.04,
+    "p_stop": 0.94,
+    "tagesspanne_prozent": 4.015,
+    "vola_prozent": 2.468,
+    "mitte_20": -9.87
+   },
+   "small-64-T15": {
+    "p_ziel": 0.18,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 6.82,
+    "vola_prozent": 4.931,
+    "mitte_20": -15.22
+   }
+  },
+  "p_ziel_zufall": 0.518,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.773,
+   "vola_prozent": 2.84
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "JPM",
+  "kurs_usd": 311.42,
+  "atr_prozent": 1.97,
+  "stop_abstand": -3.94,
+  "ziel_abstand": 3.94,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.28,
+    "p_stop": 0.48,
+    "tagesspanne_prozent": 2.097,
+    "vola_prozent": 1.14,
+    "mitte_20": 1.73
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 3.542,
+    "vola_prozent": 2.513,
+    "mitte_20": 1.59
+   }
+  },
+  "p_ziel_zufall": 0.473,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.811,
+   "vola_prozent": 1.348
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "LLY",
+  "kurs_usd": 1346.24,
+  "atr_prozent": 1.99,
+  "stop_abstand": -3.98,
+  "ziel_abstand": 3.98,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 2.927,
+    "vola_prozent": 1.477,
+    "mitte_20": 1.39
+   },
+   "small-64-T15": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 4.989,
+    "vola_prozent": 3.326,
+    "mitte_20": -4.07
+   }
+  },
+  "p_ziel_zufall": 0.511,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.163,
+   "vola_prozent": 1.241
+  }
+ },
+ {
+  "signal_tag": "2026-12-28",
+  "ticker": "XOM",
+  "kurs_usd": 161.4,
+  "atr_prozent": 1.98,
+  "stop_abstand": -3.97,
+  "ziel_abstand": 3.97,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.22,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 2.123,
+    "vola_prozent": 1.346,
+    "mitte_20": -0.35
+   },
+   "small-64-T15": {
+    "p_ziel": 0.36,
+    "p_stop": 0.64,
+    "tagesspanne_prozent": 3.94,
+    "vola_prozent": 3.092,
+    "mitte_20": 1.7
+   }
+  },
+  "p_ziel_zufall": 0.507,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.573,
+   "vola_prozent": 1.758
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "SE",
+  "kurs_usd": 74.02,
+  "atr_prozent": 3.76,
+  "stop_abstand": -7.52,
+  "ziel_abstand": 7.52,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.18,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 5.422,
+    "vola_prozent": 2.756,
+    "mitte_20": -7.17
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 10.324,
+    "vola_prozent": 6.751,
+    "mitte_20": -5.14
+   }
+  },
+  "p_ziel_zufall": 0.523,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.813,
+   "vola_prozent": 2.364
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "TSLA",
+  "kurs_usd": 384.24,
+  "atr_prozent": 3.57,
+  "stop_abstand": -7.14,
+  "ziel_abstand": 7.14,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.6,
+    "p_stop": 0.32,
+    "tagesspanne_prozent": 3.559,
+    "vola_prozent": 2.348,
+    "mitte_20": -2.11
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 5.486,
+    "vola_prozent": 3.824,
+    "mitte_20": -2.78
+   }
+  },
+  "p_ziel_zufall": 0.506,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.385,
+   "vola_prozent": 3.217
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "COST",
+  "kurs_usd": 1056.83,
+  "atr_prozent": 1.54,
+  "stop_abstand": -3.09,
+  "ziel_abstand": 3.09,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.6,
+    "p_stop": 0.4,
+    "tagesspanne_prozent": 1.816,
+    "vola_prozent": 1.237,
+    "mitte_20": -0.29
+   },
+   "small-64-T15": {
+    "p_ziel": 0.32,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 3.486,
+    "vola_prozent": 2.852,
+    "mitte_20": -2.61
+   }
+  },
+  "p_ziel_zufall": 0.495,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.5,
+   "vola_prozent": 1.113
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "HIMS",
+  "kurs_usd": 12.6,
+  "atr_prozent": 5.18,
+  "stop_abstand": -10.35,
+  "ziel_abstand": 10.35,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.82,
+    "p_stop": 0.18,
+    "tagesspanne_prozent": 6.494,
+    "vola_prozent": 4.691,
+    "mitte_20": 31.65
+   },
+   "small-64-T15": {
+    "p_ziel": 0.56,
+    "p_stop": 0.44,
+    "tagesspanne_prozent": 22.878,
+    "vola_prozent": 15.014,
+    "mitte_20": 45.81
+   }
+  },
+  "p_ziel_zufall": 0.538,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.731,
+   "vola_prozent": 2.918
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "NOW",
+  "kurs_usd": 80.25,
+  "atr_prozent": 3.4,
+  "stop_abstand": -6.81,
+  "ziel_abstand": 6.81,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.48,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 4.429,
+    "vola_prozent": 3.01,
+    "mitte_20": 9.58
+   },
+   "small-64-T15": {
+    "p_ziel": 0.48,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 13.933,
+    "vola_prozent": 11.101,
+    "mitte_20": 17.25
+   }
+  },
+  "p_ziel_zufall": 0.51,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.58,
+   "vola_prozent": 2.563
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "INTU",
+  "kurs_usd": 277.85,
+  "atr_prozent": 2.81,
+  "stop_abstand": -5.63,
+  "ziel_abstand": 5.63,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.24,
+    "p_stop": 0.7,
+    "tagesspanne_prozent": 4.056,
+    "vola_prozent": 1.872,
+    "mitte_20": 0.06
+   },
+   "small-64-T15": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 6.842,
+    "vola_prozent": 4.243,
+    "mitte_20": 0.79
+   }
+  },
+  "p_ziel_zufall": 0.515,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.243,
+   "vola_prozent": 1.359
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "CRWV",
+  "kurs_usd": 56.46,
+  "atr_prozent": 7.73,
+  "stop_abstand": -15.46,
+  "ziel_abstand": 15.46,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.44,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 10.227,
+    "vola_prozent": 6.595,
+    "mitte_20": -2.44
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 19.098,
+    "vola_prozent": 15.112,
+    "mitte_20": -12.72
+   }
+  },
+  "p_ziel_zufall": 0.519,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 7.869,
+   "vola_prozent": 6.31
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "NBIS",
+  "kurs_usd": 91.11,
+  "atr_prozent": 8.18,
+  "stop_abstand": -16.36,
+  "ziel_abstand": 16.36,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.44,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 12.675,
+    "vola_prozent": 8.038,
+    "mitte_20": 12.86
+   },
+   "small-64-T15": {
+    "p_ziel": 0.5,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 27.058,
+    "vola_prozent": 19.714,
+    "mitte_20": 15.79
+   }
+  },
+  "p_ziel_zufall": 0.529,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 7.493,
+   "vola_prozent": 6.77
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "MELI",
+  "kurs_usd": 1493.6801,
+  "atr_prozent": 2.91,
+  "stop_abstand": -5.81,
+  "ziel_abstand": 5.81,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.18,
+    "p_stop": 0.76,
+    "tagesspanne_prozent": 3.897,
+    "vola_prozent": 2.232,
+    "mitte_20": -0.49
+   },
+   "small-64-T15": {
+    "p_ziel": 0.3,
+    "p_stop": 0.7,
+    "tagesspanne_prozent": 7.506,
+    "vola_prozent": 5.428,
+    "mitte_20": 1.67
+   }
+  },
+  "p_ziel_zufall": 0.511,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.785,
+   "vola_prozent": 1.61
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "IREN",
+  "kurs_usd": 14.12,
+  "atr_prozent": 9.36,
+  "stop_abstand": -18.71,
+  "ziel_abstand": 18.71,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.32,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 16.747,
+    "vola_prozent": 8.203,
+    "mitte_20": -1.36
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 42.762,
+    "vola_prozent": 27.062,
+    "mitte_20": 17.14
+   }
+  },
+  "p_ziel_zufall": 0.507,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 9.244,
+   "vola_prozent": 6.385
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "NFLX",
+  "kurs_usd": 63.03,
+  "atr_prozent": 3.02,
+  "stop_abstand": -6.03,
+  "ziel_abstand": 6.03,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.44,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 3.277,
+    "vola_prozent": 1.875,
+    "mitte_20": 0.26
+   },
+   "small-64-T15": {
+    "p_ziel": 0.44,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 5.298,
+    "vola_prozent": 3.631,
+    "mitte_20": 0.64
+   }
+  },
+  "p_ziel_zufall": 0.485,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.968,
+   "vola_prozent": 1.938
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "AAPL",
+  "kurs_usd": 343.4,
+  "atr_prozent": 1.78,
+  "stop_abstand": -3.56,
+  "ziel_abstand": 3.56,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.66,
+    "p_stop": 0.32,
+    "tagesspanne_prozent": 1.97,
+    "vola_prozent": 1.152,
+    "mitte_20": 0.04
+   },
+   "small-64-T15": {
+    "p_ziel": 0.52,
+    "p_stop": 0.46,
+    "tagesspanne_prozent": 2.82,
+    "vola_prozent": 1.805,
+    "mitte_20": -1.08
+   }
+  },
+  "p_ziel_zufall": 0.505,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.709,
+   "vola_prozent": 1.251
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "ASTS",
+  "kurs_usd": 26.47,
+  "atr_prozent": 10.0,
+  "stop_abstand": -20.0,
+  "ziel_abstand": 20.0,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.14,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 13.441,
+    "vola_prozent": 6.869,
+    "mitte_20": 4.04
+   },
+   "small-64-T15": {
+    "p_ziel": 0.32,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 27.897,
+    "vola_prozent": 20.245,
+    "mitte_20": 17.52
+   }
+  },
+  "p_ziel_zufall": 0.509,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 8.006,
+   "vola_prozent": 6.187
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "SOFI",
+  "kurs_usd": 12.78,
+  "atr_prozent": 4.17,
+  "stop_abstand": -8.35,
+  "ziel_abstand": 8.35,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.54,
+    "p_stop": 0.36,
+    "tagesspanne_prozent": 4.739,
+    "vola_prozent": 2.38,
+    "mitte_20": 6.82
+   },
+   "small-64-T15": {
+    "p_ziel": 0.6,
+    "p_stop": 0.4,
+    "tagesspanne_prozent": 8.386,
+    "vola_prozent": 5.609,
+    "mitte_20": 8.24
+   }
+  },
+  "p_ziel_zufall": 0.519,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.773,
+   "vola_prozent": 2.731
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "NVDA",
+  "kurs_usd": 140.11,
+  "atr_prozent": 4.63,
+  "stop_abstand": -9.25,
+  "ziel_abstand": 9.25,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.26,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 5.453,
+    "vola_prozent": 2.924,
+    "mitte_20": 1.76
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 14.593,
+    "vola_prozent": 11.533,
+    "mitte_20": 14.14
+   }
+  },
+  "p_ziel_zufall": 0.486,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.995,
+   "vola_prozent": 4.243
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "MSFT",
+  "kurs_usd": 461.84,
+  "atr_prozent": 2.63,
+  "stop_abstand": -5.26,
+  "ziel_abstand": 5.26,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.4,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 2.742,
+    "vola_prozent": 1.632,
+    "mitte_20": 4.24
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 4.779,
+    "vola_prozent": 3.522,
+    "mitte_20": 7.12
+   }
+  },
+  "p_ziel_zufall": 0.505,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.348,
+   "vola_prozent": 2.334
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "AMZN",
+  "kurs_usd": 273.99,
+  "atr_prozent": 2.11,
+  "stop_abstand": -4.23,
+  "ziel_abstand": 4.23,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.0,
+    "p_stop": 1.0,
+    "tagesspanne_prozent": 2.678,
+    "vola_prozent": 1.565,
+    "mitte_20": -7.69
+   },
+   "small-64-T15": {
+    "p_ziel": 0.04,
+    "p_stop": 0.96,
+    "tagesspanne_prozent": 3.988,
+    "vola_prozent": 2.449,
+    "mitte_20": -7.45
+   }
+  },
+  "p_ziel_zufall": 0.516,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.208,
+   "vola_prozent": 1.44
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "META",
+  "kurs_usd": 722.07,
+  "atr_prozent": 3.06,
+  "stop_abstand": -6.13,
+  "ziel_abstand": 6.13,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.34,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 3.207,
+    "vola_prozent": 2.153,
+    "mitte_20": -6.01
+   },
+   "small-64-T15": {
+    "p_ziel": 0.32,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 6.121,
+    "vola_prozent": 4.612,
+    "mitte_20": -11.38
+   }
+  },
+  "p_ziel_zufall": 0.51,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.84,
+   "vola_prozent": 2.298
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "GOOGL",
+  "kurs_usd": 285.55,
+  "atr_prozent": 2.8,
+  "stop_abstand": -5.61,
+  "ziel_abstand": 5.61,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.08,
+    "p_stop": 0.9,
+    "tagesspanne_prozent": 3.391,
+    "vola_prozent": 2.095,
+    "mitte_20": -0.27
+   },
+   "small-64-T15": {
+    "p_ziel": 0.16,
+    "p_stop": 0.84,
+    "tagesspanne_prozent": 6.799,
+    "vola_prozent": 5.057,
+    "mitte_20": -0.18
+   }
+  },
+  "p_ziel_zufall": 0.489,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.451,
+   "vola_prozent": 1.961
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "AMD",
+  "kurs_usd": 476.95,
+  "atr_prozent": 5.88,
+  "stop_abstand": -11.77,
+  "ziel_abstand": 11.77,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.42,
+    "p_stop": 0.58,
+    "tagesspanne_prozent": 6.358,
+    "vola_prozent": 4.185,
+    "mitte_20": 2.26
+   },
+   "small-64-T15": {
+    "p_ziel": 0.58,
+    "p_stop": 0.42,
+    "tagesspanne_prozent": 12.4,
+    "vola_prozent": 9.471,
+    "mitte_20": 7.13
+   }
+  },
+  "p_ziel_zufall": 0.516,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 5.192,
+   "vola_prozent": 5.249
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "PLTR",
+  "kurs_usd": 208.53,
+  "atr_prozent": 3.46,
+  "stop_abstand": -6.92,
+  "ziel_abstand": 6.92,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.06,
+    "p_stop": 0.94,
+    "tagesspanne_prozent": 3.865,
+    "vola_prozent": 2.472,
+    "mitte_20": -9.35
+   },
+   "small-64-T15": {
+    "p_ziel": 0.18,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 7.224,
+    "vola_prozent": 5.239,
+    "mitte_20": -13.01
+   }
+  },
+  "p_ziel_zufall": 0.526,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.672,
+   "vola_prozent": 2.748
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "JPM",
+  "kurs_usd": 311.19,
+  "atr_prozent": 1.78,
+  "stop_abstand": -3.56,
+  "ziel_abstand": 3.56,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.24,
+    "p_stop": 0.64,
+    "tagesspanne_prozent": 2.164,
+    "vola_prozent": 1.092,
+    "mitte_20": 1.92
+   },
+   "small-64-T15": {
+    "p_ziel": 0.42,
+    "p_stop": 0.58,
+    "tagesspanne_prozent": 3.522,
+    "vola_prozent": 2.481,
+    "mitte_20": 3.52
+   }
+  },
+  "p_ziel_zufall": 0.495,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.765,
+   "vola_prozent": 1.348
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "LLY",
+  "kurs_usd": 1350.39,
+  "atr_prozent": 1.91,
+  "stop_abstand": -3.82,
+  "ziel_abstand": 3.82,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.62,
+    "p_stop": 0.38,
+    "tagesspanne_prozent": 2.816,
+    "vola_prozent": 1.518,
+    "mitte_20": 3.27
+   },
+   "small-64-T15": {
+    "p_ziel": 0.3,
+    "p_stop": 0.7,
+    "tagesspanne_prozent": 4.796,
+    "vola_prozent": 3.109,
+    "mitte_20": -5.27
+   }
+  },
+  "p_ziel_zufall": 0.511,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.092,
+   "vola_prozent": 1.243
+  }
+ },
+ {
+  "signal_tag": "2026-12-29",
+  "ticker": "XOM",
+  "kurs_usd": 162.84,
+  "atr_prozent": 2.0,
+  "stop_abstand": -3.99,
+  "ziel_abstand": 3.99,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 2.225,
+    "vola_prozent": 1.446,
+    "mitte_20": 3.29
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 4.018,
+    "vola_prozent": 2.949,
+    "mitte_20": 0.41
+   }
+  },
+  "p_ziel_zufall": 0.503,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.561,
+   "vola_prozent": 1.76
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "CRWV",
+  "kurs_usd": 53.82,
+  "atr_prozent": 8.25,
+  "stop_abstand": -16.51,
+  "ziel_abstand": 16.51,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.46,
+    "p_stop": 0.54,
+    "tagesspanne_prozent": 10.678,
+    "vola_prozent": 7.024,
+    "mitte_20": -1.39
+   },
+   "small-64-T15": {
+    "p_ziel": 0.42,
+    "p_stop": 0.58,
+    "tagesspanne_prozent": 19.893,
+    "vola_prozent": 14.53,
+    "mitte_20": -0.09
+   }
+  },
+  "p_ziel_zufall": 0.52,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 7.814,
+   "vola_prozent": 6.296
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "NFLX",
+  "kurs_usd": 62.28,
+  "atr_prozent": 2.97,
+  "stop_abstand": -5.94,
+  "ziel_abstand": 5.94,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.52,
+    "p_stop": 0.46,
+    "tagesspanne_prozent": 3.302,
+    "vola_prozent": 1.817,
+    "mitte_20": 1.17
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 5.282,
+    "vola_prozent": 3.773,
+    "mitte_20": 0.62
+   }
+  },
+  "p_ziel_zufall": 0.483,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.941,
+   "vola_prozent": 1.947
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "META",
+  "kurs_usd": 705.19,
+  "atr_prozent": 3.14,
+  "stop_abstand": -6.27,
+  "ziel_abstand": 6.27,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.76,
+    "p_stop": 0.24,
+    "tagesspanne_prozent": 3.257,
+    "vola_prozent": 2.357,
+    "mitte_20": -2.9
+   },
+   "small-64-T15": {
+    "p_ziel": 0.44,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 5.915,
+    "vola_prozent": 4.328,
+    "mitte_20": -7.81
+   }
+  },
+  "p_ziel_zufall": 0.505,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.837,
+   "vola_prozent": 2.357
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "TSLA",
+  "kurs_usd": 387.54,
+  "atr_prozent": 3.39,
+  "stop_abstand": -6.77,
+  "ziel_abstand": 6.77,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.42,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 3.802,
+    "vola_prozent": 2.56,
+    "mitte_20": -3.42
+   },
+   "small-64-T15": {
+    "p_ziel": 0.24,
+    "p_stop": 0.76,
+    "tagesspanne_prozent": 5.607,
+    "vola_prozent": 3.861,
+    "mitte_20": -1.88
+   }
+  },
+  "p_ziel_zufall": 0.507,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.343,
+   "vola_prozent": 3.161
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "PLTR",
+  "kurs_usd": 212.92,
+  "atr_prozent": 3.4,
+  "stop_abstand": -6.8,
+  "ziel_abstand": 6.8,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.0,
+    "p_stop": 1.0,
+    "tagesspanne_prozent": 4.02,
+    "vola_prozent": 2.595,
+    "mitte_20": -11.2
+   },
+   "small-64-T15": {
+    "p_ziel": 0.16,
+    "p_stop": 0.84,
+    "tagesspanne_prozent": 7.159,
+    "vola_prozent": 5.136,
+    "mitte_20": -13.82
+   }
+  },
+  "p_ziel_zufall": 0.519,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.535,
+   "vola_prozent": 2.408
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "COST",
+  "kurs_usd": 1053.83,
+  "atr_prozent": 1.52,
+  "stop_abstand": -3.05,
+  "ziel_abstand": 3.05,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.8,
+    "p_stop": 0.2,
+    "tagesspanne_prozent": 1.793,
+    "vola_prozent": 1.263,
+    "mitte_20": 0.55
+   },
+   "small-64-T15": {
+    "p_ziel": 0.52,
+    "p_stop": 0.48,
+    "tagesspanne_prozent": 3.236,
+    "vola_prozent": 2.61,
+    "mitte_20": -4.44
+   }
+  },
+  "p_ziel_zufall": 0.509,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.485,
+   "vola_prozent": 1.113
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "SE",
+  "kurs_usd": 72.49,
+  "atr_prozent": 3.78,
+  "stop_abstand": -7.57,
+  "ziel_abstand": 7.57,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.18,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 5.256,
+    "vola_prozent": 2.599,
+    "mitte_20": -3.94
+   },
+   "small-64-T15": {
+    "p_ziel": 0.32,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 9.816,
+    "vola_prozent": 6.404,
+    "mitte_20": -1.81
+   }
+  },
+  "p_ziel_zufall": 0.505,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.794,
+   "vola_prozent": 2.407
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "HIMS",
+  "kurs_usd": 12.29,
+  "atr_prozent": 5.28,
+  "stop_abstand": -10.56,
+  "ziel_abstand": 10.56,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.94,
+    "p_stop": 0.06,
+    "tagesspanne_prozent": 6.261,
+    "vola_prozent": 4.016,
+    "mitte_20": 21.88
+   },
+   "small-64-T15": {
+    "p_ziel": 0.62,
+    "p_stop": 0.38,
+    "tagesspanne_prozent": 22.08,
+    "vola_prozent": NaN,
+    "mitte_20": 44.42
+   }
+  },
+  "p_ziel_zufall": 0.521,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.73,
+   "vola_prozent": 2.911
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "NOW",
+  "kurs_usd": 81.02,
+  "atr_prozent": 3.3,
+  "stop_abstand": -6.61,
+  "ziel_abstand": 6.61,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.34,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 4.701,
+    "vola_prozent": 2.872,
+    "mitte_20": 4.09
+   },
+   "small-64-T15": {
+    "p_ziel": 0.48,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 14.839,
+    "vola_prozent": 12.07,
+    "mitte_20": 8.89
+   }
+  },
+  "p_ziel_zufall": 0.515,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.565,
+   "vola_prozent": 2.584
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "INTU",
+  "kurs_usd": 275.7,
+  "atr_prozent": 2.79,
+  "stop_abstand": -5.58,
+  "ziel_abstand": 5.58,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.38,
+    "p_stop": 0.58,
+    "tagesspanne_prozent": 4.177,
+    "vola_prozent": 1.797,
+    "mitte_20": 0.87
+   },
+   "small-64-T15": {
+    "p_ziel": 0.48,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 6.87,
+    "vola_prozent": 4.349,
+    "mitte_20": 3.38
+   }
+  },
+  "p_ziel_zufall": 0.507,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.221,
+   "vola_prozent": 1.351
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "NBIS",
+  "kurs_usd": 88.2,
+  "atr_prozent": 8.21,
+  "stop_abstand": -16.42,
+  "ziel_abstand": 16.42,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 13.206,
+    "vola_prozent": 8.197,
+    "mitte_20": 13.75
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 32.702,
+    "vola_prozent": 22.383,
+    "mitte_20": 20.43
+   }
+  },
+  "p_ziel_zufall": 0.521,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 7.306,
+   "vola_prozent": 6.501
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "MELI",
+  "kurs_usd": 1465.02,
+  "atr_prozent": 2.82,
+  "stop_abstand": -5.64,
+  "ziel_abstand": 5.64,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.24,
+    "p_stop": 0.74,
+    "tagesspanne_prozent": 3.782,
+    "vola_prozent": 2.035,
+    "mitte_20": 1.01
+   },
+   "small-64-T15": {
+    "p_ziel": 0.36,
+    "p_stop": 0.64,
+    "tagesspanne_prozent": 7.186,
+    "vola_prozent": 5.514,
+    "mitte_20": 3.87
+   }
+  },
+  "p_ziel_zufall": 0.507,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.814,
+   "vola_prozent": 1.645
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "IREN",
+  "kurs_usd": 13.04,
+  "atr_prozent": 10.41,
+  "stop_abstand": -20.82,
+  "ziel_abstand": 20.82,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.2,
+    "p_stop": 0.8,
+    "tagesspanne_prozent": 17.596,
+    "vola_prozent": 8.674,
+    "mitte_20": 19.74
+   },
+   "small-64-T15": {
+    "p_ziel": 0.24,
+    "p_stop": 0.76,
+    "tagesspanne_prozent": 41.043,
+    "vola_prozent": 27.76,
+    "mitte_20": 34.06
+   }
+  },
+  "p_ziel_zufall": 0.492,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 9.35,
+   "vola_prozent": 6.435
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "AAPL",
+  "kurs_usd": 339.98,
+  "atr_prozent": 1.79,
+  "stop_abstand": -3.57,
+  "ziel_abstand": 3.57,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.82,
+    "p_stop": 0.14,
+    "tagesspanne_prozent": 1.953,
+    "vola_prozent": 1.031,
+    "mitte_20": 1.51
+   },
+   "small-64-T15": {
+    "p_ziel": 0.6,
+    "p_stop": 0.4,
+    "tagesspanne_prozent": 2.757,
+    "vola_prozent": 1.722,
+    "mitte_20": 1.01
+   }
+  },
+  "p_ziel_zufall": 0.493,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.737,
+   "vola_prozent": 1.257
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "ASTS",
+  "kurs_usd": 25.19,
+  "atr_prozent": 10.5,
+  "stop_abstand": -20.99,
+  "ziel_abstand": 20.99,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.22,
+    "p_stop": 0.7,
+    "tagesspanne_prozent": 13.885,
+    "vola_prozent": 7.356,
+    "mitte_20": 9.86
+   },
+   "small-64-T15": {
+    "p_ziel": 0.32,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 27.16,
+    "vola_prozent": 17.562,
+    "mitte_20": 21.68
+   }
+  },
+  "p_ziel_zufall": 0.48,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 8.078,
+   "vola_prozent": 6.203
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "SOFI",
+  "kurs_usd": 12.7,
+  "atr_prozent": 4.08,
+  "stop_abstand": -8.16,
+  "ziel_abstand": 8.16,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.6,
+    "p_stop": 0.32,
+    "tagesspanne_prozent": 4.659,
+    "vola_prozent": 2.311,
+    "mitte_20": 6.69
+   },
+   "small-64-T15": {
+    "p_ziel": 0.44,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 8.766,
+    "vola_prozent": 5.798,
+    "mitte_20": 11.48
+   }
+  },
+  "p_ziel_zufall": 0.503,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.723,
+   "vola_prozent": 2.645
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "NVDA",
+  "kurs_usd": 136.67,
+  "atr_prozent": 4.72,
+  "stop_abstand": -9.44,
+  "ziel_abstand": 9.44,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.16,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 6.044,
+    "vola_prozent": 3.255,
+    "mitte_20": 2.96
+   },
+   "small-64-T15": {
+    "p_ziel": 0.26,
+    "p_stop": 0.74,
+    "tagesspanne_prozent": 14.519,
+    "vola_prozent": 10.925,
+    "mitte_20": 16.88
+   }
+  },
+  "p_ziel_zufall": 0.488,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.046,
+   "vola_prozent": 4.204
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "MSFT",
+  "kurs_usd": 462.17,
+  "atr_prozent": 2.42,
+  "stop_abstand": -4.83,
+  "ziel_abstand": 4.83,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.28,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 2.849,
+    "vola_prozent": 1.702,
+    "mitte_20": 2.79
+   },
+   "small-64-T15": {
+    "p_ziel": 0.36,
+    "p_stop": 0.64,
+    "tagesspanne_prozent": 5.12,
+    "vola_prozent": 3.739,
+    "mitte_20": 4.6
+   }
+  },
+  "p_ziel_zufall": 0.504,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.315,
+   "vola_prozent": 2.28
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "AMZN",
+  "kurs_usd": 271.84,
+  "atr_prozent": 2.1,
+  "stop_abstand": -4.2,
+  "ziel_abstand": 4.2,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.0,
+    "p_stop": 1.0,
+    "tagesspanne_prozent": 2.72,
+    "vola_prozent": 1.577,
+    "mitte_20": -6.03
+   },
+   "small-64-T15": {
+    "p_ziel": 0.06,
+    "p_stop": 0.94,
+    "tagesspanne_prozent": 4.007,
+    "vola_prozent": 2.483,
+    "mitte_20": -6.11
+   }
+  },
+  "p_ziel_zufall": 0.497,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.083,
+   "vola_prozent": 1.433
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "GOOGL",
+  "kurs_usd": 282.05,
+  "atr_prozent": 2.81,
+  "stop_abstand": -5.62,
+  "ziel_abstand": 5.62,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.5,
+    "p_stop": 0.48,
+    "tagesspanne_prozent": 3.55,
+    "vola_prozent": 2.034,
+    "mitte_20": -0.64
+   },
+   "small-64-T15": {
+    "p_ziel": 0.58,
+    "p_stop": 0.42,
+    "tagesspanne_prozent": 6.827,
+    "vola_prozent": 5.111,
+    "mitte_20": 3.49
+   }
+  },
+  "p_ziel_zufall": 0.484,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.427,
+   "vola_prozent": 1.93
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "AMD",
+  "kurs_usd": 473.05,
+  "atr_prozent": 5.86,
+  "stop_abstand": -11.72,
+  "ziel_abstand": 11.72,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 6.421,
+    "vola_prozent": 4.581,
+    "mitte_20": 3.01
+   },
+   "small-64-T15": {
+    "p_ziel": 0.42,
+    "p_stop": 0.58,
+    "tagesspanne_prozent": 11.892,
+    "vola_prozent": 10.211,
+    "mitte_20": 4.79
+   }
+  },
+  "p_ziel_zufall": 0.514,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 5.036,
+   "vola_prozent": 4.962
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "JPM",
+  "kurs_usd": 308.22,
+  "atr_prozent": 1.74,
+  "stop_abstand": -3.47,
+  "ziel_abstand": 3.47,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.5,
+    "p_stop": 0.4,
+    "tagesspanne_prozent": 2.191,
+    "vola_prozent": 1.131,
+    "mitte_20": 3.23
+   },
+   "small-64-T15": {
+    "p_ziel": 0.48,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 3.467,
+    "vola_prozent": 2.369,
+    "mitte_20": 4.76
+   }
+  },
+  "p_ziel_zufall": 0.494,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.778,
+   "vola_prozent": 1.348
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "LLY",
+  "kurs_usd": 1339.25,
+  "atr_prozent": 1.92,
+  "stop_abstand": -3.84,
+  "ziel_abstand": 3.84,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.58,
+    "p_stop": 0.42,
+    "tagesspanne_prozent": 2.883,
+    "vola_prozent": 1.535,
+    "mitte_20": 3.84
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 5.158,
+    "vola_prozent": 3.28,
+    "mitte_20": -3.5
+   }
+  },
+  "p_ziel_zufall": 0.51,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.005,
+   "vola_prozent": 1.228
+  }
+ },
+ {
+  "signal_tag": "2026-12-30",
+  "ticker": "XOM",
+  "kurs_usd": 161.81,
+  "atr_prozent": 1.96,
+  "stop_abstand": -3.92,
+  "ziel_abstand": 3.92,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.12,
+    "p_stop": 0.88,
+    "tagesspanne_prozent": 2.236,
+    "vola_prozent": 1.39,
+    "mitte_20": -1.81
+   },
+   "small-64-T15": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 3.965,
+    "vola_prozent": 2.933,
+    "mitte_20": 1.18
+   }
+  },
+  "p_ziel_zufall": 0.5,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.474,
+   "vola_prozent": 1.764
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "SE",
+  "kurs_usd": 74.67,
+  "atr_prozent": 3.55,
+  "stop_abstand": -7.1,
+  "ziel_abstand": 7.1,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.14,
+    "p_stop": 0.86,
+    "tagesspanne_prozent": 5.414,
+    "vola_prozent": 2.768,
+    "mitte_20": -6.94,
+    "faecher": {
+     "q10": [
+      -3.76,
+      -7.02,
+      -8.56,
+      -10.3,
+      -10.65,
+      -11.52,
+      -14.52,
+      -14.87,
+      -15.54,
+      -14.78,
+      -15.07,
+      -13.94,
+      -14.35,
+      -14.71,
+      -14.23,
+      -13.08,
+      -13.13,
+      -13.8,
+      -13.18,
+      -11.95
+     ],
+     "mitte": [
+      -1.56,
+      -2.11,
+      -2.62,
+      -3.47,
+      -4.34,
+      -7.08,
+      -8.1,
+      -7.59,
+      -9.47,
+      -9.67,
+      -8.82,
+      -9.03,
+      -7.93,
+      -7.99,
+      -8.73,
+      -8.62,
+      -9.95,
+      -8.23,
+      -7.53,
+      -6.94
+     ],
+     "q90": [
+      0.75,
+      1.98,
+      1.78,
+      1.65,
+      3.42,
+      3.79,
+      4.19,
+      5.56,
+      5.92,
+      8.55,
+      7.71,
+      9.87,
+      8.17,
+      7.86,
+      5.53,
+      4.44,
+      3.82,
+      7.24,
+      8.65,
+      6.73
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.1,
+    "p_stop": 0.9,
+    "tagesspanne_prozent": 9.809,
+    "vola_prozent": 6.41,
+    "mitte_20": -3.46,
+    "faecher": {
+     "q10": [
+      -5.97,
+      -13.95,
+      -12.17,
+      -13.23,
+      -15.42,
+      -17.97,
+      -14.19,
+      -13.92,
+      -17.38,
+      -16.66,
+      -15.43,
+      -13.86,
+      -12.67,
+      -14.07,
+      -15.5,
+      -14.08,
+      -13.44,
+      -13.17,
+      -13.54,
+      -13.91
+     ],
+     "mitte": [
+      -1.85,
+      -2.07,
+      -4.58,
+      -4.19,
+      -3.94,
+      -4.4,
+      -4.56,
+      -5.39,
+      -4.97,
+      -4.61,
+      -5.33,
+      -3.62,
+      -5.71,
+      -4.72,
+      -6.87,
+      -5.35,
+      -5.87,
+      -4.63,
+      -5.46,
+      -3.46
+     ],
+     "q90": [
+      2.15,
+      4.16,
+      4.48,
+      6.67,
+      10.4,
+      15.77,
+      10.52,
+      6.75,
+      5.12,
+      8.6,
+      10.79,
+      8.65,
+      11.27,
+      9.44,
+      12.75,
+      11.82,
+      10.58,
+      13.24,
+      13.82,
+      14.52
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.513,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.816,
+   "vola_prozent": 2.482
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "NFLX",
+  "kurs_usd": 62.34,
+  "atr_prozent": 2.84,
+  "stop_abstand": -5.68,
+  "ziel_abstand": 5.68,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.5,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 3.214,
+    "vola_prozent": 1.83,
+    "mitte_20": 0.76,
+    "faecher": {
+     "q10": [
+      -1.04,
+      -2.19,
+      -4.11,
+      -5.22,
+      -5.9,
+      -6.85,
+      -6.61,
+      -5.44,
+      -5.73,
+      -5.05,
+      -6.66,
+      -6.56,
+      -6.9,
+      -6.46,
+      -5.72,
+      -6.69,
+      -6.26,
+      -6.69,
+      -6.03,
+      -5.58
+     ],
+     "mitte": [
+      0.04,
+      0.63,
+      0.67,
+      0.97,
+      1.04,
+      0.14,
+      0.38,
+      0.67,
+      0.82,
+      2.36,
+      1.79,
+      1.56,
+      1.17,
+      2.82,
+      2.38,
+      1.27,
+      3.05,
+      2.24,
+      2.0,
+      0.76
+     ],
+     "q90": [
+      1.8,
+      3.55,
+      5.41,
+      7.14,
+      8.3,
+      7.58,
+      6.99,
+      7.71,
+      6.56,
+      8.97,
+      10.01,
+      9.9,
+      9.37,
+      9.8,
+      10.9,
+      9.58,
+      9.72,
+      9.76,
+      9.91,
+      8.62
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.48,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 5.096,
+    "vola_prozent": 3.582,
+    "mitte_20": 0.4,
+    "faecher": {
+     "q10": [
+      -1.2,
+      -3.74,
+      -4.22,
+      -5.6,
+      -5.69,
+      -5.63,
+      -5.07,
+      -6.02,
+      -7.0,
+      -4.61,
+      -6.48,
+      -6.02,
+      -5.04,
+      -5.36,
+      -5.44,
+      -6.32,
+      -6.2,
+      -6.39,
+      -7.5,
+      -5.38
+     ],
+     "mitte": [
+      0.02,
+      1.05,
+      -0.34,
+      0.24,
+      0.23,
+      0.44,
+      0.89,
+      2.39,
+      0.68,
+      1.15,
+      2.59,
+      1.5,
+      0.16,
+      0.56,
+      0.76,
+      1.1,
+      0.82,
+      0.88,
+      -1.0,
+      0.4
+     ],
+     "q90": [
+      3.48,
+      3.72,
+      6.41,
+      7.05,
+      7.0,
+      9.6,
+      10.58,
+      10.48,
+      11.97,
+      9.28,
+      9.34,
+      8.08,
+      7.21,
+      7.89,
+      7.61,
+      7.87,
+      7.12,
+      8.79,
+      8.45,
+      6.51
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.508,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.88,
+   "vola_prozent": 1.918
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "AAPL",
+  "kurs_usd": 337.33,
+  "atr_prozent": 1.67,
+  "stop_abstand": -3.33,
+  "ziel_abstand": 3.33,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.8,
+    "p_stop": 0.18,
+    "tagesspanne_prozent": 2.043,
+    "vola_prozent": 1.094,
+    "mitte_20": 1.82,
+    "faecher": {
+     "q10": [
+      -1.2,
+      -1.44,
+      -1.14,
+      -1.57,
+      -0.78,
+      -0.48,
+      -0.31,
+      -0.73,
+      0.3,
+      0.04,
+      -0.33,
+      -0.48,
+      0.41,
+      -0.06,
+      -0.61,
+      -0.61,
+      -0.71,
+      -0.75,
+      -0.84,
+      -1.45
+     ],
+     "mitte": [
+      0.07,
+      0.48,
+      0.71,
+      1.19,
+      1.85,
+      2.25,
+      2.15,
+      2.4,
+      2.41,
+      3.13,
+      2.87,
+      3.07,
+      2.98,
+      3.18,
+      3.04,
+      3.45,
+      3.2,
+      3.44,
+      2.72,
+      1.82
+     ],
+     "q90": [
+      1.22,
+      1.57,
+      2.76,
+      3.19,
+      3.28,
+      4.33,
+      4.54,
+      4.4,
+      5.05,
+      4.72,
+      4.69,
+      5.24,
+      5.25,
+      5.16,
+      5.37,
+      5.0,
+      5.14,
+      5.77,
+      5.7,
+      5.54
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.6,
+    "p_stop": 0.4,
+    "tagesspanne_prozent": 2.83,
+    "vola_prozent": 1.726,
+    "mitte_20": 1.45,
+    "faecher": {
+     "q10": [
+      -1.74,
+      -1.65,
+      -1.07,
+      -1.21,
+      -0.86,
+      -0.04,
+      -0.7,
+      -0.72,
+      -0.15,
+      -0.43,
+      -0.61,
+      -0.69,
+      -0.5,
+      -0.54,
+      -0.65,
+      0.0,
+      -0.93,
+      -1.53,
+      -1.22,
+      -1.2
+     ],
+     "mitte": [
+      -0.04,
+      0.86,
+      1.05,
+      1.64,
+      2.03,
+      2.01,
+      1.99,
+      2.34,
+      2.07,
+      1.94,
+      1.65,
+      1.78,
+      1.88,
+      2.29,
+      2.17,
+      2.27,
+      2.55,
+      1.32,
+      1.77,
+      1.45
+     ],
+     "q90": [
+      1.17,
+      1.92,
+      3.09,
+      3.22,
+      4.74,
+      4.33,
+      4.68,
+      4.0,
+      3.97,
+      4.37,
+      4.37,
+      4.88,
+      4.64,
+      4.05,
+      4.84,
+      4.45,
+      5.45,
+      5.03,
+      4.76,
+      4.32
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.5,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.773,
+   "vola_prozent": 1.264
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "AMZN",
+  "kurs_usd": 270.02,
+  "atr_prozent": 1.99,
+  "stop_abstand": -3.97,
+  "ziel_abstand": 3.97,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.06,
+    "p_stop": 0.94,
+    "tagesspanne_prozent": 2.543,
+    "vola_prozent": 1.638,
+    "mitte_20": -5.88,
+    "faecher": {
+     "q10": [
+      -1.93,
+      -2.31,
+      -2.36,
+      -2.55,
+      -2.81,
+      -3.91,
+      -3.66,
+      -4.45,
+      -5.93,
+      -6.34,
+      -5.75,
+      -6.25,
+      -7.62,
+      -6.96,
+      -6.96,
+      -8.26,
+      -7.77,
+      -7.72,
+      -9.08,
+      -8.55
+     ],
+     "mitte": [
+      -0.47,
+      -0.47,
+      -0.69,
+      -0.62,
+      -0.94,
+      -1.3,
+      -1.91,
+      -1.9,
+      -2.54,
+      -3.07,
+      -3.5,
+      -3.72,
+      -3.74,
+      -3.73,
+      -4.0,
+      -4.68,
+      -4.44,
+      -4.86,
+      -4.87,
+      -5.88
+     ],
+     "q90": [
+      0.56,
+      0.83,
+      1.52,
+      1.3,
+      0.72,
+      0.96,
+      0.41,
+      0.49,
+      0.61,
+      -0.71,
+      -1.42,
+      -1.52,
+      -1.25,
+      -1.27,
+      -1.88,
+      -2.47,
+      -2.69,
+      -2.61,
+      -2.25,
+      -2.61
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.18,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 3.917,
+    "vola_prozent": 2.656,
+    "mitte_20": -6.06,
+    "faecher": {
+     "q10": [
+      -3.39,
+      -4.47,
+      -5.31,
+      -5.17,
+      -6.45,
+      -6.21,
+      -7.47,
+      -6.99,
+      -7.47,
+      -8.21,
+      -7.42,
+      -7.83,
+      -9.06,
+      -8.12,
+      -8.8,
+      -8.07,
+      -8.53,
+      -8.73,
+      -8.99,
+      -8.19
+     ],
+     "mitte": [
+      -0.85,
+      -1.31,
+      -2.1,
+      -2.16,
+      -2.43,
+      -3.42,
+      -3.61,
+      -3.57,
+      -4.97,
+      -5.0,
+      -5.41,
+      -5.44,
+      -4.73,
+      -4.7,
+      -4.64,
+      -5.41,
+      -4.75,
+      -5.83,
+      -5.8,
+      -6.06
+     ],
+     "q90": [
+      0.51,
+      0.8,
+      0.98,
+      0.64,
+      1.01,
+      1.19,
+      -0.33,
+      0.46,
+      -0.75,
+      -0.57,
+      -1.64,
+      -0.61,
+      -2.31,
+      -1.03,
+      -1.83,
+      -2.86,
+      -3.18,
+      -2.59,
+      -1.57,
+      -1.45
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.514,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.05,
+   "vola_prozent": 1.444
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "META",
+  "kurs_usd": 703.13,
+  "atr_prozent": 2.95,
+  "stop_abstand": -5.91,
+  "ziel_abstand": 5.91,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.6,
+    "p_stop": 0.36,
+    "tagesspanne_prozent": 3.45,
+    "vola_prozent": 2.475,
+    "mitte_20": -5.18,
+    "faecher": {
+     "q10": [
+      -2.65,
+      -2.92,
+      -3.5,
+      -4.39,
+      -3.88,
+      -4.3,
+      -4.38,
+      -4.46,
+      -6.33,
+      -8.32,
+      -7.48,
+      -7.83,
+      -7.18,
+      -6.69,
+      -8.83,
+      -11.04,
+      -12.84,
+      -12.72,
+      -13.33,
+      -13.73
+     ],
+     "mitte": [
+      0.5,
+      0.34,
+      0.63,
+      -0.06,
+      0.89,
+      0.04,
+      0.68,
+      1.73,
+      1.76,
+      1.6,
+      0.98,
+      0.64,
+      1.22,
+      -0.35,
+      -1.76,
+      -3.11,
+      -4.18,
+      -4.32,
+      -4.7,
+      -5.18
+     ],
+     "q90": [
+      1.85,
+      3.01,
+      4.23,
+      4.85,
+      6.52,
+      6.89,
+      7.79,
+      7.3,
+      6.03,
+      5.6,
+      6.25,
+      7.83,
+      6.13,
+      6.52,
+      4.52,
+      3.75,
+      2.24,
+      2.88,
+      1.07,
+      1.59
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 6.216,
+    "vola_prozent": 4.815,
+    "mitte_20": -6.16,
+    "faecher": {
+     "q10": [
+      -4.26,
+      -6.71,
+      -10.65,
+      -8.83,
+      -7.42,
+      -9.76,
+      -10.61,
+      -12.17,
+      -10.93,
+      -12.44,
+      -12.49,
+      -12.05,
+      -11.3,
+      -12.91,
+      -11.85,
+      -12.21,
+      -13.8,
+      -14.06,
+      -12.58,
+      -12.7
+     ],
+     "mitte": [
+      -0.24,
+      -1.15,
+      -0.76,
+      -0.81,
+      -1.68,
+      -1.13,
+      -1.52,
+      -1.42,
+      -2.82,
+      -3.83,
+      -4.18,
+      -3.83,
+      -4.1,
+      -4.19,
+      -5.24,
+      -4.62,
+      -5.86,
+      -4.67,
+      -5.41,
+      -6.16
+     ],
+     "q90": [
+      2.39,
+      3.03,
+      6.53,
+      8.66,
+      7.32,
+      7.52,
+      8.53,
+      7.15,
+      3.7,
+      2.13,
+      2.12,
+      3.5,
+      2.83,
+      4.45,
+      4.95,
+      4.73,
+      3.53,
+      1.79,
+      1.03,
+      0.05
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.513,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.782,
+   "vola_prozent": 2.358
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "TSLA",
+  "kurs_usd": 389.99,
+  "atr_prozent": 3.24,
+  "stop_abstand": -6.47,
+  "ziel_abstand": 6.47,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.36,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 3.714,
+    "vola_prozent": 2.487,
+    "mitte_20": -4.85,
+    "faecher": {
+     "q10": [
+      -1.75,
+      -2.91,
+      -4.46,
+      -7.13,
+      -3.77,
+      -4.79,
+      -5.71,
+      -5.69,
+      -6.8,
+      -5.66,
+      -7.9,
+      -7.04,
+      -7.96,
+      -8.83,
+      -9.29,
+      -9.81,
+      -8.05,
+      -9.09,
+      -8.41,
+      -9.49
+     ],
+     "mitte": [
+      0.32,
+      0.35,
+      0.03,
+      0.26,
+      -0.12,
+      0.28,
+      0.15,
+      0.45,
+      0.07,
+      0.55,
+      -0.83,
+      -1.02,
+      -1.28,
+      -1.6,
+      -2.14,
+      -2.96,
+      -3.14,
+      -2.57,
+      -2.85,
+      -4.85
+     ],
+     "q90": [
+      3.54,
+      4.17,
+      4.07,
+      3.36,
+      4.02,
+      6.1,
+      6.26,
+      6.41,
+      5.48,
+      4.76,
+      4.04,
+      4.82,
+      5.46,
+      4.52,
+      2.94,
+      3.21,
+      3.38,
+      2.79,
+      1.71,
+      1.51
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.22,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 5.637,
+    "vola_prozent": 4.009,
+    "mitte_20": -4.37,
+    "faecher": {
+     "q10": [
+      -2.97,
+      -5.95,
+      -5.78,
+      -7.45,
+      -6.29,
+      -7.49,
+      -7.57,
+      -8.45,
+      -10.24,
+      -9.74,
+      -9.02,
+      -8.67,
+      -8.37,
+      -8.14,
+      -7.93,
+      -9.91,
+      -9.54,
+      -10.86,
+      -9.23,
+      -8.43
+     ],
+     "mitte": [
+      -0.37,
+      -0.44,
+      -1.21,
+      -1.03,
+      -1.56,
+      -3.41,
+      -4.13,
+      -2.77,
+      -2.67,
+      -3.82,
+      -5.37,
+      -4.48,
+      -3.31,
+      -3.2,
+      -3.43,
+      -4.43,
+      -2.9,
+      -2.75,
+      -4.38,
+      -4.37
+     ],
+     "q90": [
+      3.54,
+      3.45,
+      4.15,
+      4.33,
+      3.92,
+      5.36,
+      5.88,
+      1.76,
+      4.41,
+      3.48,
+      2.86,
+      2.98,
+      2.16,
+      2.72,
+      3.09,
+      0.08,
+      1.94,
+      0.95,
+      0.97,
+      0.22
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.507,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.32,
+   "vola_prozent": 3.168
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "AMD",
+  "kurs_usd": 466.37,
+  "atr_prozent": 5.52,
+  "stop_abstand": -11.04,
+  "ziel_abstand": 11.04,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.32,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 7.012,
+    "vola_prozent": 4.629,
+    "mitte_20": 1.48,
+    "faecher": {
+     "q10": [
+      -5.17,
+      -7.47,
+      -9.65,
+      -11.21,
+      -11.16,
+      -8.97,
+      -9.26,
+      -8.07,
+      -8.44,
+      -8.74,
+      -9.49,
+      -11.2,
+      -11.43,
+      -10.15,
+      -8.22,
+      -9.85,
+      -10.83,
+      -11.48,
+      -12.18,
+      -10.8
+     ],
+     "mitte": [
+      0.65,
+      -0.86,
+      -3.85,
+      -3.14,
+      -0.97,
+      -0.35,
+      -0.86,
+      -0.67,
+      -0.3,
+      0.13,
+      -0.24,
+      -1.68,
+      -1.66,
+      -0.21,
+      -1.66,
+      -0.76,
+      -1.15,
+      -1.22,
+      -0.01,
+      1.48
+     ],
+     "q90": [
+      4.91,
+      8.06,
+      11.45,
+      8.82,
+      9.96,
+      15.31,
+      17.01,
+      16.5,
+      13.42,
+      14.88,
+      17.22,
+      17.98,
+      24.19,
+      23.67,
+      20.7,
+      19.99,
+      18.55,
+      22.2,
+      21.13,
+      21.61
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.44,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 12.108,
+    "vola_prozent": 8.708,
+    "mitte_20": 3.47,
+    "faecher": {
+     "q10": [
+      -5.37,
+      -8.49,
+      -11.58,
+      -10.08,
+      -13.1,
+      -4.57,
+      -9.02,
+      -9.14,
+      -6.63,
+      -5.98,
+      -10.16,
+      -8.11,
+      -12.89,
+      -10.86,
+      -11.7,
+      -10.91,
+      -10.26,
+      -10.81,
+      -11.58,
+      -14.1
+     ],
+     "mitte": [
+      0.04,
+      -0.02,
+      -2.49,
+      1.91,
+      2.4,
+      7.55,
+      6.77,
+      8.97,
+      3.27,
+      5.65,
+      4.55,
+      2.91,
+      3.33,
+      2.84,
+      2.89,
+      2.85,
+      5.47,
+      5.51,
+      4.9,
+      3.47
+     ],
+     "q90": [
+      5.75,
+      8.63,
+      14.31,
+      14.53,
+      20.81,
+      24.88,
+      23.32,
+      27.48,
+      18.96,
+      22.1,
+      24.17,
+      21.45,
+      25.0,
+      19.18,
+      23.66,
+      23.83,
+      26.29,
+      25.51,
+      23.47,
+      22.59
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.512,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 5.002,
+   "vola_prozent": 4.964
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "COST",
+  "kurs_usd": 1051.37,
+  "atr_prozent": 1.47,
+  "stop_abstand": -2.94,
+  "ziel_abstand": 2.94,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.78,
+    "p_stop": 0.22,
+    "tagesspanne_prozent": 1.836,
+    "vola_prozent": 1.31,
+    "mitte_20": 0.49,
+    "faecher": {
+     "q10": [
+      -1.0,
+      -2.02,
+      -1.58,
+      -0.96,
+      -0.95,
+      -0.93,
+      -0.66,
+      0.24,
+      -0.3,
+      0.39,
+      0.34,
+      -1.1,
+      -0.84,
+      -1.38,
+      -0.74,
+      -1.98,
+      -2.08,
+      -2.76,
+      -4.35,
+      -5.18
+     ],
+     "mitte": [
+      0.26,
+      0.49,
+      1.74,
+      2.76,
+      3.13,
+      4.09,
+      4.15,
+      4.08,
+      3.94,
+      3.85,
+      4.09,
+      3.32,
+      2.99,
+      2.77,
+      2.36,
+      1.75,
+      1.77,
+      1.48,
+      1.09,
+      0.49
+     ],
+     "q90": [
+      1.93,
+      3.33,
+      4.59,
+      4.79,
+      5.2,
+      6.0,
+      6.61,
+      6.55,
+      6.79,
+      6.49,
+      7.09,
+      5.8,
+      4.85,
+      4.49,
+      4.31,
+      4.29,
+      4.67,
+      4.56,
+      4.35,
+      4.17
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.5,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 3.527,
+    "vola_prozent": 2.794,
+    "mitte_20": -3.44,
+    "faecher": {
+     "q10": [
+      -1.68,
+      -3.94,
+      -5.57,
+      -7.49,
+      -6.06,
+      -7.81,
+      -9.19,
+      -7.87,
+      -8.79,
+      -9.39,
+      -10.0,
+      -10.47,
+      -9.33,
+      -9.25,
+      -9.04,
+      -8.23,
+      -10.14,
+      -9.35,
+      -8.99,
+      -9.85
+     ],
+     "mitte": [
+      -0.11,
+      -0.13,
+      0.56,
+      -0.06,
+      0.99,
+      0.91,
+      0.64,
+      0.64,
+      -0.13,
+      -0.39,
+      0.05,
+      -0.27,
+      0.34,
+      -0.24,
+      -2.54,
+      -3.01,
+      -2.91,
+      -4.09,
+      -3.53,
+      -3.44
+     ],
+     "q90": [
+      2.6,
+      4.32,
+      4.48,
+      5.04,
+      5.22,
+      5.58,
+      6.08,
+      6.14,
+      5.33,
+      6.36,
+      5.0,
+      5.26,
+      4.13,
+      3.69,
+      3.36,
+      2.5,
+      3.01,
+      4.25,
+      3.22,
+      1.95
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.497,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.471,
+   "vola_prozent": 1.071
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "HIMS",
+  "kurs_usd": 12.0,
+  "atr_prozent": 5.1,
+  "stop_abstand": -10.2,
+  "ziel_abstand": 10.2,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.92,
+    "p_stop": 0.08,
+    "tagesspanne_prozent": 6.212,
+    "vola_prozent": 4.146,
+    "mitte_20": 22.3,
+    "faecher": {
+     "q10": [
+      0.54,
+      -0.23,
+      -0.02,
+      0.55,
+      -0.29,
+      0.21,
+      0.71,
+      -0.16,
+      -0.03,
+      -0.17,
+      -0.62,
+      -0.09,
+      -0.67,
+      1.22,
+      0.77,
+      2.61,
+      4.18,
+      3.32,
+      8.01,
+      8.9
+     ],
+     "mitte": [
+      1.78,
+      3.17,
+      5.35,
+      6.03,
+      4.8,
+      8.04,
+      8.96,
+      9.85,
+      11.79,
+      10.03,
+      9.47,
+      10.1,
+      10.75,
+      11.0,
+      12.78,
+      14.02,
+      15.81,
+      17.07,
+      20.71,
+      22.3
+     ],
+     "q90": [
+      9.28,
+      9.37,
+      17.61,
+      14.43,
+      14.81,
+      15.08,
+      15.0,
+      19.53,
+      23.33,
+      22.26,
+      24.47,
+      21.7,
+      21.44,
+      24.17,
+      24.11,
+      28.56,
+      29.24,
+      32.48,
+      36.43,
+      41.92
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.7,
+    "p_stop": 0.3,
+    "tagesspanne_prozent": 22.38,
+    "vola_prozent": 15.327,
+    "mitte_20": 35.81,
+    "faecher": {
+     "q10": [
+      -3.7,
+      -3.43,
+      -8.28,
+      -5.92,
+      -2.58,
+      0.69,
+      -0.3,
+      -3.64,
+      -3.66,
+      -0.97,
+      4.82,
+      -2.59,
+      -2.95,
+      -1.63,
+      -3.43,
+      10.63,
+      -9.62,
+      0.74,
+      8.4,
+      2.75
+     ],
+     "mitte": [
+      3.74,
+      5.21,
+      7.64,
+      9.08,
+      9.14,
+      14.55,
+      17.87,
+      19.17,
+      17.99,
+      19.54,
+      23.66,
+      19.26,
+      24.84,
+      22.91,
+      24.15,
+      29.48,
+      27.05,
+      34.5,
+      39.15,
+      35.81
+     ],
+     "q90": [
+      10.46,
+      16.64,
+      30.93,
+      26.58,
+      41.94,
+      41.74,
+      59.44,
+      56.02,
+      82.43,
+      82.8,
+      82.87,
+      52.2,
+      71.5,
+      85.47,
+      108.64,
+      95.72,
+      79.75,
+      90.18,
+      103.91,
+      91.47
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.531,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.769,
+   "vola_prozent": 2.913
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "NOW",
+  "kurs_usd": 81.63,
+  "atr_prozent": 3.05,
+  "stop_abstand": -6.1,
+  "ziel_abstand": 6.1,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.46,
+    "p_stop": 0.52,
+    "tagesspanne_prozent": 4.297,
+    "vola_prozent": 2.584,
+    "mitte_20": 4.6,
+    "faecher": {
+     "q10": [
+      -2.32,
+      -3.26,
+      -4.89,
+      -4.61,
+      -6.06,
+      -7.3,
+      -6.57,
+      -7.61,
+      -8.04,
+      -7.39,
+      -7.51,
+      -8.61,
+      -8.17,
+      -8.23,
+      -7.09,
+      -7.3,
+      -5.05,
+      -4.78,
+      -3.62,
+      -3.49
+     ],
+     "mitte": [
+      0.59,
+      0.63,
+      -0.1,
+      0.17,
+      -0.5,
+      -0.66,
+      -1.69,
+      -1.06,
+      -1.51,
+      -1.66,
+      -1.57,
+      -2.14,
+      -1.56,
+      -0.7,
+      -1.08,
+      0.22,
+      -0.16,
+      1.9,
+      2.4,
+      4.6
+     ],
+     "q90": [
+      3.95,
+      4.59,
+      6.16,
+      5.33,
+      5.93,
+      6.92,
+      6.4,
+      4.71,
+      6.0,
+      6.11,
+      5.34,
+      5.75,
+      5.0,
+      6.39,
+      6.26,
+      8.03,
+      8.11,
+      9.66,
+      9.15,
+      11.06
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 14.585,
+    "vola_prozent": 11.093,
+    "mitte_20": 9.35,
+    "faecher": {
+     "q10": [
+      -2.76,
+      -6.63,
+      -7.39,
+      -9.03,
+      -9.89,
+      -11.18,
+      -9.26,
+      -15.31,
+      -14.57,
+      -14.59,
+      -13.22,
+      -11.75,
+      -14.72,
+      -12.63,
+      -11.99,
+      -9.1,
+      -10.17,
+      -6.64,
+      -8.67,
+      -5.5
+     ],
+     "mitte": [
+      0.59,
+      0.52,
+      2.15,
+      0.79,
+      2.41,
+      0.02,
+      2.85,
+      0.76,
+      1.7,
+      -0.97,
+      -0.1,
+      0.58,
+      2.53,
+      1.4,
+      2.98,
+      1.11,
+      2.17,
+      8.28,
+      10.51,
+      9.35
+     ],
+     "q90": [
+      6.88,
+      10.91,
+      14.08,
+      11.47,
+      15.78,
+      15.76,
+      20.2,
+      19.38,
+      19.54,
+      20.05,
+      13.18,
+      25.59,
+      34.13,
+      22.98,
+      31.57,
+      33.44,
+      36.09,
+      41.77,
+      37.31,
+      37.06
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.506,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.537,
+   "vola_prozent": 2.599
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "INTU",
+  "kurs_usd": 274.99,
+  "atr_prozent": 2.65,
+  "stop_abstand": -5.3,
+  "ziel_abstand": 5.3,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.42,
+    "p_stop": 0.54,
+    "tagesspanne_prozent": 4.166,
+    "vola_prozent": 1.802,
+    "mitte_20": 1.69,
+    "faecher": {
+     "q10": [
+      -0.85,
+      -1.58,
+      -2.87,
+      -4.06,
+      -3.49,
+      -4.65,
+      -4.62,
+      -5.12,
+      -5.0,
+      -4.46,
+      -4.38,
+      -4.62,
+      -4.64,
+      -4.1,
+      -3.85,
+      -3.47,
+      -2.74,
+      -3.48,
+      -2.97,
+      -2.98
+     ],
+     "mitte": [
+      1.27,
+      1.1,
+      -0.27,
+      -0.56,
+      -0.46,
+      -1.13,
+      -0.94,
+      -1.66,
+      -0.82,
+      -1.3,
+      -1.26,
+      -1.47,
+      -1.43,
+      -1.06,
+      -0.65,
+      -0.48,
+      -0.19,
+      0.54,
+      1.81,
+      1.69
+     ],
+     "q90": [
+      2.8,
+      3.14,
+      3.98,
+      4.07,
+      3.46,
+      4.14,
+      3.82,
+      4.41,
+      3.97,
+      2.41,
+      2.1,
+      2.45,
+      4.31,
+      4.98,
+      4.47,
+      4.98,
+      5.02,
+      6.44,
+      6.71,
+      7.27
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.44,
+    "p_stop": 0.56,
+    "tagesspanne_prozent": 6.656,
+    "vola_prozent": 4.013,
+    "mitte_20": 5.0,
+    "faecher": {
+     "q10": [
+      -2.57,
+      -3.17,
+      -5.53,
+      -6.42,
+      -4.91,
+      -5.1,
+      -4.51,
+      -5.74,
+      -4.82,
+      -4.6,
+      -4.86,
+      -4.76,
+      -3.81,
+      -4.53,
+      -3.62,
+      -3.37,
+      -3.53,
+      -2.62,
+      -1.63,
+      -2.7
+     ],
+     "mitte": [
+      1.27,
+      1.05,
+      0.08,
+      0.67,
+      0.14,
+      0.34,
+      -0.29,
+      0.36,
+      -0.73,
+      -0.57,
+      0.57,
+      0.04,
+      1.53,
+      1.62,
+      1.9,
+      3.1,
+      1.95,
+      3.34,
+      4.24,
+      5.0
+     ],
+     "q90": [
+      3.92,
+      5.39,
+      9.3,
+      7.16,
+      8.33,
+      10.3,
+      8.35,
+      7.73,
+      7.19,
+      8.59,
+      8.7,
+      11.2,
+      13.28,
+      17.81,
+      15.96,
+      15.14,
+      18.19,
+      17.26,
+      11.66,
+      18.51
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.52,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.143,
+   "vola_prozent": 1.333
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "CRWV",
+  "kurs_usd": 51.57,
+  "atr_prozent": 8.58,
+  "stop_abstand": -17.16,
+  "ziel_abstand": 17.16,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.14,
+    "p_stop": 0.86,
+    "tagesspanne_prozent": 12.025,
+    "vola_prozent": 6.435,
+    "mitte_20": -10.64,
+    "faecher": {
+     "q10": [
+      -4.9,
+      -7.71,
+      -15.3,
+      -17.28,
+      -14.88,
+      -16.14,
+      -18.31,
+      -20.16,
+      -26.13,
+      -21.82,
+      -24.18,
+      -22.23,
+      -20.31,
+      -18.59,
+      -20.78,
+      -20.4,
+      -19.98,
+      -19.35,
+      -23.4,
+      -22.17
+     ],
+     "mitte": [
+      0.33,
+      -1.2,
+      -3.02,
+      -4.64,
+      -6.64,
+      -5.77,
+      -5.7,
+      -5.49,
+      -8.81,
+      -7.78,
+      -8.2,
+      -9.54,
+      -11.17,
+      -10.16,
+      -10.81,
+      -10.22,
+      -9.05,
+      -10.64,
+      -12.05,
+      -10.64
+     ],
+     "q90": [
+      4.26,
+      7.01,
+      8.43,
+      5.53,
+      10.21,
+      11.83,
+      9.0,
+      7.07,
+      13.4,
+      11.13,
+      7.86,
+      15.8,
+      21.45,
+      16.58,
+      16.41,
+      9.71,
+      10.6,
+      13.53,
+      11.05,
+      12.25
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.28,
+    "p_stop": 0.72,
+    "tagesspanne_prozent": 19.339,
+    "vola_prozent": 14.082,
+    "mitte_20": -5.72,
+    "faecher": {
+     "q10": [
+      -10.23,
+      -13.24,
+      -18.43,
+      -21.7,
+      -22.31,
+      -22.63,
+      -23.43,
+      -23.89,
+      -20.73,
+      -24.39,
+      -24.41,
+      -21.62,
+      -26.34,
+      -22.02,
+      -20.16,
+      -18.4,
+      -21.88,
+      -23.26,
+      -20.03,
+      -21.68
+     ],
+     "mitte": [
+      -0.85,
+      2.0,
+      -1.76,
+      0.3,
+      -3.04,
+      -3.2,
+      -0.59,
+      -3.02,
+      -7.21,
+      -4.77,
+      -5.35,
+      -3.07,
+      -3.3,
+      -2.6,
+      -3.26,
+      -3.66,
+      -4.92,
+      -5.85,
+      -7.17,
+      -5.72
+     ],
+     "q90": [
+      8.63,
+      13.05,
+      18.34,
+      24.35,
+      26.47,
+      23.85,
+      32.32,
+      30.54,
+      34.65,
+      24.97,
+      25.53,
+      32.77,
+      27.02,
+      24.73,
+      23.61,
+      21.92,
+      20.15,
+      6.74,
+      11.47,
+      15.11
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.524,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 7.659,
+   "vola_prozent": 6.356
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "NBIS",
+  "kurs_usd": 85.94,
+  "atr_prozent": 7.89,
+  "stop_abstand": -15.78,
+  "ziel_abstand": 15.78,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.22,
+    "p_stop": 0.78,
+    "tagesspanne_prozent": 14.451,
+    "vola_prozent": 8.556,
+    "mitte_20": 20.43,
+    "faecher": {
+     "q10": [
+      -7.42,
+      -11.68,
+      -19.1,
+      -24.38,
+      -19.59,
+      -21.92,
+      -22.47,
+      -22.01,
+      -26.65,
+      -20.51,
+      -24.78,
+      -18.68,
+      -16.43,
+      -12.7,
+      -6.14,
+      -4.73,
+      -6.84,
+      -7.97,
+      0.58,
+      1.01
+     ],
+     "mitte": [
+      -0.66,
+      -3.91,
+      -6.05,
+      -6.65,
+      -7.7,
+      -10.53,
+      -8.22,
+      -9.63,
+      -10.14,
+      -7.45,
+      -9.85,
+      -7.19,
+      -3.96,
+      1.43,
+      6.4,
+      8.73,
+      8.54,
+      12.07,
+      18.03,
+      20.43
+     ],
+     "q90": [
+      5.27,
+      10.32,
+      14.62,
+      11.49,
+      11.42,
+      13.85,
+      11.78,
+      5.9,
+      4.19,
+      5.89,
+      8.76,
+      11.69,
+      10.48,
+      17.3,
+      21.64,
+      20.33,
+      26.46,
+      32.9,
+      35.21,
+      41.71
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.32,
+    "p_stop": 0.68,
+    "tagesspanne_prozent": 27.838,
+    "vola_prozent": 19.25,
+    "mitte_20": 23.81,
+    "faecher": {
+     "q10": [
+      -11.77,
+      -18.58,
+      -17.56,
+      -19.36,
+      -28.63,
+      -19.96,
+      -27.17,
+      -26.93,
+      -28.5,
+      -28.37,
+      -22.4,
+      -28.46,
+      -30.38,
+      -18.78,
+      -11.53,
+      -8.79,
+      -10.41,
+      -6.77,
+      -3.89,
+      -9.6
+     ],
+     "mitte": [
+      0.99,
+      -5.25,
+      -4.67,
+      -0.73,
+      2.72,
+      -1.2,
+      6.7,
+      5.75,
+      -2.11,
+      5.87,
+      0.29,
+      -0.18,
+      1.9,
+      10.0,
+      14.62,
+      13.32,
+      13.66,
+      22.65,
+      23.8,
+      23.81
+     ],
+     "q90": [
+      8.41,
+      10.88,
+      19.04,
+      38.16,
+      44.0,
+      36.58,
+      41.33,
+      51.21,
+      52.2,
+      45.75,
+      48.15,
+      59.44,
+      61.42,
+      45.75,
+      49.39,
+      52.42,
+      58.41,
+      70.36,
+      67.89,
+      71.73
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.543,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 7.224,
+   "vola_prozent": 6.512
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "MELI",
+  "kurs_usd": 1478.85,
+  "atr_prozent": 2.69,
+  "stop_abstand": -5.37,
+  "ziel_abstand": 5.37,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.16,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 4.011,
+    "vola_prozent": 2.062,
+    "mitte_20": -0.48,
+    "faecher": {
+     "q10": [
+      -2.89,
+      -4.16,
+      -5.67,
+      -6.36,
+      -5.24,
+      -6.3,
+      -6.91,
+      -6.58,
+      -7.14,
+      -6.29,
+      -7.95,
+      -8.43,
+      -7.36,
+      -5.93,
+      -7.02,
+      -5.99,
+      -6.22,
+      -5.3,
+      -4.83,
+      -4.52
+     ],
+     "mitte": [
+      -0.63,
+      -1.28,
+      -1.55,
+      -1.05,
+      -2.24,
+      -1.92,
+      -2.45,
+      -3.2,
+      -3.25,
+      -3.13,
+      -3.9,
+      -3.2,
+      -2.66,
+      -3.05,
+      -2.1,
+      -2.74,
+      -2.36,
+      -2.12,
+      -1.07,
+      -0.48
+     ],
+     "q90": [
+      1.81,
+      1.93,
+      1.29,
+      3.39,
+      3.83,
+      4.65,
+      4.58,
+      3.64,
+      2.92,
+      3.71,
+      5.09,
+      4.12,
+      2.81,
+      3.76,
+      3.87,
+      5.32,
+      6.43,
+      5.87,
+      7.47,
+      7.0
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.28,
+    "p_stop": 0.72,
+    "tagesspanne_prozent": 7.588,
+    "vola_prozent": 5.612,
+    "mitte_20": 2.56,
+    "faecher": {
+     "q10": [
+      -3.23,
+      -5.2,
+      -7.39,
+      -8.63,
+      -9.49,
+      -6.35,
+      -7.53,
+      -8.69,
+      -9.73,
+      -10.25,
+      -7.57,
+      -6.6,
+      -4.43,
+      -6.31,
+      -5.51,
+      -6.22,
+      -6.18,
+      -5.26,
+      -4.42,
+      -2.49
+     ],
+     "mitte": [
+      -0.59,
+      -2.0,
+      -1.41,
+      -1.77,
+      -1.05,
+      -0.48,
+      -1.71,
+      -1.73,
+      -1.26,
+      -3.02,
+      -1.21,
+      -0.29,
+      0.94,
+      0.14,
+      1.32,
+      3.07,
+      1.0,
+      3.5,
+      3.75,
+      2.56
+     ],
+     "q90": [
+      2.37,
+      4.49,
+      7.58,
+      10.6,
+      13.8,
+      15.93,
+      11.15,
+      14.44,
+      13.6,
+      9.8,
+      10.43,
+      12.4,
+      13.17,
+      15.26,
+      17.54,
+      20.19,
+      19.19,
+      16.89,
+      18.86,
+      18.78
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.511,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.784,
+   "vola_prozent": 1.63
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "IREN",
+  "kurs_usd": 12.63,
+  "atr_prozent": 10.68,
+  "stop_abstand": -21.37,
+  "ziel_abstand": 21.37,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.4,
+    "p_stop": 0.58,
+    "tagesspanne_prozent": 15.972,
+    "vola_prozent": 8.1,
+    "mitte_20": 16.06,
+    "faecher": {
+     "q10": [
+      -8.13,
+      -10.03,
+      -13.25,
+      -14.01,
+      -15.24,
+      -15.55,
+      -17.12,
+      -16.89,
+      -18.27,
+      -20.02,
+      -19.97,
+      -17.22,
+      -22.11,
+      -21.52,
+      -15.15,
+      -12.21,
+      -14.57,
+      -11.01,
+      -9.83,
+      -5.45
+     ],
+     "mitte": [
+      1.88,
+      -0.33,
+      -0.23,
+      -0.47,
+      2.01,
+      1.4,
+      0.23,
+      0.64,
+      -1.79,
+      -0.93,
+      0.46,
+      -0.41,
+      2.06,
+      1.15,
+      3.8,
+      8.92,
+      10.89,
+      10.42,
+      14.21,
+      16.06
+     ],
+     "q90": [
+      10.44,
+      13.16,
+      14.44,
+      15.22,
+      19.28,
+      17.71,
+      18.88,
+      15.5,
+      13.71,
+      13.95,
+      16.56,
+      18.75,
+      18.9,
+      22.23,
+      26.71,
+      27.28,
+      27.93,
+      27.82,
+      33.75,
+      38.99
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.28,
+    "p_stop": 0.72,
+    "tagesspanne_prozent": 36.751,
+    "vola_prozent": NaN,
+    "mitte_20": 33.74,
+    "faecher": {
+     "q10": [
+      -18.5,
+      -13.43,
+      -20.77,
+      -19.92,
+      -22.69,
+      -19.91,
+      -15.21,
+      -30.44,
+      -18.1,
+      -13.76,
+      -17.86,
+      -19.63,
+      -34.4,
+      -15.39,
+      -18.36,
+      -9.65,
+      -15.22,
+      -7.61,
+      -11.97,
+      1.97
+     ],
+     "mitte": [
+      -1.27,
+      -0.33,
+      -4.89,
+      3.93,
+      6.35,
+      8.54,
+      4.05,
+      10.18,
+      13.39,
+      10.39,
+      3.93,
+      6.25,
+      11.66,
+      15.57,
+      19.06,
+      22.11,
+      23.0,
+      32.18,
+      36.21,
+      33.74
+     ],
+     "q90": [
+      11.12,
+      24.68,
+      15.0,
+      47.59,
+      47.04,
+      52.84,
+      64.24,
+      50.9,
+      82.19,
+      93.6,
+      92.95,
+      116.32,
+      80.75,
+      91.35,
+      109.09,
+      124.58,
+      83.42,
+      88.54,
+      104.3,
+      119.65
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.49,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 9.267,
+   "vola_prozent": 6.386
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "ASTS",
+  "kurs_usd": 24.83,
+  "atr_prozent": 10.18,
+  "stop_abstand": -20.37,
+  "ziel_abstand": 20.37,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.3,
+    "p_stop": 0.64,
+    "tagesspanne_prozent": 13.162,
+    "vola_prozent": 6.628,
+    "mitte_20": 10.46,
+    "faecher": {
+     "q10": [
+      -5.42,
+      -13.19,
+      -13.92,
+      -16.26,
+      -16.9,
+      -17.52,
+      -19.34,
+      -16.7,
+      -17.03,
+      -19.46,
+      -19.83,
+      -17.77,
+      -17.46,
+      -18.67,
+      -16.81,
+      -11.51,
+      -9.29,
+      -5.88,
+      -7.51,
+      -2.07
+     ],
+     "mitte": [
+      1.64,
+      -1.56,
+      -1.89,
+      -2.72,
+      -3.49,
+      -3.17,
+      -4.15,
+      -6.47,
+      -6.61,
+      -7.26,
+      -8.2,
+      -7.7,
+      -7.05,
+      -1.91,
+      -0.39,
+      1.45,
+      4.46,
+      7.16,
+      8.89,
+      10.46
+     ],
+     "q90": [
+      7.58,
+      9.19,
+      8.83,
+      9.29,
+      10.79,
+      5.35,
+      12.84,
+      6.54,
+      7.86,
+      9.68,
+      10.87,
+      10.58,
+      8.37,
+      8.91,
+      16.34,
+      19.51,
+      21.27,
+      21.02,
+      26.98,
+      25.54
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.46,
+    "p_stop": 0.54,
+    "tagesspanne_prozent": 25.507,
+    "vola_prozent": 16.747,
+    "mitte_20": 14.7,
+    "faecher": {
+     "q10": [
+      -6.91,
+      -17.23,
+      -16.81,
+      -20.89,
+      -24.42,
+      -24.58,
+      -18.93,
+      -24.05,
+      -24.78,
+      -14.67,
+      -17.4,
+      -19.62,
+      -9.63,
+      -15.08,
+      -11.41,
+      -13.56,
+      -11.15,
+      -8.88,
+      -9.66,
+      -13.99
+     ],
+     "mitte": [
+      1.59,
+      1.18,
+      4.18,
+      3.08,
+      1.1,
+      5.03,
+      5.93,
+      4.73,
+      5.05,
+      3.29,
+      3.01,
+      8.65,
+      4.68,
+      8.69,
+      13.93,
+      14.11,
+      14.04,
+      16.55,
+      19.31,
+      14.7
+     ],
+     "q90": [
+      12.75,
+      18.44,
+      25.7,
+      34.33,
+      25.48,
+      30.82,
+      33.93,
+      39.51,
+      35.04,
+      43.19,
+      29.12,
+      57.89,
+      38.36,
+      51.43,
+      56.16,
+      70.6,
+      70.39,
+      55.03,
+      60.36,
+      54.66
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.497,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 8.036,
+   "vola_prozent": 6.172
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "SOFI",
+  "kurs_usd": 12.65,
+  "atr_prozent": 3.75,
+  "stop_abstand": -7.5,
+  "ziel_abstand": 7.5,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.64,
+    "p_stop": 0.36,
+    "tagesspanne_prozent": 4.57,
+    "vola_prozent": 2.227,
+    "mitte_20": 7.05,
+    "faecher": {
+     "q10": [
+      -1.9,
+      -1.49,
+      -2.83,
+      -2.44,
+      -2.11,
+      -2.44,
+      -2.46,
+      -3.01,
+      -2.92,
+      -3.64,
+      -3.38,
+      -3.61,
+      -2.54,
+      -1.07,
+      -1.92,
+      -0.34,
+      -0.5,
+      -0.43,
+      0.22,
+      1.45
+     ],
+     "mitte": [
+      0.07,
+      0.66,
+      0.59,
+      0.73,
+      0.49,
+      1.91,
+      1.35,
+      2.29,
+      1.15,
+      1.74,
+      1.77,
+      1.93,
+      1.35,
+      2.57,
+      2.94,
+      3.61,
+      2.88,
+      4.19,
+      4.7,
+      7.05
+     ],
+     "q90": [
+      3.36,
+      3.94,
+      4.47,
+      4.63,
+      6.14,
+      6.82,
+      5.82,
+      5.53,
+      7.33,
+      8.12,
+      7.6,
+      6.43,
+      7.29,
+      8.29,
+      6.98,
+      7.93,
+      7.21,
+      7.73,
+      9.67,
+      11.7
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.5,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 7.943,
+    "vola_prozent": 5.548,
+    "mitte_20": 10.17,
+    "faecher": {
+     "q10": [
+      -2.58,
+      -2.66,
+      -2.85,
+      -5.36,
+      -2.75,
+      -2.41,
+      -4.95,
+      -3.81,
+      -3.02,
+      -2.93,
+      -2.28,
+      -1.9,
+      -2.15,
+      -0.88,
+      -0.7,
+      -1.66,
+      -2.92,
+      -4.71,
+      -0.25,
+      -1.74
+     ],
+     "mitte": [
+      0.32,
+      0.07,
+      0.71,
+      1.32,
+      1.65,
+      3.43,
+      1.76,
+      4.71,
+      3.93,
+      4.5,
+      4.49,
+      5.18,
+      6.52,
+      6.9,
+      7.16,
+      8.08,
+      7.02,
+      6.01,
+      8.8,
+      10.17
+     ],
+     "q90": [
+      4.79,
+      7.17,
+      8.02,
+      9.67,
+      10.63,
+      9.38,
+      12.72,
+      13.33,
+      18.68,
+      20.21,
+      27.33,
+      19.06,
+      17.9,
+      19.21,
+      26.25,
+      25.44,
+      23.66,
+      21.88,
+      23.87,
+      23.85
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.526,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.71,
+   "vola_prozent": 2.645
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "NVDA",
+  "kurs_usd": 134.85,
+  "atr_prozent": 4.52,
+  "stop_abstand": -9.04,
+  "ziel_abstand": 9.04,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.24,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 5.814,
+    "vola_prozent": 3.098,
+    "mitte_20": 6.22,
+    "faecher": {
+     "q10": [
+      -2.58,
+      -5.67,
+      -5.23,
+      -6.13,
+      -5.96,
+      -5.6,
+      -5.99,
+      -6.11,
+      -6.31,
+      -6.33,
+      -7.75,
+      -6.78,
+      -7.06,
+      -6.72,
+      -6.89,
+      -6.72,
+      -5.61,
+      -4.22,
+      -4.48,
+      -0.73
+     ],
+     "mitte": [
+      -1.24,
+      -1.33,
+      -2.89,
+      -2.7,
+      -2.07,
+      -1.84,
+      -1.2,
+      -1.3,
+      -1.53,
+      -2.68,
+      -1.81,
+      -2.02,
+      -1.86,
+      -0.92,
+      0.24,
+      1.13,
+      1.06,
+      2.27,
+      4.12,
+      6.22
+     ],
+     "q90": [
+      2.13,
+      3.54,
+      3.94,
+      3.84,
+      3.05,
+      3.65,
+      5.92,
+      4.29,
+      4.26,
+      6.58,
+      6.76,
+      4.21,
+      4.64,
+      7.04,
+      6.82,
+      7.99,
+      7.82,
+      8.92,
+      12.13,
+      16.31
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.34,
+    "p_stop": 0.66,
+    "tagesspanne_prozent": 14.518,
+    "vola_prozent": 11.317,
+    "mitte_20": 18.59,
+    "faecher": {
+     "q10": [
+      -3.43,
+      -8.16,
+      -9.05,
+      -7.3,
+      -7.16,
+      -6.71,
+      -11.51,
+      -17.76,
+      -17.63,
+      -9.75,
+      -7.36,
+      -12.67,
+      -7.56,
+      -7.29,
+      -6.24,
+      -7.38,
+      -6.17,
+      0.54,
+      -4.69,
+      -4.93
+     ],
+     "mitte": [
+      -0.57,
+      -0.15,
+      -0.33,
+      1.8,
+      -1.25,
+      2.62,
+      4.89,
+      2.23,
+      2.46,
+      2.24,
+      4.89,
+      4.91,
+      1.16,
+      4.56,
+      6.16,
+      6.14,
+      9.99,
+      15.75,
+      15.4,
+      18.59
+     ],
+     "q90": [
+      4.26,
+      7.17,
+      13.19,
+      14.14,
+      16.21,
+      17.42,
+      15.87,
+      12.93,
+      21.95,
+      22.89,
+      30.91,
+      24.37,
+      24.77,
+      37.76,
+      35.51,
+      35.36,
+      50.42,
+      47.08,
+      57.77,
+      58.5
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.478,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 4.009,
+   "vola_prozent": 4.172
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "MSFT",
+  "kurs_usd": 457.31,
+  "atr_prozent": 2.24,
+  "stop_abstand": -4.47,
+  "ziel_abstand": 4.47,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.44,
+    "p_stop": 0.54,
+    "tagesspanne_prozent": 2.781,
+    "vola_prozent": 1.664,
+    "mitte_20": 4.47,
+    "faecher": {
+     "q10": [
+      -1.69,
+      -2.31,
+      -3.32,
+      -4.72,
+      -5.07,
+      -4.37,
+      -3.83,
+      -3.01,
+      -3.53,
+      -2.56,
+      -2.78,
+      -2.31,
+      -1.67,
+      -1.64,
+      -1.01,
+      -0.37,
+      -0.76,
+      -0.51,
+      -0.8,
+      0.51
+     ],
+     "mitte": [
+      -0.23,
+      -1.0,
+      -0.42,
+      -0.59,
+      -0.83,
+      -1.07,
+      -0.91,
+      -0.74,
+      -0.5,
+      -0.33,
+      0.61,
+      0.44,
+      0.65,
+      1.41,
+      2.16,
+      2.83,
+      3.1,
+      4.38,
+      3.82,
+      4.47
+     ],
+     "q90": [
+      1.92,
+      2.4,
+      2.31,
+      1.66,
+      2.12,
+      3.28,
+      4.44,
+      3.56,
+      3.43,
+      4.25,
+      4.51,
+      4.02,
+      4.37,
+      5.32,
+      6.43,
+      7.65,
+      7.38,
+      8.34,
+      9.96,
+      10.15
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.4,
+    "p_stop": 0.6,
+    "tagesspanne_prozent": 5.436,
+    "vola_prozent": 3.961,
+    "mitte_20": 4.96,
+    "faecher": {
+     "q10": [
+      -2.58,
+      -2.81,
+      -2.48,
+      -4.52,
+      -1.86,
+      -2.61,
+      -3.1,
+      -1.15,
+      -1.73,
+      -1.66,
+      -0.86,
+      -3.14,
+      -1.87,
+      -2.8,
+      -0.82,
+      -0.63,
+      -2.03,
+      -0.7,
+      -1.9,
+      1.53
+     ],
+     "mitte": [
+      0.36,
+      -0.08,
+      0.68,
+      1.18,
+      2.95,
+      2.65,
+      2.46,
+      2.89,
+      3.57,
+      3.29,
+      2.53,
+      4.04,
+      3.25,
+      4.15,
+      3.71,
+      3.75,
+      4.89,
+      6.53,
+      5.75,
+      4.96
+     ],
+     "q90": [
+      3.45,
+      2.98,
+      7.34,
+      11.1,
+      9.22,
+      10.31,
+      11.25,
+      15.2,
+      16.08,
+      13.83,
+      14.43,
+      12.89,
+      15.73,
+      15.68,
+      13.88,
+      13.61,
+      15.63,
+      14.18,
+      13.5,
+      16.08
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.513,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.314,
+   "vola_prozent": 2.287
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "GOOGL",
+  "kurs_usd": 281.25,
+  "atr_prozent": 2.62,
+  "stop_abstand": -5.24,
+  "ziel_abstand": 5.24,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.18,
+    "p_stop": 0.82,
+    "tagesspanne_prozent": 3.515,
+    "vola_prozent": 2.084,
+    "mitte_20": -0.48,
+    "faecher": {
+     "q10": [
+      -2.18,
+      -2.86,
+      -4.11,
+      -4.98,
+      -5.24,
+      -5.25,
+      -5.86,
+      -6.5,
+      -6.09,
+      -6.64,
+      -5.61,
+      -5.63,
+      -5.7,
+      -5.69,
+      -5.83,
+      -6.16,
+      -4.62,
+      -5.56,
+      -5.45,
+      -5.69
+     ],
+     "mitte": [
+      0.17,
+      -0.52,
+      -0.85,
+      -0.5,
+      -1.47,
+      -1.2,
+      -1.35,
+      -2.14,
+      -1.75,
+      -1.92,
+      -2.11,
+      -2.22,
+      -2.56,
+      -2.48,
+      -2.77,
+      -1.95,
+      -1.59,
+      -1.83,
+      -0.79,
+      -0.48
+     ],
+     "q90": [
+      2.21,
+      2.15,
+      3.54,
+      3.1,
+      3.32,
+      4.87,
+      6.08,
+      6.34,
+      4.58,
+      3.87,
+      3.23,
+      4.48,
+      4.23,
+      4.69,
+      1.96,
+      3.68,
+      4.24,
+      2.65,
+      3.59,
+      4.66
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.38,
+    "p_stop": 0.62,
+    "tagesspanne_prozent": 6.805,
+    "vola_prozent": 4.989,
+    "mitte_20": 4.41,
+    "faecher": {
+     "q10": [
+      -3.7,
+      -4.02,
+      -6.16,
+      -8.1,
+      -8.19,
+      -7.27,
+      -5.93,
+      -7.72,
+      -5.92,
+      -5.31,
+      -5.01,
+      -6.46,
+      -7.8,
+      -6.45,
+      -6.33,
+      -6.91,
+      -5.67,
+      -3.7,
+      -3.55,
+      -4.19
+     ],
+     "mitte": [
+      0.23,
+      -0.44,
+      -0.7,
+      -0.91,
+      1.65,
+      -0.1,
+      -0.7,
+      -1.03,
+      -0.94,
+      -0.11,
+      0.14,
+      -0.05,
+      1.53,
+      2.88,
+      1.83,
+      3.4,
+      2.0,
+      2.49,
+      3.4,
+      4.41
+     ],
+     "q90": [
+      3.39,
+      4.84,
+      7.17,
+      8.54,
+      13.99,
+      14.96,
+      14.22,
+      13.05,
+      15.28,
+      16.66,
+      14.5,
+      16.21,
+      16.38,
+      18.37,
+      18.55,
+      17.17,
+      19.5,
+      14.76,
+      16.71,
+      13.42
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.48,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 2.341,
+   "vola_prozent": 1.842
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "PLTR",
+  "kurs_usd": 210.54,
+  "atr_prozent": 3.31,
+  "stop_abstand": -6.62,
+  "ziel_abstand": 6.62,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.1,
+    "p_stop": 0.9,
+    "tagesspanne_prozent": 4.009,
+    "vola_prozent": 2.581,
+    "mitte_20": -10.6,
+    "faecher": {
+     "q10": [
+      -2.15,
+      -3.62,
+      -3.18,
+      -3.96,
+      -5.08,
+      -4.63,
+      -6.2,
+      -6.88,
+      -6.82,
+      -6.61,
+      -8.94,
+      -8.4,
+      -8.56,
+      -8.61,
+      -10.19,
+      -13.1,
+      -15.2,
+      -17.03,
+      -17.43,
+      -17.22
+     ],
+     "mitte": [
+      0.78,
+      0.82,
+      0.11,
+      -0.35,
+      -1.77,
+      -2.56,
+      -1.87,
+      -2.31,
+      -2.95,
+      -3.46,
+      -4.14,
+      -3.64,
+      -3.95,
+      -4.76,
+      -5.6,
+      -7.95,
+      -8.81,
+      -8.95,
+      -8.55,
+      -10.6
+     ],
+     "q90": [
+      3.33,
+      3.25,
+      3.21,
+      2.2,
+      2.49,
+      1.99,
+      1.58,
+      1.02,
+      -0.01,
+      -1.07,
+      -1.68,
+      -0.3,
+      -1.65,
+      -1.57,
+      -2.54,
+      -3.77,
+      -3.79,
+      -3.98,
+      -3.49,
+      -4.21
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.16,
+    "p_stop": 0.84,
+    "tagesspanne_prozent": 7.193,
+    "vola_prozent": 5.328,
+    "mitte_20": -14.86,
+    "faecher": {
+     "q10": [
+      -4.39,
+      -5.59,
+      -7.53,
+      -12.56,
+      -14.71,
+      -15.54,
+      -19.02,
+      -20.62,
+      -19.35,
+      -17.96,
+      -17.52,
+      -19.69,
+      -21.41,
+      -21.4,
+      -20.52,
+      -21.34,
+      -21.06,
+      -21.46,
+      -22.05,
+      -21.41
+     ],
+     "mitte": [
+      0.39,
+      0.29,
+      -1.1,
+      -2.39,
+      -3.31,
+      -4.71,
+      -5.97,
+      -7.33,
+      -8.63,
+      -9.48,
+      -10.5,
+      -9.38,
+      -10.47,
+      -12.06,
+      -13.87,
+      -13.39,
+      -14.75,
+      -14.8,
+      -14.55,
+      -14.86
+     ],
+     "q90": [
+      3.41,
+      3.73,
+      4.18,
+      3.39,
+      2.64,
+      1.55,
+      1.18,
+      -0.0,
+      -1.35,
+      -2.29,
+      -4.22,
+      -1.77,
+      -1.94,
+      -2.83,
+      -4.77,
+      -6.66,
+      -5.91,
+      -6.47,
+      -7.05,
+      -7.37
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.524,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 3.605,
+   "vola_prozent": 2.433
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "JPM",
+  "kurs_usd": 305.29,
+  "atr_prozent": 1.57,
+  "stop_abstand": -3.14,
+  "ziel_abstand": 3.14,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.64,
+    "p_stop": 0.36,
+    "tagesspanne_prozent": 2.041,
+    "vola_prozent": 1.12,
+    "mitte_20": 4.76,
+    "faecher": {
+     "q10": [
+      -1.64,
+      -1.88,
+      -1.37,
+      -1.51,
+      -2.14,
+      -0.53,
+      -0.39,
+      -0.13,
+      -0.03,
+      -0.06,
+      -0.11,
+      0.1,
+      0.05,
+      0.97,
+      0.79,
+      0.51,
+      0.42,
+      0.49,
+      1.74,
+      1.85
+     ],
+     "mitte": [
+      -0.1,
+      -0.22,
+      0.37,
+      0.55,
+      1.63,
+      1.84,
+      1.18,
+      1.27,
+      1.53,
+      2.0,
+      2.11,
+      1.97,
+      2.55,
+      2.59,
+      2.86,
+      3.15,
+      2.69,
+      3.25,
+      3.92,
+      4.76
+     ],
+     "q90": [
+      0.73,
+      1.72,
+      2.71,
+      3.76,
+      4.13,
+      3.99,
+      4.08,
+      4.43,
+      4.06,
+      5.13,
+      5.04,
+      4.62,
+      5.01,
+      5.18,
+      6.14,
+      6.14,
+      8.31,
+      7.02,
+      7.76,
+      7.89
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.5,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 3.266,
+    "vola_prozent": 2.166,
+    "mitte_20": 3.81,
+    "faecher": {
+     "q10": [
+      -1.75,
+      -1.81,
+      -1.61,
+      -0.92,
+      -1.42,
+      0.22,
+      -0.71,
+      -0.35,
+      0.22,
+      0.65,
+      0.15,
+      0.1,
+      -0.57,
+      -0.7,
+      -0.48,
+      0.53,
+      0.63,
+      1.17,
+      1.07,
+      1.16
+     ],
+     "mitte": [
+      -0.05,
+      0.04,
+      1.5,
+      1.92,
+      1.75,
+      1.79,
+      2.21,
+      2.35,
+      2.17,
+      2.79,
+      3.01,
+      2.75,
+      3.14,
+      2.51,
+      3.99,
+      3.46,
+      2.98,
+      4.13,
+      4.06,
+      3.81
+     ],
+     "q90": [
+      1.56,
+      2.76,
+      4.57,
+      5.78,
+      4.36,
+      5.6,
+      5.38,
+      6.8,
+      5.43,
+      7.76,
+      8.46,
+      11.08,
+      8.47,
+      9.98,
+      10.03,
+      11.41,
+      9.17,
+      10.53,
+      11.53,
+      9.55
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.494,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.764,
+   "vola_prozent": 1.35
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "LLY",
+  "kurs_usd": 1326.73,
+  "atr_prozent": 1.79,
+  "stop_abstand": -3.59,
+  "ziel_abstand": 3.59,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.54,
+    "p_stop": 0.46,
+    "tagesspanne_prozent": 2.931,
+    "vola_prozent": 1.546,
+    "mitte_20": 0.68,
+    "faecher": {
+     "q10": [
+      -0.58,
+      -1.28,
+      -2.03,
+      -3.72,
+      -5.13,
+      -5.56,
+      -6.27,
+      -5.7,
+      -5.68,
+      -7.15,
+      -7.71,
+      -7.83,
+      -7.57,
+      -7.78,
+      -7.53,
+      -8.19,
+      -8.86,
+      -8.81,
+      -8.77,
+      -7.99
+     ],
+     "mitte": [
+      0.67,
+      0.41,
+      0.5,
+      0.68,
+      0.43,
+      0.44,
+      1.22,
+      1.43,
+      1.79,
+      1.51,
+      3.18,
+      1.28,
+      1.89,
+      1.62,
+      2.07,
+      2.25,
+      0.82,
+      1.12,
+      0.49,
+      0.68
+     ],
+     "q90": [
+      2.72,
+      2.71,
+      5.0,
+      5.39,
+      6.98,
+      7.59,
+      7.39,
+      8.23,
+      8.82,
+      8.24,
+      7.97,
+      9.05,
+      9.47,
+      9.34,
+      9.2,
+      8.81,
+      8.22,
+      7.26,
+      7.31,
+      7.26
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.5,
+    "p_stop": 0.5,
+    "tagesspanne_prozent": 5.07,
+    "vola_prozent": 3.141,
+    "mitte_20": -0.95,
+    "faecher": {
+     "q10": [
+      -2.66,
+      -3.95,
+      -4.42,
+      -4.67,
+      -7.15,
+      -8.36,
+      -6.99,
+      -7.98,
+      -6.65,
+      -7.26,
+      -8.25,
+      -8.34,
+      -7.69,
+      -9.45,
+      -7.06,
+      -7.4,
+      -8.76,
+      -9.29,
+      -9.34,
+      -8.61
+     ],
+     "mitte": [
+      -0.17,
+      -0.1,
+      0.22,
+      0.4,
+      0.41,
+      1.07,
+      0.72,
+      -0.35,
+      0.1,
+      0.34,
+      1.93,
+      0.3,
+      0.36,
+      1.28,
+      1.93,
+      -0.04,
+      0.21,
+      -0.03,
+      -0.22,
+      -0.95
+     ],
+     "q90": [
+      3.63,
+      3.9,
+      4.67,
+      6.56,
+      8.1,
+      8.09,
+      7.99,
+      7.91,
+      7.54,
+      7.65,
+      7.86,
+      8.32,
+      7.88,
+      7.6,
+      7.06,
+      7.85,
+      6.29,
+      6.76,
+      6.36,
+      5.47
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.504,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.974,
+   "vola_prozent": 1.089
+  }
+ },
+ {
+  "signal_tag": "2026-12-31",
+  "ticker": "XOM",
+  "kurs_usd": 163.73,
+  "atr_prozent": 1.86,
+  "stop_abstand": -3.73,
+  "ziel_abstand": 3.73,
+  "kronos": {
+   "small-64": {
+    "p_ziel": 0.28,
+    "p_stop": 0.72,
+    "tagesspanne_prozent": 2.224,
+    "vola_prozent": 1.401,
+    "mitte_20": -1.05,
+    "faecher": {
+     "q10": [
+      -2.43,
+      -2.47,
+      -3.83,
+      -4.62,
+      -5.09,
+      -6.11,
+      -6.8,
+      -6.4,
+      -6.97,
+      -6.81,
+      -6.59,
+      -6.22,
+      -6.47,
+      -6.25,
+      -5.77,
+      -6.06,
+      -6.13,
+      -5.72,
+      -5.79,
+      -6.53
+     ],
+     "mitte": [
+      -0.58,
+      -0.46,
+      -0.29,
+      -1.54,
+      -1.8,
+      -2.02,
+      -1.55,
+      -1.57,
+      -1.27,
+      -1.97,
+      -2.98,
+      -2.84,
+      -2.94,
+      -2.48,
+      -3.06,
+      -2.0,
+      -2.52,
+      -1.92,
+      -1.33,
+      -1.05
+     ],
+     "q90": [
+      1.39,
+      1.75,
+      2.49,
+      3.17,
+      4.19,
+      6.01,
+      7.07,
+      6.94,
+      6.92,
+      6.68,
+      7.03,
+      7.78,
+      7.96,
+      7.22,
+      7.4,
+      6.67,
+      7.44,
+      6.73,
+      7.74,
+      6.17
+     ]
+    }
+   },
+   "small-64-T15": {
+    "p_ziel": 0.3,
+    "p_stop": 0.7,
+    "tagesspanne_prozent": 3.835,
+    "vola_prozent": 2.89,
+    "mitte_20": -1.48,
+    "faecher": {
+     "q10": [
+      -2.97,
+      -3.67,
+      -4.68,
+      -5.44,
+      -5.62,
+      -6.38,
+      -5.07,
+      -5.36,
+      -5.8,
+      -5.83,
+      -5.38,
+      -5.69,
+      -6.1,
+      -5.98,
+      -6.3,
+      -5.57,
+      -6.65,
+      -5.37,
+      -5.73,
+      -5.69
+     ],
+     "mitte": [
+      -1.17,
+      -0.67,
+      -0.32,
+      -1.69,
+      0.01,
+      -0.05,
+      0.53,
+      -0.72,
+      -0.94,
+      -1.66,
+      -1.88,
+      -1.33,
+      -0.87,
+      -1.65,
+      -1.38,
+      -1.38,
+      -2.51,
+      -0.73,
+      -0.54,
+      -1.48
+     ],
+     "q90": [
+      0.89,
+      3.12,
+      3.59,
+      3.72,
+      4.01,
+      4.44,
+      5.43,
+      7.31,
+      6.05,
+      5.62,
+      5.78,
+      8.04,
+      6.51,
+      7.52,
+      6.56,
+      6.24,
+      5.65,
+      5.83,
+      6.86,
+      6.17
+     ]
+    }
+   }
+  },
+  "p_ziel_zufall": 0.49,
+  "letzte_20_tage": {
+   "tagesspanne_prozent": 1.436,
+   "vola_prozent": 1.779
   }
  }
 ]
