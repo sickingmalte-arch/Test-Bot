@@ -11,6 +11,24 @@ Hier schreibt der Forschungs-Bot jede geprüfte Idee auf, auch die, die durchfal
 > - Übernommen wird nur, was überall hilft. Ideen, die nur sortieren oder auswählen, müssen zusätzlich den Zufall schlagen (Gegenprobe), weil schon die Reihenfolge die Rendite um bis zu ±2 Punkte im Jahr verschiebt.
 > - Eingebaut wird nur per Pull Request nach deinem „Ja“.
 
+## 01.01.2027 (Freitag) · Dividenden-Monat: Dividendenzahler nur in Monaten kaufen, in denen eine Ausschüttung erwartet wird
+
+**Idee** (Freitags-Idee aus der Forschung): Hartzmark & Solomon (2013, *Journal of Financial Economics*), „The Dividend Month Premium“ – Aktien bringen in Monaten, in denen nach ihrem Rhythmus eine Dividende zu erwarten ist (Ausschüttung 3, 6, 9 oder 12 Monate vorher), mehr Rendite als andere Aktien und als dieselben Aktien in den übrigen Monaten; Erklärung: Preisdruck durch Anleger, die Dividenden suchen. Für den Bot: Bei Dividendenzahlern (Ex-Tag in den 365 Tagen davor) fällt ein Kauf-Signal weg, wenn im Signalmonat keine Ausschüttung erwartet wird. Die Ex-Tage liest der Prüfstand aus den Kursen: Am Ex-Tag springt das Verhältnis von dividendenbereinigtem zu unbereinigtem Schlusskurs (mehr als 0,01 %). Vor dem Rechnen festgelegt: 1 Variante, keine weiteren Abstände oder Schwellen; Gegenprobe: je Aktie gleich viele Signale zufällig weglassen.
+
+**Stufe 1 – Watchlist:**
+
+| Rendite pro Jahr / größter Rückgang | 2010–2014 | 2015–2021 | 2022–2026 |
+|---|---:|---:|---:|
+| Jetziger Bot | +11,3 % / −14 % | +13,0 % / −17 % | +7,0 % / −16 % |
+| Dividenden-Monat | +9,6 % / −17 % | +13,3 % / −17 % | +6,7 % / −14 % |
+| Zufällig gleich viele Signale weg (6 Läufe, nur Rendite) | +7,3 bis +12,8 % | +11,6 bis +14,0 % | +3,6 bis +7,3 % |
+
+**Stufe 2 – je Zeitraum 8 faire Listen aus dem damaligen S&P 500:** Unterschied je Liste im Mittel −0,6 / +0,2 / −0,2 Punkte, mehr Rendite nur in 3 / 4 / 3 von 8 Listen (Mitte: Bot +10,0 / +2,7 / +1,8 %, mit der Idee +9,4 / +4,8 / +3,1 % im Jahr; Rückgang −0,8 / −0,2 / −2,0 Punkte). Wie beim Frosch liegt die Mitte der Renditen mit der Idee in zwei Zeiträumen höher, Liste für Liste verglichen ist sie aber meist schlechter – der Unterschied kommt von den Listen, nicht von der Idee.
+
+**Ergebnis:** nicht übernommen, beide Stufen nicht bestanden. Auf der Watchlist 2010–2014 weniger Rendite (−1,7 Punkte) und 3 Punkte mehr Rückgang, 2015–2021 kaum besser (+0,3), 2022–2026 etwas schlechter (−0,3) – in allen drei Zeiträumen mitten im Zufall. Der Filter trifft genug Signale für eine klare Aussage: Auf der Watchlist fallen 7–14 % der Trades weg (100–113 statt 107–128 im Jahr), auf den fairen Listen 14–18 %, weil dort mehr Dividendenzahler sind. Die Trefferquote bleibt fast gleich (55–58 statt 57–59 %). Vermutlich ist die Prämie aus dem Aufsatz für den Bot zu klein: Sie gilt für einen ganzen Monat im Schnitt, die Trades des Bots laufen nur wenige Tage bis Stop oder Ziel.
+
+**Daten geprüft:** Die Ex-Tage werden in allen drei Zeiträumen gefunden (die Zahl der Trades sinkt auch 2010–2014), die unbereinigten Kurse im Zwischenspeicher reichen also weit genug zurück.
+
 ## 25.12.2026 (Freitag) · Frosch im Kochtopf: nur kaufen, wenn die Aktie im letzten Jahr an mehr Tagen stieg als fiel
 
 **Idee** (Freitags-Idee aus der Forschung): Da, Gurun & Warachka (2014, *Review of Financial Studies*), „Frog in the Pan“ – wie der Frosch im langsam erhitzten Wasser bemerken Anleger Nachrichten kaum, die in vielen kleinen Schritten kommen. Ein Anstieg aus vielen kleinen Plus-Tagen läuft deshalb länger weiter als einer aus wenigen großen Sprüngen (US-Aktien, 6 Monate danach: +5,94 % bei stetigen, −2,07 % bei sprunghaften Verläufen). Für den Bot: Ein Kauf-Signal fällt weg, wenn die Aktie in den 12 Monaten davor (ohne den letzten Monat, Handelstage t−252 bis t−21) an mehr Tagen gefallen als gestiegen ist. Vor dem Rechnen festgelegt: 1 Variante, keine weiteren Fenster oder Schwellen; Gegenprobe: je Aktie gleich viele Signale zufällig weglassen.
