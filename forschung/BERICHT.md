@@ -1,8 +1,8 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Fr 01.01.2027 19:54 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 02.01.2027 15:07 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
-## 📈 SWING-SCANNER · Daten bis 31.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0552 $
+## 📈 SWING-SCANNER · Daten bis 31.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0597 $
 
 8× ⏸ WARTEN · 16× BEOBACHTEN  
 🔴 Markt: Nasdaq-100 (QQQ) schloss am Mi 30.12. unter seiner 200-Tage-Linie (Marktfilter aus, --ohne-marktfilter).  
@@ -38,14 +38,14 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 📰 SCHLAGZEILEN der letzten 3 Handelstage (nur Ticker mit Signal)  
 SE: Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60% (24/7 Wall St., 31.12. 22:24)  
 SE: Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading (MT Newswires, 31.12. 16:49)  
+NFLX: Netflix (NFLX) Stock Trades At A Discount To Fair Value (Simply Wall St., 02.01. 08:05)  
 NFLX: GTN or NFLX: Which Is the Better Value Stock Right Now? (Zacks, 01.01. 16:40)  
-NFLX: Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don’t Have (24/7 Wall St., 01.01. 12:17)  
-AAPL: Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying (24/7 Wall St., 01.01. 18:45)  
-AAPL: Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027 (24/7 Wall St., 01.01. 17:07)  
-AMZN: Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000 (24/7 Wall St., 01.01. 18:11)  
-AMZN: I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock. (Motley Fool, 01.01. 17:35)  
-META: AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027 (Motley Fool, 01.01. 19:40)  
-META: AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD? (TIKR, 01.01. 18:07)  
+AAPL: Apple Reportedly Swallowed a 30% Memory Price Hike From Samsung (24/7 Wall St., 02.01. 14:18)  
+AAPL: Apple Is The World’s Largest Company By a Long Shot. Will It Stay That Way in 2027? (Motley Fool, 02.01. 13:10)  
+AMZN: Anthropic Has $900 Billion of Bills on the Books (24/7 Wall St., 02.01. 14:52)  
+AMZN: Amazon Lets Its First Outside AI Shopping Agent in After Blocking Meta’s Muse. Its $78 Billion Ad Business Explains Why (TIKR, 02.01. 14:06)  
+META: Amazon Lets Its First Outside AI Shopping Agent in After Blocking Meta’s Muse. Its $78 Billion Ad Business Explains Why (TIKR, 02.01. 14:06)  
+META: Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first (Fortune, 01.01. 23:37)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
 📰 Schlagzeilen: Spricht eine erkannte Meldung der letzten Tage gegen ein Signal (⚠️, z. B. Herabstufung, Kapitalerhöhung, Ermittlungen, Übernahme), wartet der Bot (⏸ WARTEN – Nachricht) und kauft auch im Papier-Depot nicht. Die Wortsuche versteht keinen Zusammenhang – vor dem Kauf selbst lesen. Rückwirkend lässt sich diese Regel nicht testen; im Rückblick gilt sie nur für den letzten Tag.  
@@ -70,6 +70,7 @@ Worauf es am meisten achtet: Anteil Aktien über 50-Tage-Linie (je niedriger, de
 Häufigste Fehler (alle Signale, 12 Monate): Branche schwach 14 %, Zeitstopp ohne Schwung 14 %, Absturz des Gesamtmarkts 10 %, Quartalszahlen 10 %.  
 Fehler-Analyse der letzten Verluste im Übungsdepot: INTU -0,3 R: Absturz des Gesamtmarkts, Branche schwach, Zeitstopp ohne Schwung · MSFT -0,8 R: Absturz des Gesamtmarkts, Branche schwach · JPM -0,7 R: Absturz des Gesamtmarkts  
 ⚠️ Daten des Lern-Laufs: Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).  
+⚠️ Daten des Lern-Laufs: Die Kurse vom 01.01.2027 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 31.12.2026; der nächste Lauf holt sie nach.  
 ⚠️ Daten des Lern-Laufs: Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort.  
 Alles dazu: /home/runner/work/Test-Bot/Test-Bot/lernen/LERNEN.md · ehrlicher Rückblick: /home/runner/work/Test-Bot/Test-Bot/lernen/RUECKBLICK.md  
 
