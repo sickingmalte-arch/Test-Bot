@@ -1,12 +1,13 @@
 # 🧠 Lernmodell des Swing-Bots
 
-Stand: 01.01.2027 13:53 Uhr · Kurse bis 31.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
+Stand: 02.01.2027 04:36 Uhr · Kurse bis 31.12.2026 · 524 Aktien (S&P 500, Nasdaq-100 und Watchlist)
 
 > Der Bot lernt hier aus jedem Trade – auch aus den nur gedachten: Jedes Kauf-Signal jeder Aktie wird nach seinen Regeln durchgespielt, jeder Verlust bekommt Gründe, und ein Lernmodell lernt jeden Monat neu, welche Signale gut laufen. **Die Kaufregeln ändern sich dadurch noch nicht** – der Bot zeigt die Punktzahl nur an. Nach der Punktzahl kauft er erst, wenn der [Rückblick](RUECKBLICK.md) zeigt, dass es besser ist, und du Ja sagst.
 
 ## ⚠️ Daten
 
 - ⚠️ Quartalszahlen-Termine fehlen für 1 Aktien (z. B. ANT).
+- ⚠️ Die Kurse vom 01.01.2027 fehlen noch (Yahoo liefert manchmal erst später, oder es war ein US-Feiertag). Gerechnet wurde bis 31.12.2026; der nächste Lauf holt sie nach.
 - ⚠️ Ohne Quartalszahlen-Termine: 1 Aktien (z. B. ANT) – die Regel „vor Quartalszahlen raus“ fehlt dort.
 
 ## 📋 Kauf-Signale vom 31.12.2026 mit Punktzahl
