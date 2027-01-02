@@ -683,5 +683,29 @@
    -1.4
   ],
   "besteht": false
+ },
+ {
+  "datum": "2026-12-25",
+  "datei": "frosch_im_kochtopf",
+  "name": "Frosch im Kochtopf: nur kaufen, wenn die Aktie im letzten Jahr an mehr Tagen stieg als fiel",
+  "urteil": "nicht überall besser · faire Listen: nicht besser",
+  "plus": [
+   -3.8,
+   -0.1,
+   0.6
+  ],
+  "besteht": false
+ },
+ {
+  "datum": "2027-01-01",
+  "datei": "dividenden_monat",
+  "name": "Dividenden-Monat: Dividendenzahler nur in Monaten kaufen, in denen eine Ausschüttung erwartet wird",
+  "urteil": "nicht überall besser · faire Listen: nicht besser",
+  "plus": [
+   -1.7,
+   0.3,
+   -0.3
+  ],
+  "besteht": false
  }
 ]
