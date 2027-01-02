@@ -1,6 +1,6 @@
 # 📈 Swing-Bot – Bericht
 
-Stand: Sa 02.01.2027 15:07 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
+Stand: Sa 02.01.2027 17:21 Uhr (automatischer Lauf bei GitHub). Ticker anklicken öffnet den Chart bei TradingView. Simulation mit echten Kursen, kein echtes Geld, keine Anlageberatung.
 
 ## 📈 SWING-SCANNER · Daten bis 31.12.2026 · Konto 10.000 € · Risiko je Trade 1 % = 100 € · 1 € = 1,0597 $
 
@@ -15,7 +15,7 @@ Regel: höchstens 7 Positionen gleichzeitig, höchstens 2 aus derselben Branche 
 | [AAPL](https://www.tradingview.com/chart/?symbol=AAPL) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 318,32 | – | – | – | – | – | – | – | Do 28.01. |  |
 | [AMZN](https://www.tradingview.com/chart/?symbol=AMZN) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 254,80 | – | – | – | – | – | – | – | Do 04.02. |  |
 | [META](https://www.tradingview.com/chart/?symbol=META) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 663,51 | – | – | – | – | – | – | – | Mi 27.01. |  |
-| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 368,01 | – | – | – | – | – | – | – | Mi 27.01. |  |
+| [TSLA](https://www.tradingview.com/chart/?symbol=TSLA) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 368,01 | – | – | – | – | – | – | – | Mi 27.01. | 📰 Zahlen besser als erwartet |
 | [AMD](https://www.tradingview.com/chart/?symbol=AMD) | ⏸ WARTEN | RSI-2-Rücksetzer ↑ pausiert | 440,09 | – | – | – | – | – | – | – | Di 02.02. |  |
 | [COST](https://www.tradingview.com/chart/?symbol=COST) | ⏸ WARTEN | Rücksetzer ↑ pausiert | 992,13 | – | – | – | – | – | – | – | Do 04.03. |  |
 | [HIMS](https://www.tradingview.com/chart/?symbol=HIMS) | BEOBACHTEN |  | 11,32 | – | – | – | – | – | – | – | Mo 01.03. |  |
@@ -40,12 +40,12 @@ SE: Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% 
 SE: Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading (MT Newswires, 31.12. 16:49)  
 NFLX: Netflix (NFLX) Stock Trades At A Discount To Fair Value (Simply Wall St., 02.01. 08:05)  
 NFLX: GTN or NFLX: Which Is the Better Value Stock Right Now? (Zacks, 01.01. 16:40)  
+AAPL: What Does An Hour Of Your Work Buy? (Trefis, 02.01. 16:50)  
 AAPL: Apple Reportedly Swallowed a 30% Memory Price Hike From Samsung (24/7 Wall St., 02.01. 14:18)  
-AAPL: Apple Is The World’s Largest Company By a Long Shot. Will It Stay That Way in 2027? (Motley Fool, 02.01. 13:10)  
-AMZN: Anthropic Has $900 Billion of Bills on the Books (24/7 Wall St., 02.01. 14:52)  
-AMZN: Amazon Lets Its First Outside AI Shopping Agent in After Blocking Meta’s Muse. Its $78 Billion Ad Business Explains Why (TIKR, 02.01. 14:06)  
-META: Amazon Lets Its First Outside AI Shopping Agent in After Blocking Meta’s Muse. Its $78 Billion Ad Business Explains Why (TIKR, 02.01. 14:06)  
-META: Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first (Fortune, 01.01. 23:37)  
+AMZN: She Spends $45,000 on Amazon in Six Months Getting Ready to Apply for Medicaid at 79. Her Receipts Show Only Totals, and That Delays Her Nursing Home Coverage (24/7 Wall St., 02.01. 17:01)  
+AMZN: Goldman Sees Amazon’s AWS AI Sales Nearly Quintupling to $137 Billion by 2028 (24/7 Wall St., 02.01. 16:57)  
+META: Every Dollar of AI Capex Brings “a Five, Six Dollar Multiply,” per Dan Ives. Nvidia Isn’t the Only Winner (TIKR, 02.01. 16:42)  
+META: Oracle Is the Large Cap Dan Ives Is “More Cautious On” as Its Debt Climbs. Time to Sell? (TIKR, 02.01. 16:21)  
 Beträge in € (US-Kurse umgerechnet). Limit = höchster Kaufkurs (Short: tiefster Verkaufskurs) für den Einstieg. Risiko = Verlust, wenn der Stop greift. CRV = Chance ÷ Risiko; nötige Trefferquote = 1 ÷ (1 + CRV), bei CRV 1 also 50 %, bei CRV 0,8 gut 55 % – der Bot setzt das Ziel absichtlich nicht weiter weg als den Stop, dafür trifft er öfter. ⏸ WARTEN = ein Signal ist da, aber eine Regel hält den Bot zurück (Grund in der Spalte Strategie).  
 Stop-Orders auf deutschen Handelsplätzen können schon vor 15:30 Uhr bei dünnem Handel auslösen. Quartalszahlen-Termine kommen von Yahoo und können sich verschieben. Keine Anlageberatung.  
 📰 Schlagzeilen: Spricht eine erkannte Meldung der letzten Tage gegen ein Signal (⚠️, z. B. Herabstufung, Kapitalerhöhung, Ermittlungen, Übernahme), wartet der Bot (⏸ WARTEN – Nachricht) und kauft auch im Papier-Depot nicht. Die Wortsuche versteht keinen Zusammenhang – vor dem Kauf selbst lesen. Rückwirkend lässt sich diese Regel nicht testen; im Rückblick gilt sie nur für den letzten Tag.  
