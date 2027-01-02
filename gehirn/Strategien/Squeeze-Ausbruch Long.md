@@ -7,33 +7,33 @@ tags:
 %% BOT-ANFANG – diesen Teil schreibt der Bot bei jedem Lauf neu. %%
 # Squeeze-Ausbruch ↑
 
-**Status:** ✅ aktiv (Ø +0,15 R über die letzten 60 Trades)
+**Status:** ✅ aktiv (Ø +0,13 R über die letzten 60 Trades)
 
 **Regel:** Bollinger-Bänder waren an einem der 5 Vortage so eng wie selten (unterste 15 % der letzten 120 Tage), heute erster Schluss über dem oberen Band, über der 50-Tage-Linie (Ausbruch nach ruhiger Phase). Stop −3 ATR, Ziel +3 ATR
 
 ## Strategie-Tagebuch (jede Strategie handelt gedanklich auf allen Aktien mit)
 
-- Letzte 60 Trades: Ø +0,15 R · Treffer 57 % · ± Zufall 0,21 R
-- Ganze Geschichte: 229 Trades · Ø +0,18 R · Treffer 61 %
+- Letzte 60 Trades: Ø +0,13 R · Treffer 55 % · ± Zufall 0,21 R
+- Ganze Geschichte: 203 Trades · Ø +0,19 R · Treffer 62 %
 - In Euro: 1 R ≈ 100 € bei deinem Risiko je Trade
 
 ### So endeten die Trades
 
-- Ziel: 76× (33 %), Ø +0,97 R
-- Zeitstopp: 57× (25 %), Ø +0,09 R
-- Stop: 44× (19 %), Ø -0,99 R
-- vor Quartalszahlen: 35× (15 %), Ø +0,13 R
-- Stop (Kurslücke): 9× (4 %), Ø -1,10 R
-- Ziel (Kurslücke): 8× (3 %), Ø +1,35 R
+- Ziel: 69× (34 %), Ø +0,97 R
+- Zeitstopp: 52× (26 %), Ø +0,13 R
+- Stop: 38× (19 %), Ø -0,99 R
+- vor Quartalszahlen: 28× (14 %), Ø +0,04 R
+- Ziel (Kurslücke): 8× (4 %), Ø +1,35 R
+- Stop (Kurslücke): 8× (4 %), Ø -1,11 R
 
 ### Rangliste der Aktien (ab 5 Trades, nach Ø R)
 
-1. [[Aktien/AMD|AMD]]: 10 Trades · Ø +0,87 R · Treffer 80 %
+1. [[Aktien/AMD|AMD]]: 7 Trades · Ø +1,02 R · Treffer 86 %
 2. [[Aktien/IREN|IREN]]: 7 Trades · Ø +0,55 R · Treffer 86 %
-3. [[Aktien/GOOGL|GOOGL]]: 9 Trades · Ø +0,52 R · Treffer 78 %
+3. [[Aktien/GOOGL|GOOGL]]: 8 Trades · Ø +0,46 R · Treffer 75 %
 …
-20. [[Aktien/XOM|XOM]]: 7 Trades · Ø -0,14 R · Treffer 43 %
-21. [[Aktien/AMZN|AMZN]]: 15 Trades · Ø -0,15 R · Treffer 53 %
+20. [[Aktien/AMZN|AMZN]]: 15 Trades · Ø -0,15 R · Treffer 53 %
+21. [[Aktien/HIMS|HIMS]]: 8 Trades · Ø -0,16 R · Treffer 50 %
 22. [[Aktien/ASTS|ASTS]]: 7 Trades · Ø -0,36 R · Treffer 43 %
 - Vorsicht: Bei so wenigen Trades je Aktie ist vieles Zufall – der Bot sperrt deshalb keine Aktien von selbst. Das kannst du in [[Meine Regeln]] tun.
 

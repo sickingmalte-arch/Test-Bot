@@ -12,53 +12,52 @@ Ab 20 gedachten Trades pausiert er eine Strategie, wenn sie im Schnitt mehr als 
 
 - [[Strategien/Ausbruch Long|Ausbruch ↑]]: ✅ aktiv (Ø -0,09 R über die letzten 60 Trades)
 - [[Strategien/Abbruch Short|Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,06 R)
+- [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: ✅ aktiv (Ø -0,05 R über die letzten 60 Trades)
 - [[Strategien/RSI-2-Übertreibung Short|RSI-2-Übertreibung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: ✅ aktiv (Ø +0,23 R über die letzten 60 Trades)
+- [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: ✅ aktiv (Ø +0,13 R über die letzten 60 Trades)
 - [[Strategien/Rückfall Short|Rückfall ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,12 R)
 - [[Strategien/MACD-Wende Short|MACD-Wende ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,09 R)
+- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,11 R)
 - [[Strategien/Erholung Short|Erholung ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: ✅ aktiv (Ø +0,15 R über die letzten 60 Trades)
+- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: ✅ aktiv (Ø +0,13 R über die letzten 60 Trades)
 - [[Strategien/Squeeze-Abbruch Short|Squeeze-Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: ✅ aktiv (Ø -0,01 R über die letzten 60 Trades)
+- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: ✅ aktiv (Ø -0,09 R über die letzten 60 Trades)
 - [[Strategien/EMA-Kreuz Short|EMA-Kreuz ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
 - [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: ✅ aktiv (Ø -0,07 R über die letzten 60 Trades)
 - [[Strategien/ATR-Abbruch Short|ATR-Abbruch ↓]]: – aus (Short-Signale sind ausgeschaltet – im Test im Schnitt mit Verlust)
-- [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: ⏸ pausiert – die letzten 60 Trades liefen schlecht (Ø -0,16 R)
+- [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: ✅ aktiv (Ø -0,08 R über die letzten 60 Trades)
 
 ### Änderungen der letzten 30 Tage
 
-- Mo 14.12.: [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]] ⏸ pausiert/aus
-- Mi 16.12.: [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]] ⏸ pausiert/aus
+- Fr 04.12.: [[Strategien/Rücksetzer Long|Rücksetzer ↑]] ⏸ pausiert/aus
 
 ## Muster im Strategie-Tagebuch (alle Strategien, alle Aktien)
 
-- Insgesamt: 3369 Trades · Ø +0,11 R · Treffer 57 %
-- Ziel: 1082× (32 %), Ø +0,92 R
-- Zeitstopp: 798× (24 %), Ø +0,03 R
-- Stop: 663× (20 %), Ø -0,99 R
-- vor Quartalszahlen: 549× (16 %), Ø -0,01 R
-- Ziel (Kurslücke): 150× (4 %), Ø +1,09 R
-- Stop (Kurslücke): 127× (4 %), Ø -1,12 R
-- Long: 3369 Trades · Ø +0,11 R · Treffer 57 %
+- Insgesamt: 3097 Trades · Ø +0,11 R · Treffer 57 %
+- Ziel: 1005× (32 %), Ø +0,91 R
+- Zeitstopp: 727× (23 %), Ø +0,03 R
+- Stop: 610× (20 %), Ø -0,99 R
+- vor Quartalszahlen: 509× (16 %), Ø -0,03 R
+- Ziel (Kurslücke): 135× (4 %), Ø +1,08 R
+- Stop (Kurslücke): 111× (4 %), Ø -1,12 R
+- Long: 3097 Trades · Ø +0,11 R · Treffer 57 %
 
 ### Rangliste der Aktien (ab 20 Trades, nach Ø R)
 
-1. [[Aktien/NBIS|NBIS]]: 72 Trades · Ø +0,29 R · Treffer 64 %
-2. [[Aktien/NVDA|NVDA]]: 158 Trades · Ø +0,27 R · Treffer 68 %
-3. [[Aktien/GOOGL|GOOGL]]: 151 Trades · Ø +0,26 R · Treffer 62 %
+1. [[Aktien/NVDA|NVDA]]: 146 Trades · Ø +0,26 R · Treffer 68 %
+2. [[Aktien/AMD|AMD]]: 129 Trades · Ø +0,25 R · Treffer 61 %
+3. [[Aktien/NBIS|NBIS]]: 66 Trades · Ø +0,23 R · Treffer 61 %
 …
-22. [[Aktien/MELI|MELI]]: 146 Trades · Ø -0,05 R · Treffer 49 %
-23. [[Aktien/SOFI|SOFI]]: 124 Trades · Ø -0,05 R · Treffer 48 %
-24. [[Aktien/CRWV|CRWV]]: 30 Trades · Ø -0,19 R · Treffer 47 %
+22. [[Aktien/TSLA|TSLA]]: 131 Trades · Ø -0,06 R · Treffer 44 %
+23. [[Aktien/MELI|MELI]]: 128 Trades · Ø -0,08 R · Treffer 47 %
+24. [[Aktien/CRWV|CRWV]]: 29 Trades · Ø -0,23 R · Treffer 45 %
 - Hinweis: Selbst 20–50 Trades je Aktie sind wenig. Sperren kannst du eine Aktie in [[Meine Regeln]].
 
 ### Trefferquote je Aktie (Ziel: über 50 %)
 
-- 18 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
-- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 46 % (135 Trades, Ø -0,03 R), [[Aktien/CRWV|CRWV]] 47 % (30 Trades, Ø -0,19 R), [[Aktien/SOFI|SOFI]] 48 % (124 Trades, Ø -0,05 R), [[Aktien/LLY|LLY]] 48 % (160 Trades, Ø +0,01 R), [[Aktien/MELI|MELI]] 49 % (146 Trades, Ø -0,05 R), [[Aktien/NOW|NOW]] 50 % (148 Trades, Ø +0,04 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
+- 20 von 24 Aktien (ab 20 Trades) treffen öfter als jedes zweite Mal.
+- Bei 50 % oder darunter: [[Aktien/TSLA|TSLA]] 44 % (131 Trades, Ø -0,06 R), [[Aktien/CRWV|CRWV]] 45 % (29 Trades, Ø -0,23 R), [[Aktien/MELI|MELI]] 47 % (128 Trades, Ø -0,08 R), [[Aktien/SOFI|SOFI]] 49 % (115 Trades, Ø -0,03 R). Ein paar Prozentpunkte unter 50 % können auch bei über 100 Trades Zufall sein – und die Trefferquote allein sagt nicht, ob eine Aktie Geld bringt (dafür zählt Ø R, siehe Rangliste oben).
 
 ## 📐 Selbstkontrolle: Ziel-Chance nach Black-Scholes
 
@@ -66,12 +65,12 @@ Bei jedem Signal rechnet der Bot nach dem Black-Scholes-Modell aus dem Optionssk
 
 | Ziel-Chance laut Formel | Signale | Ø vorhergesagt | Ziel wirklich berührt | Trades im Plus | Ø je Trade |
 | --- | --- | --- | --- | --- | --- |
-| unter 30 % | 626 | 26 % | 42 % | 58 % | +0,12 R |
-| 30–40 % | 1248 | 35 % | 41 % | 56 % | +0,09 R |
-| 40–50 % | 980 | 45 % | 48 % | 57 % | +0,14 R |
-| ab 50 % | 508 | 55 % | 50 % | 56 % | +0,11 R |
+| unter 30 % | 593 | 26 % | 42 % | 58 % | +0,12 R |
+| 30–40 % | 1143 | 35 % | 40 % | 56 % | +0,09 R |
+| 40–50 % | 889 | 44 % | 48 % | 56 % | +0,12 R |
+| ab 50 % | 472 | 55 % | 51 % | 57 % | +0,14 R |
 
-- Zusammen: 3362 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
+- Zusammen: 3097 Signale, vorhergesagt Ø 39 %, berührt 44 % – die Formel liegt deutlich daneben: Die Aktien schwanken anders, als das Modell annimmt (je Gruppe im Schnitt 7 Prozentpunkte Abstand).
 - Trades im Plus je Gruppe: 56 bis 58 %. Die Formel sagt, wie weit eine Aktie schwankt – nicht, in welche Richtung. Ob ein Trade gewinnt, hängt davon ab, ob das Ziel vor dem Stop kommt.
 
 ## 🕯️ Selbstkontrolle: Kerzenmuster
@@ -80,9 +79,9 @@ Bei jedem Signal zeigt der Bot die Kerzenmuster vom Poster (z. B. Hammer, Bullis
 
 | Gruppe | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
-| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1052 | 56 % | +0,11 R |
-| bärisches Kerzenmuster am Signaltag | 593 | 58 % | +0,14 R |
-| kein Kerzenmuster | 1724 | 57 % | +0,11 R |
+| bullisches Kerzenmuster (am Signaltag oder Tag davor) | 1001 | 56 % | +0,10 R |
+| bärisches Kerzenmuster am Signaltag | 547 | 58 % | +0,12 R |
+| kein Kerzenmuster | 1549 | 57 % | +0,11 R |
 
 - Mit und ohne Muster liegen nah beieinander – die Muster sagen bei diesen Strategien wenig voraus.
 
@@ -93,8 +92,8 @@ Zu jedem Signal zählt der Bot die guten und schlechten Schlagzeilen der letzten
 | Stimmung am Signaltag | Trades | im Plus | Ø je Trade |
 | --- | --- | --- | --- |
 | mehr gute Schlagzeilen | 3 | 0 % | -0,87 R |
-| mehr schlechte | 3 | 33 % | -0,68 R |
-| gleich viele oder keine | 21 | 24 % | -0,49 R |
+| mehr schlechte | 4 | 25 % | -0,81 R |
+| gleich viele oder keine | 23 | 22 % | -0,51 R |
 
 - Gesammelt: 41 Signale mit Schlagzeilen. Noch zu wenige Trades für ein Urteil (mehr gute Schlagzeilen, gleich viele oder keine).
 

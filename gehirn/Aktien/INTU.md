@@ -19,15 +19,15 @@ Branche: Technologie (höchstens 2 Positionen aus einer Branche zugleich)
 
 ## Strategie-Tagebuch auf dieser Aktie
 
-- **Alle Strategien zusammen:** 127 Trades · Ø +0,09 R · Treffer 59 %
-- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 7 Trades · Ø +0,35 R · Treffer 71 %
+- **Alle Strategien zusammen:** 112 Trades · Ø +0,06 R · Treffer 59 %
+- [[Strategien/Ausbruch Long|Ausbruch ↑]]: 5 Trades · Ø +0,49 R · Treffer 80 %
 - [[Strategien/RSI-2-Rücksetzer Long|RSI-2-Rücksetzer ↑]]: 15 Trades · Ø +0,18 R · Treffer 60 %
 - [[Strategien/Gegenbewegung Long|Gegenbewegung ↑]]: 7 Trades · Ø +0,61 R · Treffer 86 %
-- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 19 Trades · Ø -0,02 R · Treffer 47 %
-- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 28 Trades · Ø -0,10 R · Treffer 43 %
-- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 11 Trades · Ø +0,03 R · Treffer 55 %
-- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 18 Trades · Ø +0,02 R · Treffer 61 %
-- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 15 Trades · Ø +0,18 R · Treffer 73 %
+- [[Strategien/MACD-Wende Long|MACD-Wende ↑]]: 16 Trades · Ø -0,13 R · Treffer 44 %
+- [[Strategien/Rücksetzer Long|Rücksetzer ↑]]: 24 Trades · Ø -0,16 R · Treffer 42 %
+- [[Strategien/Squeeze-Ausbruch Long|Squeeze-Ausbruch ↑]]: 8 Trades · Ø +0,16 R · Treffer 62 %
+- [[Strategien/EMA-Kreuz Long|EMA-Kreuz ↑]]: 15 Trades · Ø -0,09 R · Treffer 60 %
+- [[Strategien/ATR-Ausbruch Long|ATR-Ausbruch ↑]]: 15 Trades · Ø +0,17 R · Treffer 67 %
 - [[Strategien/Trendlinien-Ausbruch Long|Trendlinien-Ausbruch ↑]]: 7 Trades · Ø +0,18 R · Treffer 86 %
 
 Übersicht: [[Start]] · [[Meine Regeln]]
